@@ -4,7 +4,7 @@ Draw an animated scene frame by frame and control how long each drawing stays on
 
 [opentoonz/opentoonz](https://github.com/opentoonz/opentoonz) · [Drawing guide](https://opentoonz.readthedocs.io/en/latest/drawing_animation_levels.html) · [Open on Amusehall](https://amusehall.com/tools/#opentoonz/opentoonz)
 
-Video · 2D animation · 8,562 stars on December 20, 2026
+Video · 2D animation · 8,563 stars on December 21, 2026
 
 ## What you’ll need
 

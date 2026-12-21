@@ -4,7 +4,7 @@ Create motion graphics and edit footage with HTML and a coding assistant.
 
 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · [Get started](https://hyperframes.studio/) · [Open on Amusehall](https://amusehall.com/tools/#heygen-com/hyperframes)
 
-Video · HTML · 111,064 stars on December 20, 2026
+Video · HTML · 111,178 stars on December 21, 2026
 
 ## What you’ll need
 

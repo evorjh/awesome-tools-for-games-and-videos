@@ -4,7 +4,7 @@ Build games in Rust by combining small pieces of data and rules that act on them
 
 [bevyengine/bevy](https://github.com/bevyengine/bevy) · [Get started](https://bevy.org/learn/quick-start/getting-started/) · [Open on Amusehall](https://amusehall.com/tools/#bevyengine/bevy)
 
-Games · Rust · 50,652 stars on December 20, 2026
+Games · Rust · 50,656 stars on December 21, 2026
 
 ## What you’ll need
 

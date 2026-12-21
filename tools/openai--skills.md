@@ -4,7 +4,7 @@ Find reusable instructions and scripts for recurring tasks in Codex.
 
 [openai/skills](https://github.com/openai/skills) · [Project README](https://github.com/openai/skills#readme) · [Open on Amusehall](https://amusehall.com/tools/#openai/skills)
 
-AI coding · Agent skills · 30,573 stars on December 20, 2026
+AI coding · Agent skills · 30,586 stars on December 21, 2026
 
 ## What you’ll need
 

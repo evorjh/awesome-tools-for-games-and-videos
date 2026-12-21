@@ -4,7 +4,7 @@ Design, dress and animate 3D characters in your browser, with detailed controls 
 
 [azakhary/humanoit](https://github.com/azakhary/humanoit) · [Open the editor](https://humanoit.dev/) · [Usage terms](https://github.com/azakhary/humanoit/blob/main/LICENSES.md) · [Open on Amusehall](https://amusehall.com/tools/#azakhary/humanoit)
 
-Art &amp; 3D · Character creation · 5,557 stars on December 20, 2026
+Art &amp; 3D · Character creation · 5,620 stars on December 21, 2026
 
 ## What you’ll need
 

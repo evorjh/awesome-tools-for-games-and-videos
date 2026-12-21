@@ -4,7 +4,7 @@ Write subtitles, align them with speech and fix lines that disappear too quickly
 
 [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) · [Get started](https://subtitleedit.github.io/subtitleedit/) · [Open on Amusehall](https://amusehall.com/tools/#SubtitleEdit/subtitleedit)
 
-Video · Captions · 15,401 stars on December 20, 2026
+Video · Captions · 15,403 stars on December 21, 2026
 
 ## What you’ll need
 

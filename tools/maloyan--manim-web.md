@@ -4,7 +4,7 @@ Animate diagrams, equations and 3D scenes with JavaScript, then export a video w
 
 [maloyan/manim-web](https://github.com/maloyan/manim-web) · [Browse examples](https://maloyan.github.io/manim-web/) · [Open on Amusehall](https://amusehall.com/tools/#maloyan/manim-web)
 
-Video · Browser animation · 538 stars on December 20, 2026
+Video · Browser animation · 538 stars on December 21, 2026
 
 ## What you’ll need
 

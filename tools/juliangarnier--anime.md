@@ -4,7 +4,7 @@ Animate text, web elements and vector drawings on a timeline.
 
 [juliangarnier/anime](https://github.com/juliangarnier/anime) · [Get started](https://animejs.com/documentation/) · [Open on Amusehall](https://amusehall.com/tools/#juliangarnier/anime)
 
-Art &amp; 3D · JavaScript · 76,221 stars on December 20, 2026
+Art &amp; 3D · JavaScript · 76,230 stars on December 21, 2026
 
 ## What you’ll need
 

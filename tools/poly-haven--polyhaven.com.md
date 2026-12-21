@@ -4,7 +4,7 @@ Find realistic 3D models, surface textures and panoramic lighting for games and 
 
 [Poly-Haven/polyhaven.com](https://github.com/Poly-Haven/polyhaven.com) · [Browse models](https://polyhaven.com/models) · [Usage terms](https://polyhaven.com/license) · [Open on Amusehall](https://amusehall.com/tools/#Poly-Haven/polyhaven.com)
 
-Art &amp; 3D · Model library · 95 stars on December 20, 2026
+Art &amp; 3D · Model library · 95 stars on December 21, 2026
 
 ## What you’ll need
 

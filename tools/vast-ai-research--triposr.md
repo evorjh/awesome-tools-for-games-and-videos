@@ -4,7 +4,7 @@ Reconstruct 3D models from a single picture to try out the shape of a prop.
 
 [VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR) · [Chair example](https://github.com/VAST-AI-Research/TripoSR#manual-inference) · [Open on Amusehall](https://amusehall.com/tools/#VAST-AI-Research/TripoSR)
 
-Art &amp; 3D · Image to 3D · 7,740 stars on December 20, 2026
+Art &amp; 3D · Image to 3D · 7,741 stars on December 21, 2026
 
 ## What you’ll need
 

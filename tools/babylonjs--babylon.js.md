@@ -4,7 +4,7 @@ Create interactive 3D scenes with cameras, materials and animation.
 
 [BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js) · [Get started](https://playground.babylonjs.com/) · [Open on Amusehall](https://amusehall.com/tools/#BabylonJS/Babylon.js)
 
-Games · JavaScript · 26,730 stars on December 20, 2026
+Games · JavaScript · 26,733 stars on December 21, 2026
 
 ## What you’ll need
 

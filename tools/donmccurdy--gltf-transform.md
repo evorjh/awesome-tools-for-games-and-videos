@@ -4,7 +4,7 @@ Inspect and shrink glTF and GLB models by removing duplicate data and resizing t
 
 [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) · [Command guide](https://gltf-transform.dev/cli) · [Open on Amusehall](https://amusehall.com/tools/#donmccurdy/glTF-Transform)
 
-Art &amp; 3D · File optimization · 2,201 stars on December 20, 2026
+Art &amp; 3D · File optimization · 2,201 stars on December 21, 2026
 
 ## What you’ll need
 

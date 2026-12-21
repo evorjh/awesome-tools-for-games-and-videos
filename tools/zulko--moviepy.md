@@ -4,7 +4,7 @@ Automate repeated edits across a folder of clips with Python.
 
 [Zulko/moviepy](https://github.com/Zulko/moviepy) · [Get started](https://zulko.github.io/moviepy/getting_started/quick_presentation.html) · [Open on Amusehall](https://amusehall.com/tools/#Zulko/moviepy)
 
-Video · Python · 15,369 stars on December 20, 2026
+Video · Python · 15,371 stars on December 21, 2026
 
 ## What you’ll need
 

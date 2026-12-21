@@ -4,7 +4,7 @@ Build a 2D or 3D game with a scene editor, scripting and built-in physics.
 
 [godotengine/godot](https://github.com/godotengine/godot) · [Get started](https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html) · [Open on Amusehall](https://amusehall.com/tools/#godotengine/godot)
 
-Games · Visual editor · 122,564 stars on December 20, 2026
+Games · Visual editor · 122,581 stars on December 21, 2026
 
 ## What you’ll need
 

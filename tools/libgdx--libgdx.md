@@ -4,7 +4,7 @@ Build games in Java for desktop, mobile and web browsers from one project.
 
 [libgdx/libgdx](https://github.com/libgdx/libgdx) · [Game tutorial](https://libgdx.com/wiki/start/a-simple-game) · [Open on Amusehall](https://amusehall.com/tools/#libgdx/libgdx)
 
-Games · Java · 25,638 stars on December 20, 2026
+Games · Java · 25,638 stars on December 21, 2026
 
 ## What you’ll need
 

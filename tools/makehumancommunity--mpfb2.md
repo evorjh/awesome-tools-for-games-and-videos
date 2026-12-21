@@ -4,7 +4,7 @@ Create human character models in Blender and give them a skeleton for posing and
 
 [makehumancommunity/mpfb2](https://github.com/makehumancommunity/mpfb2) · [Get started](https://static.makehumancommunity.org/mpfb/docs/getting_started.html) · [Open on Amusehall](https://amusehall.com/tools/#makehumancommunity/mpfb2)
 
-Art &amp; 3D · Blender add-on · 895 stars on December 20, 2026
+Art &amp; 3D · Blender add-on · 896 stars on December 21, 2026
 
 ## What you’ll need
 

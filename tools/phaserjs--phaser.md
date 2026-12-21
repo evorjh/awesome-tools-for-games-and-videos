@@ -4,7 +4,7 @@ Make 2D browser games with sprites, tile maps and collisions.
 
 [phaserjs/phaser](https://github.com/phaserjs/phaser) · [Get started](https://phaser.io/oss/docs/phaser/getting-started/making-your-first-phaser-game) · [Open on Amusehall](https://amusehall.com/tools/#phaserjs/phaser)
 
-Games · JavaScript · 41,109 stars on December 20, 2026
+Games · JavaScript · 41,112 stars on December 21, 2026
 
 ## What you’ll need
 

@@ -4,7 +4,7 @@ Search Mint’s free 3D models and import props directly into a Blender scene.
 
 [mintdotgg/mint-blender-addon](https://github.com/mintdotgg/mint-blender-addon) · [Blender setup](https://docs.mint.gg/integrations/blender-addon) · [Usage terms](https://mint.gg/terms) · [Open on Amusehall](https://amusehall.com/tools/#mintdotgg/mint-blender-addon)
 
-Art &amp; 3D · Blender add-on · 38 stars on December 20, 2026
+Art &amp; 3D · Blender add-on · 38 stars on December 21, 2026
 
 ## What you’ll need
 

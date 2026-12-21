@@ -4,7 +4,7 @@ Find a take by searching the transcript, ask for a cut and compare it with the o
 
 [Forward-Future/scarlet](https://github.com/Forward-Future/scarlet) · [Desktop releases](https://github.com/Forward-Future/scarlet/releases) · [Open on Amusehall](https://amusehall.com/tools/#Forward-Future/scarlet)
 
-Video · Desktop editor · 2,120 stars on December 20, 2026
+Video · Desktop editor · 2,120 stars on December 21, 2026
 
 ## What you’ll need
 
