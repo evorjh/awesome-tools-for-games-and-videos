@@ -25,7 +25,7 @@
       "first": "Load a template, keep the seed fixed and change one phrase. Compare the two images before trying video.",
       "guide": "https://docs.comfy.org/get_started/first_generation",
       "amusehall": "https://amusehall.com/tools/#Comfy-Org/ComfyUI",
-      "examples": 15
+      "examples": 16
     },
     {
       "name": "Codex",
@@ -455,7 +455,7 @@
       "first": "Set two keyframes on the default cube. Move the camera and render one frame to check the composition.",
       "guide": "https://docs.blender.org/manual/en/latest/getting_started/index.html",
       "amusehall": "https://amusehall.com/tools/#blender/blender",
-      "examples": 56
+      "examples": 57
     },
     {
       "name": "Wan 2.2",
@@ -915,6 +915,20 @@
       "examples": 0
     },
     {
+      "name": "Google GNM",
+      "category": "Art & 3D",
+      "repository": "https://github.com/google/GNM",
+      "stars": 6297,
+      "setup": "Facial animation",
+      "summary": "Reconstruct a 3D head from a photo or video and transfer facial expressions to a character with matching controls.",
+      "needs": "Blender to try the four sample avatars. To capture expressions from video, use Google’s Colab notebook or set up Python 3.12 or newer with the model files and FFmpeg.",
+      "first": "Import avatar1.glb into Blender and select the face. In Shape Keys, slide JawDrop from 0 to 1, then try EyesClosedL and EyesClosedR together for a blink. The samples contain controls you can pose, with no recorded animation.",
+      "guide": "https://github.com/google/GNM/releases/tag/openxr-avatars-v1",
+      "terms": "https://github.com/google/GNM/blob/main/LICENSE",
+      "amusehall": "https://amusehall.com/tools/#google/GNM",
+      "examples": 0
+    },
+    {
       "name": "chaiNNer",
       "category": "AI generation",
       "repository": "https://github.com/chaiNNer-org/chaiNNer",
@@ -1113,6 +1127,34 @@
       "first": "Run the first example, slow down the change between shapes and add a pause where the narrator would explain it.",
       "guide": "https://maloyan.github.io/manim-web/",
       "amusehall": "https://amusehall.com/tools/#maloyan/manim-web",
+      "examples": 0
+    },
+    {
+      "name": "Blender Kiln",
+      "category": "Art & 3D",
+      "repository": "https://github.com/elithril/blender-kiln",
+      "stars": 285,
+      "setup": "Claude Code plugin",
+      "summary": "Turn a photo or description into an editable 3D prop in Blender. Pin a note to one part and compare the model before and after the edit.",
+      "needs": "A browser for the examples. To build a prop, use Claude Code with a subscription or API key, a Blender connector, Blender 4.4 or newer and Python 3.",
+      "first": "Open the lantern example in the Studio demo. Watch how a note on the hanging ring changes its size, then compare the glass and frame in both versions.",
+      "guide": "https://elithril.github.io/blender-kiln/#studio",
+      "terms": "https://github.com/elithril/blender-kiln#what-you-can-ship",
+      "amusehall": "https://amusehall.com/tools/#elithril/blender-kiln",
+      "examples": 0
+    },
+    {
+      "name": "AI 3D Character Pipeline",
+      "category": "Art & 3D",
+      "repository": "https://github.com/bakboem/ai-3d-character-pipeline",
+      "stars": 178,
+      "setup": "Character animation",
+      "summary": "Build a dressed character from four views, adjust its skeleton in Blender and reuse Mixamo movements across outfits.",
+      "needs": "Node.js 22.6 or newer for the local viewer. Generating a new character uses Tripo credits. The sample ranger is for local study and testing only.",
+      "first": "Open the sample ranger in the project’s web viewer and compare drawing and releasing the bow. Check the hands and shoulders. Use the viewer to see the texture if it is missing in Blender.",
+      "guide": "https://github.com/bakboem/ai-3d-character-pipeline/tree/main/examples/sample-character",
+      "terms": "https://github.com/bakboem/ai-3d-character-pipeline/blob/main/examples/sample-character/LICENSE.md",
+      "amusehall": "https://amusehall.com/tools/#bakboem/ai-3d-character-pipeline",
       "examples": 0
     },
     {

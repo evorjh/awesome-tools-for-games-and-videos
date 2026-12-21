@@ -2,7 +2,7 @@
 
 Choose a tool, see what it takes to run, and try a small first project. Each guide links to the original GitHub repository and to games or videos that credit it when available.
 
-**93 tools** · **7 categories** · **222 games** and **42 videos** with tool credits
+**96 tools** · **7 categories** · **222 games** and **44 videos** with tool credits
 
 [Search and save tools on Amusehall](https://amusehall.com/tools/) · [Suggest a tool](https://github.com/evorjh/awesome-tools-for-games-and-videos/issues/new?template=submit-tool.yml) · [Games made with AI](https://github.com/evorjh/awesome-games-made-with-ai) · [Videos made with AI](https://github.com/evorjh/awesome-videos-made-with-ai)
 
@@ -93,6 +93,7 @@ Open a tool name for its first exercise or follow the repository link to GitHub.
 | [Google model-viewer](tools/google--model-viewer.md) | Preview 3D models in a browser and embed an interactive turntable on a web page. | 8,443 | [google/model-viewer](https://github.com/google/model-viewer) |
 | [TripoSR](tools/vast-ai-research--triposr.md) | Reconstruct 3D models from a single picture to try out the shape of a prop. | 7,741 | [VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR) |
 | [Blockbench](tools/jannisx11--blockbench.md) | Build low-poly models from simple shapes, paint textures and animate moving parts. | 6,392 | [JannisX11/blockbench](https://github.com/JannisX11/blockbench) |
+| [Google GNM](tools/google--gnm.md) | Reconstruct a 3D head from a photo or video and transfer facial expressions to a character with matching controls. | 6,297 | [google/GNM](https://github.com/google/GNM) |
 | [Humanoit](tools/azakhary--humanoit.md) | Design, dress and animate 3D characters in your browser, with detailed controls for faces, hair, clothing and body proportions. | 5,620 | [azakhary/humanoit](https://github.com/azakhary/humanoit) |
 | [Mesh2Motion](tools/mesh2motion--mesh2motion-app.md) | Fit a skeleton to a 3D character and export movements for a game or animated shot. | 3,942 | [Mesh2Motion/mesh2motion-app](https://github.com/Mesh2Motion/mesh2motion-app) |
 | [glTF Transform](tools/donmccurdy--gltf-transform.md) | Inspect and shrink glTF and GLB models by removing duplicate data and resizing textures. | 2,201 | [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) |
@@ -100,6 +101,8 @@ Open a tool name for its first exercise or follow the repository link to GitHub.
 | [glTF Sample Assets](tools/khronosgroup--gltf-sample-assets.md) | Test 3D models with animation, glass, metal and other materials in your own viewer or engine. | 1,215 | [KhronosGroup/glTF-Sample-Assets](https://github.com/KhronosGroup/glTF-Sample-Assets) |
 | [Polyfork](tools/lucas-martinic--polyfork-catalog.md) | Browse themed kits of low-poly models and load individual props into a browser scene. | 1,188 | [lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) |
 | [MPFB](tools/makehumancommunity--mpfb2.md) | Create human character models in Blender and give them a skeleton for posing and animation. | 896 | [makehumancommunity/mpfb2](https://github.com/makehumancommunity/mpfb2) |
+| [Blender Kiln](tools/elithril--blender-kiln.md) | Turn a photo or description into an editable 3D prop in Blender. Pin a note to one part and compare the model before and after the edit. | 285 | [elithril/blender-kiln](https://github.com/elithril/blender-kiln) |
+| [AI 3D Character Pipeline](tools/bakboem--ai-3d-character-pipeline.md) | Build a dressed character from four views, adjust its skeleton in Blender and reuse Mixamo movements across outfits. | 178 | [bakboem/ai-3d-character-pipeline](https://github.com/bakboem/ai-3d-character-pipeline) |
 | [Poly Haven](tools/poly-haven--polyhaven.com.md) | Find realistic 3D models, surface textures and panoramic lighting for games and film scenes. | 95 | [Poly-Haven/polyhaven.com](https://github.com/Poly-Haven/polyhaven.com) |
 | [KayKit Adventurers](tools/kaykit-game-assets--kaykit-character-pack-adventures-1.0.md) | Start with four animated low-poly characters and a set of weapons and accessories. | 73 | [KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0](https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0) |
 | [KayKit City Builder](tools/kaykit-game-assets--kaykit-city-builder-bits-1.0.md) | Build a miniature city from modular roads, buildings, cars and street furniture. | 49 | [KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0](https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0) |

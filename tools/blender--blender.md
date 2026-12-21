@@ -18,9 +18,9 @@ Set two keyframes on the default cube. Move the camera and render one frame to c
 
 - [Hyderabad in miniature](https://amusehall.com/videos/rd-hyderabad/) by u/skyrams1894 · video
 - [Star Wars Eclipse · Legend Edition](https://amusehall.com/games/eclipse-legend-edition/) by @Capuman · game
-- [GPT-6.3 Astra · Beyond Imagination](https://amusehall.com/videos/alt-astra-introduction/) by 寂静\_领主 · video · [Prompt excerpt](https://amusehall.com/videos/alt-astra-introduction/#prompt)
+- [Inside a moving subway car](https://amusehall.com/videos/x-metro-carriage/) by Semichenko (@semichenkko) · video · [Prompt excerpt](https://amusehall.com/videos/x-metro-carriage/#prompt)
 - [森语旅人 · Whisperwood Travelers](https://amusehall.com/games/whisperwood-travelers/) by @Re7\_AI · game
 
-[View all 56 examples](https://amusehall.com/tools/#blender/blender)
+[View all 57 examples](https://amusehall.com/tools/#blender/blender)
 
 [Back to Art and 3D](../README.md#art-and-3d)

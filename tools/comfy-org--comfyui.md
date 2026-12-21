@@ -17,10 +17,10 @@ Load a template, keep the seed fixed and change one phrase. Compare the two imag
 ## Made with ComfyUI
 
 - [Riders in paper cutouts](https://amusehall.com/videos/rd-paper-riders/) by u/luckyyirish · video
+- [A three-step MiniMax test](https://amusehall.com/videos/rd-three-step-minimax/) by u/Creative\_aidumpster · video
 - [One voice across 58 clips](https://amusehall.com/videos/rd-fifty-eight-clips/) by u/roychodraws · video
 - [A table for two](https://amusehall.com/videos/reddit-dinner-for-two/) by u/Wise\_Doughnut8828 · video
-- [A mechanical spine assembles itself](https://amusehall.com/videos/rd-mechanical-spine/) by u/Clasyc · video · [Prompt excerpt](https://amusehall.com/videos/rd-mechanical-spine/#prompt)
 
-[View all 15 examples](https://amusehall.com/tools/#Comfy-Org/ComfyUI)
+[View all 16 examples](https://amusehall.com/tools/#Comfy-Org/ComfyUI)
 
 [Back to AI generation](../README.md#ai-generation)
