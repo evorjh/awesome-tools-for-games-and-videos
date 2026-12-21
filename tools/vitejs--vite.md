@@ -6,6 +6,16 @@ Start a browser game with a local development server and build a version you can
 
 Starters · Web development · 84,593 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v8.4.4](https://github.com/vitejs/vite/releases/tag/v8.4.4) · December 15, 2026 · [All releases](https://github.com/vitejs/vite/releases)
+
+> point worker options and /public import errors at the source position
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A supported version of Node.js, a terminal and a browser. The vanilla JavaScript template works without a framework.

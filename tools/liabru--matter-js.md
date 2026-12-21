@@ -6,6 +6,14 @@ Simulate bouncing balls, swinging platforms and stacks of blocks in a browser ga
 
 Games · 2D physics · 18,797 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/liabru/matter-js/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A browser for the interactive examples. Use JavaScript to build your own scene.

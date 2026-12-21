@@ -6,6 +6,16 @@ Cut together multiple video and audio tracks, from a gameplay trailer to a narra
 
 Video · Timeline editor · 16,009 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v26.11.15](https://github.com/mltframework/shotcut/releases/tag/v26.11.15) · November 16, 2026 · [All releases](https://github.com/mltframework/shotcut/releases)
+
+> Fixed Timeline interactions slow when something is using Windows UI Automation (broke in v26.9).
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The Shotcut desktop app and a few clips. Add a separate audio track if you have a voice-over.

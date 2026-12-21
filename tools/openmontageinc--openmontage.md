@@ -6,6 +6,16 @@ Turn a brief into a script, scene plan, narration and edited video with AI assis
 
 AI generation · Video production · 90,072 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+**[#10 in Rising Stars](../README.md#rising-stars)** · +39 stars (+0.0433%) in 4h
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/OpenMontageInc/OpenMontage/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The Studio app or a source setup with Python, Node.js and FFmpeg. Local models are an option. Hosted generation may require a provider account or credits.

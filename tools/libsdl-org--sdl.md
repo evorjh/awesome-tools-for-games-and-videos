@@ -6,6 +6,16 @@ Give a native game a window, graphics, sound and input from keyboards or control
 
 Games · C and C++ · 17,245 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[release-3.4.22](https://github.com/libsdl-org/SDL/releases/tag/release-3.4.22) · December 1, 2026 · [All releases](https://github.com/libsdl-org/SDL/releases)
+
+> Fixed getting an 8x8 swap chain for minimized windows with the GPU API on Windows
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A browser to inspect the SDL3 example. To build it locally, use a C compiler and the SDL3 development libraries.

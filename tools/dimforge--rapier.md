@@ -6,6 +6,14 @@ Simulate gravity, bouncing objects and joints in 2D or 3D.
 
 Games · Rust or JavaScript · 6,414 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/dimforge/rapier/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Rust or JavaScript, plus your own way to draw the objects.

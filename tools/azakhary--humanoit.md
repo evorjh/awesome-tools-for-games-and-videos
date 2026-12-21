@@ -6,6 +6,16 @@ Design, dress and animate 3D characters in your browser, with detailed controls 
 
 Art &amp; 3D · Character creation · 5,620 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+**[#2 in Rising Stars](../README.md#rising-stars)** · +63 stars (+1.13%) in 2h 7m
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/azakhary/humanoit/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Open the hosted editor in desktop Chrome or Edge. Local setup needs separate character files, and cloth simulation requires Humanoit Companion. Check the asset terms before sharing exported 3D models.

@@ -6,6 +6,16 @@ Write a story with dialogue, character portraits and choices that change the nex
 
 Games · Visual novels · 7,168 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[8.6.2.26112614](https://github.com/renpy/renpy/releases/tag/8.6.2.26112614) · November 26, 2026 · [All releases](https://github.com/renpy/renpy/releases)
+
+> New features: setting RENPY\_SCREENSHOT\_CLIPBOARD to 0 stops screenshots being copied to the clipboard (#7539), and shader parts can give default values for…
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The Ren'Py launcher and a text editor. The included sample stories show how scenes and choices fit together.

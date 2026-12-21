@@ -6,6 +6,16 @@ Create interactive 3D games that run directly in a desktop or mobile browser.
 
 Games · JavaScript · 17,547 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v2.25.0](https://github.com/playcanvas/engine/releases/tag/v2.25.0) · December 17, 2026 · [All releases](https://github.com/playcanvas/engine/releases)
+
+> Add probe volumes for baked indirect lighting
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A modern browser with WebGL 2 or WebGPU support and a text editor for the JavaScript example.

@@ -6,6 +6,16 @@ Draw tiny characters, animate their movements and export a sprite sheet for a ga
 
 Art &amp; 3D · Pixel art · 11,507 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v1.2.4](https://github.com/Orama-Interactive/Pixelorama/releases/tag/v1.2.4) · November 3, 2026 · [All releases](https://github.com/Orama-Interactive/Pixelorama/releases)
+
+> Added a new Luma layer effect.
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A browser for the web editor or the desktop app. A mouse is enough to start.

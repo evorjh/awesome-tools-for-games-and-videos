@@ -6,6 +6,14 @@ Arrange modular buildings and solar panels into a science-fiction outpost.
 
 Art &amp; 3D · Ready-made models · 10 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A glTF importer and the supporting files in the pack. The included assets use the CC0 license.

@@ -6,6 +6,16 @@ Preview 3D models in a browser and embed an interactive turntable on a web page.
 
 Art &amp; 3D · Browser viewer · 8,443 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v4.4.0](https://github.com/google/model-viewer/releases/tag/v4.4.0) · October 9, 2026 · [All releases](https://github.com/google/model-viewer/releases)
+
+> Enabled Quick Look AR in third-party iOS browsers without requiring ios-src
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A modern browser and a glTF or GLB file. The online editor lets you test the model before writing any HTML.

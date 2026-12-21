@@ -6,6 +6,18 @@ Connect models, images and editing steps into a reusable image or video workflow
 
 AI generation · Visual editor · 152,249 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+**[#14 in Rising Stars](../README.md#rising-stars)** · +32 stars (+0.021%) in 4h 25m
+
+## Latest release
+
+[v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) · December 14, 2026 · [All releases](https://github.com/Comfy-Org/ComfyUI/releases)
+
+> Update workflow templates to v0.11.131
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A local installation with suitable models and hardware, or access to a hosted workspace.

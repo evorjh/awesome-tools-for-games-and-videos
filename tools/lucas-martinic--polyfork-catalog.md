@@ -6,6 +6,14 @@ Browse themed kits of low-poly models and load individual props into a browser s
 
 Art &amp; 3D · Model library · 1,188 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/lucas-martinic/polyfork-catalog/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A GLB viewer or a 3D editor. For free model files, check the two licensing options. Sharing the files themselves under CC BY requires credit and a note about any changes.

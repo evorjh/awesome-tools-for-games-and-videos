@@ -6,6 +6,16 @@ Make a smaller copy of a finished video for sharing or playing on a phone.
 
 Video · Video compression · 25,460 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[1.12.0](https://github.com/HandBrake/HandBrake/releases/tag/1.12.0) · December 20, 2026 · [All releases](https://github.com/HandBrake/HandBrake/releases)
+
+> Fixed setting FFV1 sample aspect ratio (SAR) in bitstream
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The desktop app, a source video and enough space for a separate output file.

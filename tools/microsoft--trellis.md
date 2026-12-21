@@ -6,6 +6,14 @@ Generate 3D objects from images or text and inspect them from every angle.
 
 Art &amp; 3D · Python · 14,635 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/microsoft/TRELLIS/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The matching model and a compatible NVIDIA GPU setup, or the linked demo.

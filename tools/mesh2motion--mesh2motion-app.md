@@ -6,6 +6,14 @@ Fit a skeleton to a 3D character and export movements for a game or animated sho
 
 Art &amp; 3D · Character animation · 3,942 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/Mesh2Motion/mesh2motion-app/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A browser and a GLB or glTF character that fits one of the available skeletons.

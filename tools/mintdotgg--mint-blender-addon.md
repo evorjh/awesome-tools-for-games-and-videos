@@ -6,6 +6,16 @@ Search Mint’s free 3D models and import props directly into a Blender scene.
 
 Art &amp; 3D · Blender add-on · 38 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v0.2.0](https://github.com/mintdotgg/mint-blender-addon/releases/tag/v0.2.0) · December 17, 2026 · [All releases](https://github.com/mintdotgg/mint-blender-addon/releases)
+
+> Add a Free CC0 Library section: search Mint's 8,500+ free CC0 3D models by name, category or style and import any of…
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Blender 4.2 or newer and the add-on. The free CC0 library works without an account. Mint’s separate AI generation service uses paid credits.

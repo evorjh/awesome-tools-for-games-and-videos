@@ -6,6 +6,18 @@ Create motion graphics and edit footage with HTML and a coding assistant.
 
 Video · HTML · 111,178 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+**[#7 in Rising Stars](../README.md#rising-stars)** · +114 stars (+0.103%) in 4h 25m
+
+## Latest release
+
+[v0.10.58](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.58) · December 20, 2026 · [All releases](https://github.com/heygen-com/hyperframes/releases)
+
+> CLI: Export a PNG background plate alongside a still cutout
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Node.js and a browser for previews. An AI assistant is optional for writing the HTML.

@@ -6,6 +6,18 @@ Write a melody and chords, revise a phrase and generate a song or instrumental t
 
 Audio · Music model · 6,651 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+**[#1 in Rising Stars](../README.md#rising-stars)** · +259 stars (+4.05%) in 4h
+
+## Latest release
+
+[v0.3.2](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.3.2) · December 17, 2026 · [All releases](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases)
+
+> This patch improves playback and export, keeps piano roll edits in tune and makes startup failures easier to diagnose.
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The desktop app for macOS, Windows or Linux and space for the models it downloads on first launch.

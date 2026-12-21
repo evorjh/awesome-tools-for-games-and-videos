@@ -6,6 +6,16 @@ Connect an AI assistant to Blender to inspect and edit a scene.
 
 AI coding · Blender add-on · 40,355 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+**[#8 in Rising Stars](../README.md#rising-stars)** · +32 stars (+0.0794%) in 4h 25m
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/ahujasid/mcp-for-blender/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Blender, the community add-on and a compatible assistant. Review what the connection can execute.

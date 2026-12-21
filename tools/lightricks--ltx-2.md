@@ -6,6 +6,16 @@ Turn text or a reference image into a short video with synchronized sound.
 
 AI generation · Python · 10,741 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v1.6.3](https://github.com/Lightricks/LTX-2/releases/tag/v1.6.3) · November 24, 2026 · [All releases](https://github.com/Lightricks/LTX-2/releases)
+
+> DiffusionStage.with\_active\_weights(active\_weights) returns a copy of the stage whose builds share active\_weights.
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Python, a supported graphics processor and separate downloads for the video model and text encoder. The model files have their own usage terms.

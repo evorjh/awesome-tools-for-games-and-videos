@@ -6,6 +6,14 @@ Build a 3D scene selector in React Three Fiber. Each card opens a miniature worl
 
 Starters · React and Vite · 28 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/amirmushichge/three-small-worlds/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A browser for the demo. To edit it, use Node.js 22.12 or newer and a local copy of the project. Check the credits for each included model.

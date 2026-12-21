@@ -6,6 +6,14 @@ Reconstruct a 3D head from a photo or video and transfer facial expressions to a
 
 Art &amp; 3D · Facial animation · 6,297 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/google/GNM/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Blender to try the four sample avatars. To capture expressions from video, use Google’s Colab notebook or set up Python 3.12 or newer with the model files and FFmpeg.

@@ -6,6 +6,14 @@ Generate reference frames from text to try out lighting and framing before a vid
 
 AI generation · Image model · 12,303 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/Tongyi-MAI/Z-Image/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The Turbo model and a compatible image workflow. The project describes a local setup with 16 GB of graphics memory.

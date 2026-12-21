@@ -6,6 +6,18 @@ Build a 2D or 3D game with a scene editor, scripting and built-in physics.
 
 Games · Visual editor · 122,581 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+**[#16 in Rising Stars](../README.md#rising-stars)** · +17 stars (+0.0139%) in 4h 25m
+
+## Latest release
+
+[4.8-stable](https://github.com/godotengine/godot/releases/tag/4.8-stable) · December 10, 2026 · [All releases](https://github.com/godotengine/godot/releases)
+
+> Godot 4.8 is a feature release improving upon the previous version in many aspects, such as usability and performance.
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The Godot editor and a little GDScript or C# for game logic.

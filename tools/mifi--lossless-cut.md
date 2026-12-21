@@ -6,6 +6,16 @@ Pull highlights from a long recording without re-encoding the whole video.
 
 Video · Video trimming · 47,364 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v3.70.2](https://github.com/mifi/lossless-cut/releases/tag/v3.70.2) · October 28, 2026 · [All releases](https://github.com/mifi/lossless-cut/releases)
+
+> Fix extracting attachments showing an error even though they were extracted, and a warning about unprocessable streams when exporting files with attachments
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The desktop app and a compatible video file. In lossless mode, the available cut points depend on the file’s keyframes.

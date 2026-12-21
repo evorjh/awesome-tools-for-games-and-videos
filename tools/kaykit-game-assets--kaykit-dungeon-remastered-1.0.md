@@ -6,6 +6,14 @@ Assemble rooms and passageways from more than 200 low-poly dungeon pieces and pr
 
 Art &amp; 3D · Ready-made models · 33 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A 3D editor or game engine with GLB support. The included pieces use the CC0 license.

@@ -6,6 +6,14 @@ Turn a reference image into textured models with surface detail that reacts to l
 
 Art &amp; 3D · Image to 3D · 13,852 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/microsoft/TRELLIS.2/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The documented local setup uses Linux and an NVIDIA graphics card with at least 24 GB of memory. Review the separate licenses for dependencies.

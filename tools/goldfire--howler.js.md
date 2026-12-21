@@ -6,6 +6,16 @@ Play game sound effects and control loops, fades and spatial audio.
 
 Audio · JavaScript · 25,498 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v2.2.4](https://github.com/goldfire/howler.js/releases/tag/v2.2.4) · September 19, 2023 · [All releases](https://github.com/goldfire/howler.js/releases)
+
+> FIXED Invalid regex detection of Opera versions 100+
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A JavaScript project, your audio files and a browser.

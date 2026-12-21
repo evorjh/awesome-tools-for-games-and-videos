@@ -6,6 +6,14 @@ Produce short narration tracks using a compact speech model.
 
 Audio · Python · 10,940 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/hexgrad/kokoro/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Python, a supported voice and language-specific speech dependencies.

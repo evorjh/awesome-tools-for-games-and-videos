@@ -6,6 +6,16 @@ Cut, convert and combine video, sound and image sequences.
 
 Video · Command line · 70,024 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+**[#13 in Rising Stars](../README.md#rising-stars)** · +17 stars (+0.0243%) in 4h 25m
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/FFmpeg/FFmpeg/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 An FFmpeg build for your operating system and a terminal.

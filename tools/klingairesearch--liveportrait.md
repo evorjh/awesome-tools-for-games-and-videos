@@ -6,6 +6,14 @@ Transfer expressions and head movements from a video to a portrait.
 
 AI generation · Python · 19,815 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/KlingAIResearch/LivePortrait/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Portrait and motion references you have permission to use, model files and a supported Python setup.

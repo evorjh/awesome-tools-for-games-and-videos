@@ -6,6 +6,16 @@ Animate text, web elements and vector drawings on a timeline.
 
 Art &amp; 3D · JavaScript · 76,230 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v5.1.0](https://github.com/juliangarnier/anime/releases/tag/v5.1.0) · December 16, 2026 · [All releases](https://github.com/juliangarnier/anime/releases)
+
+> Animation: Fix a number on a CSS property with an inline auto value, like animate(el, { height: 200 }) ending at 0px
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 JavaScript and a browser.

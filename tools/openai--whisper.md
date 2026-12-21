@@ -6,6 +6,14 @@ Transcribe dialogue and create timed subtitles from recordings.
 
 Audio · Python · 115,223 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v20250625](https://github.com/openai/whisper/releases/tag/v20250625) · June 25, 2025 · [All releases](https://github.com/openai/whisper/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Python, FFmpeg and a downloaded Whisper model. Smaller models require fewer resources.

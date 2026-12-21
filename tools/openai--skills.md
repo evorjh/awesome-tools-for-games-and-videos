@@ -6,6 +6,14 @@ Find reusable instructions and scripts for recurring tasks in Codex.
 
 AI coding · Agent skills · 30,586 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/openai/skills/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Codex and a skill compatible with your project. Inspect its files and requirements first.

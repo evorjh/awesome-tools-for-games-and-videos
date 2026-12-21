@@ -6,6 +6,16 @@ Enlarge images and video frames by connecting a few visual steps, then reuse the
 
 AI generation · Desktop app · 6,252 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v0.26.1](https://github.com/chaiNNer-org/chaiNNer/releases/tag/v0.26.1) · October 27, 2026 · [All releases](https://github.com/chaiNNer-org/chaiNNer/releases)
+
+> Fixed the window going blank when using the light theme.
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The desktop app, a compatible processing package and an upscaling model. Check the model’s terms before using the results in a project.

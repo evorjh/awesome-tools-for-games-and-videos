@@ -4,6 +4,8 @@ Choose a tool, see what it takes to run, and try a small first project. Each gui
 
 **96 tools** · **7 categories** · **222 games** and **44 videos** with tool credits
 
+[Rising Stars](#rising-stars) · [Latest releases](#latest-releases) · [Browse by category](#find-a-tool)
+
 [Search and save tools on Amusehall](https://amusehall.com/tools/) · [Suggest a tool](https://github.com/evorjh/awesome-tools-for-games-and-videos/issues/new?template=submit-tool.yml) · [Games made with AI](https://github.com/evorjh/awesome-games-made-with-ai) · [Videos made with AI](https://github.com/evorjh/awesome-videos-made-with-ai)
 
 ## What creators made
@@ -13,6 +15,121 @@ Choose a tool, see what it takes to run, and try a small first project. Each gui
 <td width="33%" valign="top"><a href="https://amusehall.com/videos/rd-paper-riders/"><img width="100%" src="https://amusehall.com/film-previews/rd-paper-riders/0a22a2af7553dbaa.webp" alt="Riders in paper cutouts"></a><br><b><a href="tools/comfy-org--comfyui.md">ComfyUI</a></b><br><a href="https://amusehall.com/videos/rd-paper-riders/">Riders in paper cutouts</a></td>
 <td width="33%" valign="top"><a href="https://amusehall.com/videos/rd-hyderabad/"><img width="100%" src="https://amusehall.com/film-previews/rd-hyderabad/b8dc29a6b9b08acb.webp" alt="Hyderabad in miniature"></a><br><b><a href="tools/blender--blender.md">Blender</a></b><br><a href="https://amusehall.com/videos/rd-hyderabad/">Hyderabad in miniature</a></td>
 </tr></table>
+
+<!-- tool-activity:start -->
+
+## Rising Stars
+
+**December 21, 2026** · Early ranking by percentage growth per hour. Checks are at least an hour apart on consecutive dates. After a full week, the ranking switches to seven-day growth. Active projects need at least 10 new stars and a push in the past 30 days.
+
+| Rank | Tool | New stars | Growth | Per hour |
+| ---: | --- | ---: | ---: | ---: |
+| 1 | [ACE Music V1 Flash](tools/ace-music--ace-music-v1-flash.md) | +259 | +4.05% in 4h | +1.01% |
+| 2 | [Humanoit](tools/azakhary--humanoit.md) | +63 | +1.13% in 2h 7m | +0.535% |
+| 3 | [Blender Agent Skills](tools/el4cteo--blender-skills.md) | +17 | +0.245% in 4h | +0.0613% |
+
+<details>
+<summary>Show remaining ranks (4–17)</summary>
+
+| Rank | Tool | New stars | Growth | Per hour |
+| ---: | --- | ---: | ---: | ---: |
+| 4 | [VoiceStudio](tools/debpalash--voicestudio.md) | +295 | +0.224% in 4h | +0.0561% |
+| 5 | [Lemo-Opuscar](tools/lemomo-ai--lemo-opuscar.md) | +40 | +0.127% in 4h | +0.0319% |
+| 6 | [Remotion Skills](tools/remotion-dev--skills.md) | +12 | +0.121% in 4h 25m | +0.0275% |
+| 7 | [HyperFrames](tools/heygen-com--hyperframes.md) | +114 | +0.103% in 4h 25m | +0.0232% |
+| 8 | [MCP for Blender](tools/ahujasid--mcp-for-blender.md) | +32 | +0.0794% in 4h 25m | +0.018% |
+| 9 | [ACE-Step 1.5](tools/ace-music--ace-step-1.5.md) | +10 | +0.0612% in 4h 25m | +0.0139% |
+| 10 | [OpenMontage](tools/openmontageinc--openmontage.md) | +39 | +0.0433% in 4h | +0.0108% |
+| 11 | [Remotion](tools/remotion-dev--remotion.md) | +35 | +0.0434% in 4h 25m | +0.00983% |
+| 12 | [Codex](tools/openai--codex.md) | +46 | +0.033% in 4h 25m | +0.00747% |
+| 13 | [FFmpeg](tools/ffmpeg--ffmpeg.md) | +17 | +0.0243% in 4h 25m | +0.00549% |
+| 14 | [ComfyUI](tools/comfy-org--comfyui.md) | +32 | +0.021% in 4h 25m | +0.00476% |
+| 15 | [Claude Code](tools/anthropics--claude-code.md) | +25 | +0.0156% in 4h 25m | +0.00354% |
+| 16 | [Godot](tools/godotengine--godot.md) | +17 | +0.0139% in 4h 25m | +0.00314% |
+| 17 | [Three.js](tools/mrdoob--three.js.md) | +14 | +0.0115% in 4h 25m | +0.0026% |
+
+</details>
+
+[Explore Rising Stars on Amusehall](https://amusehall.com/tools/#rising)
+
+## Latest releases
+
+Each tool’s latest full GitHub release, newest first. Dates use Edmonton time. Select a version for the original release notes.
+
+| Published | Tool | Version |
+| --- | --- | --- |
+| 2026-12-21 | [Scarlet](tools/forward-future--scarlet.md) | [v0.1.1532](https://github.com/Forward-Future/scarlet/releases/tag/v0.1.1532) |
+| 2026-12-20 | [Three.js](tools/mrdoob--three.js.md) | [r188](https://github.com/mrdoob/three.js/releases/tag/r188) |
+| 2026-12-20 | [HyperFrames](tools/heygen-com--hyperframes.md) | [v0.10.58](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.58) |
+| 2026-12-20 | [HandBrake](tools/handbrake--handbrake.md) | [1.12.0](https://github.com/HandBrake/HandBrake/releases/tag/1.12.0) |
+| 2026-12-19 | [Subtitle Edit](tools/subtitleedit--subtitleedit.md) | [v5.5.0](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0) |
+
+<details>
+<summary>Show 57 more releases</summary>
+
+| Published | Tool | Version |
+| --- | --- | --- |
+| 2026-12-18 | [Claude Code](tools/anthropics--claude-code.md) | [v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) |
+| 2026-12-18 | [PixiJS](tools/pixijs--pixijs.md) | [v8.24.0](https://github.com/pixijs/pixijs/releases/tag/v8.24.0) |
+| 2026-12-18 | [ComfyUI templates](tools/comfy-org--workflow_templates.md) | [v0.11.142](https://github.com/Comfy-Org/workflow_templates/releases/tag/v0.11.142) |
+| 2026-12-17 | [Mint for Blender](tools/mintdotgg--mint-blender-addon.md) | [v0.2.0](https://github.com/mintdotgg/mint-blender-addon/releases/tag/v0.2.0) |
+| 2026-12-17 | [ACE Music V1 Flash](tools/ace-music--ace-music-v1-flash.md) | [v0.3.2](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.3.2) |
+| 2026-12-17 | [Codex](tools/openai--codex.md) | [rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) |
+| 2026-12-17 | [PlayCanvas Engine](tools/playcanvas--engine.md) | [v2.25.0](https://github.com/playcanvas/engine/releases/tag/v2.25.0) |
+| 2026-12-16 | [Blender Agent Skills](tools/el4cteo--blender-skills.md) | [v2.1.1](https://github.com/EL4CTEO/blender-skills/releases/tag/v2.1.1) |
+| 2026-12-16 | [Anime.js](tools/juliangarnier--anime.md) | [v5.1.0](https://github.com/juliangarnier/anime/releases/tag/v5.1.0) |
+| 2026-12-15 | [Aseprite](tools/aseprite--aseprite.md) | [v1.3.18.7](https://github.com/aseprite/aseprite/releases/tag/v1.3.18.7) |
+| 2026-12-15 | [Vite](tools/vitejs--vite.md) | [v8.4.4](https://github.com/vitejs/vite/releases/tag/v8.4.4) |
+| 2026-12-14 | [ComfyUI](tools/comfy-org--comfyui.md) | [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) |
+| 2026-12-14 | [Godot Game Template](tools/crystal-bit--godot-game-template.md) | [2026.12.1](https://github.com/crystal-bit/godot-game-template/releases/tag/2026.12.1) |
+| 2026-12-14 | [Babylon.js](tools/babylonjs--babylon.js.md) | [9.40.0](https://github.com/BabylonJS/Babylon.js/releases/tag/9.40.0) |
+| 2026-12-14 | [Remotion](tools/remotion-dev--remotion.md) | [v4.0.550](https://github.com/remotion-dev/remotion/releases/tag/v4.0.550) |
+| 2026-12-12 | [VoiceStudio](tools/debpalash--voicestudio.md) | [v0.6.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1) |
+| 2026-12-10 | [Godot](tools/godotengine--godot.md) | [4.8-stable](https://github.com/godotengine/godot/releases/tag/4.8-stable) |
+| 2026-12-10 | [Phaser](tools/phaserjs--phaser.md) | [v4.3.0](https://github.com/phaserjs/phaser/releases/tag/v4.3.0) |
+| 2026-12-09 | [GDevelop](tools/4ian--gdevelop.md) | [v5.6.289](https://github.com/4ian/GDevelop/releases/tag/v5.6.289) |
+| 2026-12-03 | [AssetFurnace](tools/bingeljell--image-to-3dlab.md) | [v0.7.0](https://github.com/Bingeljell/image-to-3dlab/releases/tag/v0.7.0) |
+| 2026-12-01 | [SDL](tools/libsdl-org--sdl.md) | [release-3.4.22](https://github.com/libsdl-org/SDL/releases/tag/release-3.4.22) |
+| 2026-11-30 | [Blockbench](tools/jannisx11--blockbench.md) | [v5.2.4](https://github.com/JannisX11/blockbench/releases/tag/v5.2.4) |
+| 2026-11-26 | [Ren'Py](tools/renpy--renpy.md) | [8.6.2.26112614](https://github.com/renpy/renpy/releases/tag/8.6.2.26112614) |
+| 2026-11-24 | [LTX-2](tools/lightricks--ltx-2.md) | [v1.6.3](https://github.com/Lightricks/LTX-2/releases/tag/v1.6.3) |
+| 2026-11-21 | [OBS Studio](tools/obsproject--obs-studio.md) | [33.0.3](https://github.com/obsproject/obs-studio/releases/tag/33.0.3) |
+| 2026-11-16 | [Shotcut](tools/mltframework--shotcut.md) | [v26.11.15](https://github.com/mltframework/shotcut/releases/tag/v26.11.15) |
+| 2026-11-14 | [Manim Web](tools/maloyan--manim-web.md) | [v0.42.0](https://github.com/maloyan/manim-web/releases/tag/v0.42.0) |
+| 2026-11-12 | [Lemo-Opuscar](tools/lemomo-ai--lemo-opuscar.md) | [v2.0.0](https://github.com/lemomo-ai/lemo-opuscar/releases/tag/v2.0.0) |
+| 2026-11-11 | [Diffusers](tools/huggingface--diffusers.md) | [v0.43.0](https://github.com/huggingface/diffusers/releases/tag/v0.43.0) |
+| 2026-11-03 | [Pixelorama](tools/orama-interactive--pixelorama.md) | [v1.2.4](https://github.com/Orama-Interactive/Pixelorama/releases/tag/v1.2.4) |
+| 2026-11-02 | [Audacity](tools/audacity--audacity.md) | [Audacity-4.0.2](https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2) |
+| 2026-10-30 | [Blender Kiln](tools/elithril--blender-kiln.md) | [v3.0.0](https://github.com/elithril/blender-kiln/releases/tag/v3.0.0) |
+| 2026-10-28 | [Bevy](tools/bevyengine--bevy.md) | [v0.20.1](https://github.com/bevyengine/bevy/releases/tag/v0.20.1) |
+| 2026-10-28 | [LosslessCut](tools/mifi--lossless-cut.md) | [v3.70.2](https://github.com/mifi/lossless-cut/releases/tag/v3.70.2) |
+| 2026-10-27 | [Manim](tools/manimcommunity--manim.md) | [v0.22.1](https://github.com/ManimCommunity/manim/releases/tag/v0.22.1) |
+| 2026-10-27 | [chaiNNer](tools/chainner-org--chainner.md) | [v0.26.1](https://github.com/chaiNNer-org/chaiNNer/releases/tag/v0.26.1) |
+| 2026-10-15 | [raylib](tools/raysan5--raylib.md) | [6.2](https://github.com/raysan5/raylib/releases/tag/6.2) |
+| 2026-10-15 | [React Three Fiber](tools/pmndrs--react-three-fiber.md) | [v9.8.2](https://github.com/pmndrs/react-three-fiber/releases/tag/v9.8.2) |
+| 2026-10-11 | [MPFB](tools/makehumancommunity--mpfb2.md) | [v2.0.18](https://github.com/makehumancommunity/mpfb2/releases/tag/v2.0.18) |
+| 2026-10-09 | [Google model-viewer](tools/google--model-viewer.md) | [v4.4.0](https://github.com/google/model-viewer/releases/tag/v4.4.0) |
+| 2026-09-25 | [Drei](tools/pmndrs--drei.md) | [v10.7.9](https://github.com/pmndrs/drei/releases/tag/v10.7.9) |
+| 2026-07-12 | [Tone.js](tools/tonejs--tone.js.md) | [15.1.22](https://github.com/Tonejs/Tone.js/releases/tag/15.1.22) |
+| 2026-07-07 | [Godot demos](tools/godotengine--godot-demo-projects.md) | [4.7-6ad6167](https://github.com/godotengine/godot-demo-projects/releases/tag/4.7-6ad6167) |
+| 2026-06-19 | [OpenToonz](tools/opentoonz--opentoonz.md) | [v1.8.0](https://github.com/opentoonz/opentoonz/releases/tag/v1.8.0) |
+| 2026-06-05 | [libGDX](tools/libgdx--libgdx.md) | [1.14.2](https://github.com/libgdx/libgdx/releases/tag/1.14.2) |
+| 2026-05-27 | [Tiled](tools/mapeditor--tiled.md) | [v1.12.2](https://github.com/mapeditor/tiled/releases/tag/v1.12.2) |
+| 2026-05-18 | [ACE-Step 1.5](tools/ace-music--ace-step-1.5.md) | [v0.1.8](https://github.com/ACE-Music/ACE-Step-1.5/releases/tag/v0.1.8) |
+| 2026-04-14 | [OpenCut](tools/opencut-app--opencut.md) | [v0.3.0](https://github.com/OpenCut-app/OpenCut/releases/tag/v0.3.0) |
+| 2025-10-31 | [faster-whisper](tools/systran--faster-whisper.md) | [v1.2.1](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1) |
+| 2025-08-19 | [Meshroom](tools/alicevision--meshroom.md) | [v2025.1.0](https://github.com/alicevision/Meshroom/releases/tag/v2025.1.0) |
+| 2025-06-25 | [Whisper](tools/openai--whisper.md) | [v20250625](https://github.com/openai/whisper/releases/tag/v20250625) |
+| 2025-06-13 | [Chatterbox](tools/resemble-ai--chatterbox.md) | [v0.1.2](https://github.com/resemble-ai/chatterbox/releases/tag/v0.1.2) |
+| 2025-05-21 | [MoviePy](tools/zulko--moviepy.md) | [v2.2.1](https://github.com/Zulko/moviepy/releases/tag/v2.2.1) |
+| 2024-12-07 | [MMAudio](tools/hkchengrex--mmaudio.md) | [v0.1](https://github.com/hkchengrex/MMAudio/releases/tag/v0.1) |
+| 2024-06-30 | [ZzFX](tools/killedbyapixel--zzfx.md) | [v1.3.0](https://github.com/KilledByAPixel/ZzFX/releases/tag/v1.3.0) |
+| 2023-12-03 | [LÖVE](tools/love2d--love.md) | [11.5](https://github.com/love2d/love/releases/tag/11.5) |
+| 2023-09-19 | [howler.js](tools/goldfire--howler.js.md) | [v2.2.4](https://github.com/goldfire/howler.js/releases/tag/v2.2.4) |
+
+</details>
+
+<!-- tool-activity:end -->
 
 ## Find a tool
 

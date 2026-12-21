@@ -6,6 +6,14 @@ Generate video from written scene descriptions using Tencent’s model.
 
 AI generation · Python · 12,951 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/Tencent-Hunyuan/HunyuanVideo/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Model weights and a high-memory GPU environment. Read the hardware table before downloading.

@@ -6,6 +6,16 @@ Write a game loop in C and draw shapes, textures and 3D models.
 
 Games · C · 36,057 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[6.2](https://github.com/raysan5/raylib/releases/tag/6.2) · October 15, 2026 · [All releases](https://github.com/raysan5/raylib/releases)
+
+> +500 commits since previous RELEASE (for a TOTAL of +10280!)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A C compiler and raylib, or the online examples for a first look.

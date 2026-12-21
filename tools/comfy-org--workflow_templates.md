@@ -6,6 +6,16 @@ Browse ready-made workflows for image, video and audio generation.
 
 Starters · Visual editor · 1,613 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v0.11.142](https://github.com/Comfy-Org/workflow_templates/releases/tag/v0.11.142) · December 18, 2026 · [All releases](https://github.com/Comfy-Org/workflow_templates/releases)
+
+> Update workflow catalog for 0.11.142
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 ComfyUI and the models required by the template you choose.

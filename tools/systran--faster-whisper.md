@@ -6,6 +6,16 @@ Transcribe audio with a choice of speed and memory settings.
 
 Audio · Python · 27,665 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v1.2.1](https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1) · October 31, 2025 · [All releases](https://github.com/SYSTRAN/faster-whisper/releases)
+
+> only merge when clip\_timestamps are not provided
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Python and a supported CPU or GPU configuration.

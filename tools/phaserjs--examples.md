@@ -6,6 +6,14 @@ Run Phaser examples beside their JavaScript and adapt a camera, input or animati
 
 Starters · Browser examples · 1,673 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/phaserjs/examples/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A browser to explore the examples. Use Phaser 4.3 and Vite 8 for a local starter. Bring your own art and sounds because the sample assets have separate restrictions.

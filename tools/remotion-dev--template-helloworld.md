@@ -6,6 +6,14 @@ Start with a short animated title that you can customize and render.
 
 Starters · React · 80 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/remotion-dev/template-helloworld/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Node.js and a React editor. Use the Hello World template in Remotion’s project creator.

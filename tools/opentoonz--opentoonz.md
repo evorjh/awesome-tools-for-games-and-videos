@@ -6,6 +6,16 @@ Draw an animated scene frame by frame and control how long each drawing stays on
 
 Video · 2D animation · 8,563 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v1.8.0](https://github.com/opentoonz/opentoonz/releases/tag/v1.8.0) · June 19, 2026 · [All releases](https://github.com/opentoonz/opentoonz/releases)
+
+> Restore the function to select cell ranges by clicking the sidebar
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The desktop app and a mouse or drawing tablet. A drawing level holds the individual frames.

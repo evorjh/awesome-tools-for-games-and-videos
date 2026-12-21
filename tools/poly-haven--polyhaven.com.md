@@ -6,6 +6,14 @@ Find realistic 3D models, surface textures and panoramic lighting for games and 
 
 Art &amp; 3D · Model library · 95 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/Poly-Haven/polyhaven.com/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Browse the site to download individual CC0 assets. GitHub hosts the website source. A 3D editor such as Blender can open the models.

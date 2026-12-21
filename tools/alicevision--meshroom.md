@@ -6,6 +6,16 @@ Reconstruct textured 3D models of real objects from photographs taken at differe
 
 Art &amp; 3D · Photo scanning · 13,219 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v2025.1.0](https://github.com/alicevision/Meshroom/releases/tag/v2025.1.0) · August 19, 2025 · [All releases](https://github.com/alicevision/Meshroom/releases)
+
+> New InputNode type enabling interactive evaluation without explicit computation
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Overlapping photos of a stationary object. The standard reconstruction workflow uses a compatible NVIDIA graphics card for depth maps.

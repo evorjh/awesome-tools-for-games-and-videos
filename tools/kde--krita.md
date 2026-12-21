@@ -6,6 +6,14 @@ Sketch a sequence of shots and add notes about timing, camera movement and dialo
 
 Art &amp; 3D · Storyboards · 11,018 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/KDE/krita/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The Krita desktop app. Open its Storyboard panel to see the sequence alongside your drawings.

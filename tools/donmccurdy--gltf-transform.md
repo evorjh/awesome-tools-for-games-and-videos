@@ -6,6 +6,14 @@ Inspect and shrink glTF and GLB models by removing duplicate data and resizing t
 
 Art &amp; 3D · File optimization · 2,201 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/donmccurdy/glTF-Transform/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A supported Node.js release, the glTF Transform command-line tool and a copy of your original asset.

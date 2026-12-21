@@ -6,6 +6,16 @@ Turn a photo or description into an editable 3D prop in Blender. Pin a note to o
 
 Art &amp; 3D · Claude Code plugin · 285 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v3.0.0](https://github.com/elithril/blender-kiln/releases/tag/v3.0.0) · October 30, 2026 · [All releases](https://github.com/elithril/blender-kiln/releases)
+
+> kiln now models for a 3D printer, opens every model of a project in Kiln Studio, and builds and animates characters.
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A browser for the examples. To build a prop, use Claude Code with a subscription or API key, a Blender connector, Blender 4.4 or newer and Python 3.

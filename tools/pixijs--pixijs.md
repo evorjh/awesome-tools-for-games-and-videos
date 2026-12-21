@@ -6,6 +6,16 @@ Draw lots of moving sprites and interactive effects on a 2D canvas.
 
 Games · JavaScript · 49,210 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v8.24.0](https://github.com/pixijs/pixijs/releases/tag/v8.24.0) · December 18, 2026 · [All releases](https://github.com/pixijs/pixijs/releases)
+
+> feat: add renderer.buffer.write and copy for GPU-only buffer contents
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A JavaScript project and a browser. You supply the rules and physics.

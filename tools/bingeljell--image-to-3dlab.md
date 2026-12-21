@@ -6,6 +6,16 @@ Turn a picture into textured 3D models for a game or video. Give a character a s
 
 Art &amp; 3D · Local 3D studio · 1,493 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v0.7.0](https://github.com/Bingeljell/image-to-3dlab/releases/tag/v0.7.0) · December 3, 2026 · [All releases](https://github.com/Bingeljell/image-to-3dlab/releases)
+
+> Build from four pictures, and a steadier studio.
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Install the local studio and choose a model for your hardware. On Apple silicon, Pixal3D needs a local build and about 8.4 GB of downloads for one view. Check each model’s terms before sharing your work.

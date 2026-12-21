@@ -6,6 +6,16 @@ Arrange footage and sound on a timeline in a browser.
 
 Video · Visual editor · 100,787 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v0.3.0](https://github.com/OpenCut-app/OpenCut/releases/tag/v0.3.0) · April 14, 2026 · [All releases](https://github.com/OpenCut-app/OpenCut/releases)
+
+> This release adds masks, a graph editor for keyframe curves, volume and speed controls, preview zoom, canvas backgrounds, stickers, and a lot…
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A supported browser for the web editor. Check the project status before relying on a feature.

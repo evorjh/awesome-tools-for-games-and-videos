@@ -6,6 +6,14 @@ Build a dressed character from four views, adjust its skeleton in Blender and re
 
 Art &amp; 3D · Character animation · 178 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/bakboem/ai-3d-character-pipeline/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Node.js 22.6 or newer for the local viewer. Generating a new character uses Tripo credits. The sample ranger is for local study and testing only.

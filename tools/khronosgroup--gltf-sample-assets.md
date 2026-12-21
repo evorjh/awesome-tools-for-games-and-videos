@@ -6,6 +6,14 @@ Test 3D models with animation, glass, metal and other materials in your own view
 
 Art &amp; 3D · Sample models · 1,215 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/KhronosGroup/glTF-Sample-Assets/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A viewer that opens glTF or GLB files. Each model has its own license and credits in its folder’s README.

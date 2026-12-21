@@ -6,6 +6,16 @@ Generate spoken dialogue and experiment with vocal delivery.
 
 Audio · Python · 29,053 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v0.1.2](https://github.com/resemble-ai/chatterbox/releases/tag/v0.1.2) · June 13, 2025 · [All releases](https://github.com/resemble-ai/chatterbox/releases)
+
+> Feature: Add cpu mps support
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Python and the appropriate speech model. Use only authorized voice references.

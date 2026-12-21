@@ -6,6 +6,14 @@ Model props, animate characters and render complete 3D scenes.
 
 Art &amp; 3D · Visual editor · 24,065 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/blender/blender/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The desktop app. The GitHub repository mirrors Blender’s development site.

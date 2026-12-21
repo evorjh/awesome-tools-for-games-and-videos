@@ -6,6 +6,18 @@ Browse 99 film styles and use their instructions to make animations with Claude 
 
 AI coding · Claude Code · 31,425 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+**[#5 in Rising Stars](../README.md#rising-stars)** · +40 stars (+0.127%) in 4h
+
+## Latest release
+
+[v2.0.0](https://github.com/lemomo-ai/lemo-opuscar/releases/tag/v2.0.0) · November 12, 2026 · [All releases](https://github.com/lemomo-ai/lemo-opuscar/releases)
+
+> 33 new styles, 99 in all, in 15 categories sorted by what the picture looks like.
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A browser for the gallery. To make a film, use Claude Code, Node.js 20+, FFmpeg 7+ and Python 3.11+ or uv. Some styles also need an image generator.

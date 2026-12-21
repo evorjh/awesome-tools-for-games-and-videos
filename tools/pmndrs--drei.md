@@ -6,6 +6,16 @@ Add ready-made camera controls, lighting and model loaders to React Three Fiber.
 
 Art &amp; 3D · React · 10,304 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v10.7.9](https://github.com/pmndrs/drei/releases/tag/v10.7.9) · September 25, 2026 · [All releases](https://github.com/pmndrs/drei/releases)
+
+> AccumulativeShadows: keep scene.environment out of the light map
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A React Three Fiber scene and a compatible version of Drei.

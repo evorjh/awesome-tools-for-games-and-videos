@@ -6,6 +6,14 @@ Create human character models in Blender and give them a skeleton for posing and
 
 Art &amp; 3D · Blender add-on · 896 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v2.0.18](https://github.com/makehumancommunity/mpfb2/releases/tag/v2.0.18) · October 11, 2026 · [All releases](https://github.com/makehumancommunity/mpfb2/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Blender 4.2 or newer and the MPFB extension. You can start without installing the standalone MakeHuman app.

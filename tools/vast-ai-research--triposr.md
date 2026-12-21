@@ -6,6 +6,14 @@ Reconstruct 3D models from a single picture to try out the shape of a prop.
 
 Art &amp; 3D · Image to 3D · 7,741 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/VAST-AI-Research/TripoSR/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Python, PyTorch and the model files. The project reports about 6 GB of graphics memory at its default settings.

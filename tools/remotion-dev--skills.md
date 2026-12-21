@@ -6,6 +6,16 @@ Give a coding assistant guidance on timing, captions and transitions in Remotion
 
 AI coding · Agent skills · 9,890 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+**[#6 in Rising Stars](../README.md#rising-stars)** · +12 stars (+0.121%) in 4h 25m
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/remotion-dev/skills/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 An existing Remotion project and an assistant that supports skills.

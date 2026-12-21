@@ -6,6 +6,18 @@ Build 3D worlds that run in a browser, from a single room to a mountain road.
 
 Games · JavaScript · 121,847 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+**[#17 in Rising Stars](../README.md#rising-stars)** · +14 stars (+0.0115%) in 4h 25m
+
+## Latest release
+
+[r188](https://github.com/mrdoob/three.js/releases/tag/r188) · December 20, 2026 · [All releases](https://github.com/mrdoob/three.js/releases)
+
+> Improve setTime().
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A browser and a JavaScript project. The online editor also works for arranging a scene.

@@ -6,6 +6,14 @@ Start with four animated low-poly characters and a set of weapons and accessorie
 
 Art &amp; 3D · Ready-made models · 73 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Blender or a game engine that imports GLB files. The characters already have skeletons and animations. The included files use the CC0 license.

@@ -6,6 +6,18 @@ Ask a coding agent to build, inspect and test changes in a game or video project
 
 AI coding · Coding agent · 139,408 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+**[#12 in Rising Stars](../README.md#rising-stars)** · +46 stars (+0.033%) in 4h 25m
+
+## Latest release
+
+[rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) · December 17, 2026 · [All releases](https://github.com/openai/codex/releases)
+
+> Restore MCP tools on subsequent turns after temporary HTTP startup failures.
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Codex with a supported sign-in or API setup and a local project folder.

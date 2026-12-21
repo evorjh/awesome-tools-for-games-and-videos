@@ -6,6 +6,14 @@ Draw pixel art, animate sprites and export game-ready sprite sheets.
 
 Art &amp; 3D · Visual editor · 41,705 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v1.3.18.7](https://github.com/aseprite/aseprite/releases/tag/v1.3.18.7) · December 15, 2026 · [All releases](https://github.com/aseprite/aseprite/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Aseprite on desktop. Ready-made builds are sold separately, and source builds have their own terms.

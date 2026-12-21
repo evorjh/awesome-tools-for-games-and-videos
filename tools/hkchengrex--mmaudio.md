@@ -6,6 +6,14 @@ Generate a soundtrack that follows visible actions in a silent video.
 
 Audio · Video to sound · 2,434 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v0.1](https://github.com/hkchengrex/MMAudio/releases/tag/v0.1) · December 7, 2024 · [All releases](https://github.com/hkchengrex/MMAudio/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Python, PyTorch and a compatible graphics card for local use. The published model weights require attribution and are for noncommercial use only.

@@ -6,6 +6,14 @@ Edit several tracks of video, dialogue and music on a desktop.
 
 Video · Visual editor · 6,358 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/KDE/kdenlive/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The Kdenlive desktop app and local media files.

@@ -6,6 +6,16 @@ Paint a 2D level with reusable tiles and mark doors, hazards and starting positi
 
 Games · Level editor · 13,188 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v1.12.2](https://github.com/mapeditor/tiled/releases/tag/v1.12.2) · May 27, 2026 · [All releases](https://github.com/mapeditor/tiled/releases)
+
+> Reduced animated tile marker opacity during terrain editing
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The Tiled desktop editor and a small sheet of tiles. A single image with floor and wall tiles is enough.

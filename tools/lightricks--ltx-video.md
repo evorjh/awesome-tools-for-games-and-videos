@@ -6,6 +6,14 @@ Turn a prompt or a reference image into moving footage.
 
 AI generation · Python · 11,782 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+No full GitHub release found. [Check GitHub releases](https://github.com/Lightricks/LTX-Video/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A compatible video model, Python and a supported GPU, or a hosted example.

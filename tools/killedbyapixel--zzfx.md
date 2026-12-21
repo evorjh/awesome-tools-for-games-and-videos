@@ -6,6 +6,16 @@ Design short game sounds in a browser and play them from a few lines of JavaScri
 
 Audio · Game sounds · 851 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v1.3.0](https://github.com/KilledByAPixel/ZzFX/releases/tag/v1.3.0) · June 30, 2024 · [All releases](https://github.com/KilledByAPixel/ZzFX/releases)
+
+> Implemented biquad filters
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A browser with sound enabled. The sound designer lets you try effects before adding any code.

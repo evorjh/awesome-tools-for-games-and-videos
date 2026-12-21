@@ -6,6 +6,16 @@ Start with working menus, saved settings and transitions between game scenes.
 
 Starters · Godot · 1,002 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[2026.12.1](https://github.com/crystal-bit/godot-game-template/releases/tag/2026.12.1) · December 14, 2026 · [All releases](https://github.com/crystal-bit/godot-game-template/releases)
+
+> Improved gamepad navigation
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A browser to try the demo. The current starter project targets Godot 4.7.

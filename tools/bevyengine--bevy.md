@@ -6,6 +6,14 @@ Build games in Rust by combining small pieces of data and rules that act on them
 
 Games · Rust · 50,656 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v0.20.1](https://github.com/bevyengine/bevy/releases/tag/v0.20.1) · October 28, 2026 · [All releases](https://github.com/bevyengine/bevy/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Rust, Cargo and the platform libraries listed in the setup guide.

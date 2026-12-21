@@ -6,6 +6,18 @@ Generate music from descriptions of style, instruments and mood.
 
 Audio · Music model · 16,344 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+**[#9 in Rising Stars](../README.md#rising-stars)** · +10 stars (+0.0612%) in 4h 25m
+
+## Latest release
+
+[v0.1.8](https://github.com/ACE-Music/ACE-Step-1.5/releases/tag/v0.1.8) · May 18, 2026 · [All releases](https://github.com/ACE-Music/ACE-Step-1.5/releases)
+
+> New generic Dockerfile and CI auto-build workflow.
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The model files and a supported local environment, or a hosted interface.

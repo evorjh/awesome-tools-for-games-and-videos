@@ -6,6 +6,16 @@ Build interactive Three.js scenes out of reusable React components.
 
 Art &amp; 3D · React · 34,533 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v9.8.2](https://github.com/pmndrs/react-three-fiber/releases/tag/v9.8.2) · October 15, 2026 · [All releases](https://github.com/pmndrs/react-three-fiber/releases)
+
+> Removed objects disappear immediately with frameloop="demand" instead of lingering as ghosts.
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A React project with Three.js and a matching version of Fiber.

@@ -6,6 +6,16 @@ Record gameplay, tutorials and voice commentary in a single take.
 
 Video · Screen recording · 81,353 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[33.0.3](https://github.com/obsproject/obs-studio/releases/tag/33.0.3) · November 21, 2026 · [All releases](https://github.com/obsproject/obs-studio/releases)
+
+> Fixed a crash on Windows in 33.0.2 with certain older CPUs
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The desktop app and permission to capture your screen. Add a microphone if you want narration.

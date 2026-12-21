@@ -6,6 +6,18 @@ Turn React components into videos with precise frame timing.
 
 Video · React · 80,607 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+**[#11 in Rising Stars](../README.md#rising-stars)** · +35 stars (+0.0434%) in 4h 25m
+
+## Latest release
+
+[v4.0.550](https://github.com/remotion-dev/remotion/releases/tag/v4.0.550) · December 14, 2026 · [All releases](https://github.com/remotion-dev/remotion/releases)
+
+> Add Banger Elements to the library directory
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Node.js, React and a browser for the preview.

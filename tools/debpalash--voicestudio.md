@@ -6,6 +6,18 @@ Record narration, transcribe dialogue and dub a video into another language on y
 
 Audio · Desktop app · 131,889 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+**[#4 in Rising Stars](../README.md#rising-stars)** · +295 stars (+0.224%) in 4h
+
+## Latest release
+
+[v0.6.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1) · December 12, 2026 · [All releases](https://github.com/debpalash/VoiceStudio/releases)
+
+> Fixed TTS crashing after an offload under low VRAM, Windows ROCm 7 freezing during reference transcription, and audio.cpp engines crashing in Docker…
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The desktop app and a download of your chosen voice model. Local tools work without an account. Paid services are optional.

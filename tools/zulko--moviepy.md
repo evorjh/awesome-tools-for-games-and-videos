@@ -6,6 +6,16 @@ Automate repeated edits across a folder of clips with Python.
 
 Video · Python · 15,371 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v2.2.1](https://github.com/Zulko/moviepy/releases/tag/v2.2.1) · May 21, 2025 · [All releases](https://github.com/Zulko/moviepy/releases)
+
+> handle removed Pillow API
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Python, MoviePy and access to FFmpeg for encoding.

@@ -6,6 +6,14 @@ Schedule notes, synths and rhythmic patterns in the browser.
 
 Audio · JavaScript · 15,103 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[15.1.22](https://github.com/Tonejs/Tone.js/releases/tag/15.1.22) · July 12, 2026 · [All releases](https://github.com/Tonejs/Tone.js/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 JavaScript and a browser. Start audio from a user gesture.

@@ -6,6 +6,16 @@ Record a voice-over, trim pauses and balance dialogue against background sound.
 
 Audio · Audio editor · 19,401 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[Audacity-4.0.2](https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2) · November 2, 2026 · [All releases](https://github.com/audacity/audacity/releases)
+
+> While we work hard to add new features and bring back missing ones in the upcoming 4.1, this patch release fixes many…
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The desktop editor and a microphone or an existing audio recording.

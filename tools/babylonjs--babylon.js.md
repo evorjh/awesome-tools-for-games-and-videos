@@ -6,6 +6,16 @@ Create interactive 3D scenes with cameras, materials and animation.
 
 Games · JavaScript · 26,733 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[9.40.0](https://github.com/BabylonJS/Babylon.js/releases/tag/9.40.0) · December 14, 2026 · [All releases](https://github.com/BabylonJS/Babylon.js/releases)
+
+> Add opt-in lazy pointer-up picking after drags
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The browser playground or a JavaScript project.

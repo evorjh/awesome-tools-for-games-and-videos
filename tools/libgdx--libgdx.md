@@ -6,6 +6,16 @@ Build games in Java for desktop, mobile and web browsers from one project.
 
 Games · Java · 25,638 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[1.14.2](https://github.com/libgdx/libgdx/releases/tag/1.14.2) · June 5, 2026 · [All releases](https://github.com/libgdx/libgdx/releases)
+
+> libGDX 1.14.2 is a minor release containing small fixes and improvements.
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A browser to try the tutorial. To edit the game, use a Java development kit and the libGDX project generator.

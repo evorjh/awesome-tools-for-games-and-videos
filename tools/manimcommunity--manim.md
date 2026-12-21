@@ -6,6 +6,16 @@ Animate equations, geometric shapes and diagrams in Python.
 
 Video · Python · 44,602 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v0.22.1](https://github.com/ManimCommunity/manim/releases/tag/v0.22.1) · October 27, 2026 · [All releases](https://github.com/ManimCommunity/manim/releases)
+
+> Fix ImageMobject rendering with Pillow 13
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Python with Manim Community installed. Some text effects also need LaTeX.

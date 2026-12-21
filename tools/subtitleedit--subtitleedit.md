@@ -6,6 +6,14 @@ Write subtitles, align them with speech and fix lines that disappear too quickly
 
 Video · Captions · 15,403 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v5.5.0](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0) · December 19, 2026 · [All releases](https://github.com/SubtitleEdit/subtitleedit/releases)
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The desktop app and a video with speech. You can start from an empty subtitle file.

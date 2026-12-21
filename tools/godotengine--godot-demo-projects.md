@@ -6,6 +6,16 @@ Explore working Godot projects for movement, lighting and other techniques.
 
 Starters · Godot · 10,005 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[4.7-6ad6167](https://github.com/godotengine/godot-demo-projects/releases/tag/4.7-6ad6167) · July 7, 2026 · [All releases](https://github.com/godotengine/godot-demo-projects/releases)
+
+> Custom Drawing
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The Godot editor. Choose the examples branch that matches your editor version.

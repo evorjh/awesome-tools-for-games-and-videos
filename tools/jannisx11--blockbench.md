@@ -6,6 +6,16 @@ Build low-poly models from simple shapes, paint textures and animate moving part
 
 Art &amp; 3D · Low-poly modeling · 6,392 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v5.2.4](https://github.com/JannisX11/blockbench/releases/tag/v5.2.4) · November 30, 2026 · [All releases](https://github.com/JannisX11/blockbench/releases)
+
+> Fixed texture not displaying correctly in the UV editor in some formats
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 A browser or the desktop editor. Choose a model format that supports the features you plan to export.

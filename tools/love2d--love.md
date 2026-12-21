@@ -6,6 +6,16 @@ Build a 2D game in Lua with drawing, sound and keyboard input.
 
 Games · Lua · 9,091 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[11.5](https://github.com/love2d/love/releases/tag/11.5) · December 3, 2023 · [All releases](https://github.com/love2d/love/releases)
+
+> Fixed running on Windows 7.
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 The LÖVE app and a text editor. Save your Lua code in a file named main.lua inside the game folder.

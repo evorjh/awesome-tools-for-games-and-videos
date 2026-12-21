@@ -6,6 +6,16 @@ Run and combine image, video and audio generation models from Python.
 
 AI generation · Python · 35,149 stars on December 21, 2026
 
+<!-- tool-activity:start -->
+
+## Latest release
+
+[v0.43.0](https://github.com/huggingface/diffusers/releases/tag/v0.43.0) · November 11, 2026 · [All releases](https://github.com/huggingface/diffusers/releases)
+
+> This release adds five modular model integrations for image generation, editing, video with audio, speech-driven animation, and world simulation.
+
+<!-- tool-activity:end -->
+
 ## What you’ll need
 
 Python, PyTorch and model files. Hardware requirements vary by model.
