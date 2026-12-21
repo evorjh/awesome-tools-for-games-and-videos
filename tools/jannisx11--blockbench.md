@@ -1,0 +1,17 @@
+# Blockbench
+
+Build low-poly models from simple shapes, paint textures and animate moving parts.
+
+[JannisX11/blockbench](https://github.com/JannisX11/blockbench) · [Get started](https://blockbench.net/quickstart/) · [Open on Amusehall](https://amusehall.com/tools/#JannisX11/blockbench)
+
+Art &amp; 3D · Low-poly modeling · 6,392 stars on December 20, 2026
+
+## What you’ll need
+
+A browser or the desktop editor. Choose a model format that supports the features you plan to export.
+
+## Try this first
+
+Build a small treasure chest from two boxes. Put the lid’s pivot on the back edge and animate it opening.
+
+[Back to Art and 3D](../README.md#art-and-3d)

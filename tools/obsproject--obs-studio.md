@@ -1,0 +1,17 @@
+# OBS Studio
+
+Record gameplay, tutorials and voice commentary in a single take.
+
+[obsproject/obs-studio](https://github.com/obsproject/obs-studio) · [Get started](https://obsproject.com/kb/quick-start-guide) · [Open on Amusehall](https://amusehall.com/tools/#obsproject/obs-studio)
+
+Video · Screen recording · 81,348 stars on December 20, 2026
+
+## What you’ll need
+
+The desktop app and permission to capture your screen. Add a microphone if you want narration.
+
+## Try this first
+
+Record ten seconds of gameplay in a single window. Play it back and check that the game sound leaves room for your voice.
+
+[Back to Video](../README.md#video)

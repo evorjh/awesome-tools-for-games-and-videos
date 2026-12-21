@@ -1,0 +1,17 @@
+# Polyfork
+
+Browse themed kits of low-poly models and load individual props into a browser scene.
+
+[lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) · [Explore models](https://polyfork.dev/assets) · [Usage terms](https://polyfork.dev/licensing) · [Open on Amusehall](https://amusehall.com/tools/#lucas-martinic/polyfork-catalog)
+
+Art &amp; 3D · Model library · 1,186 stars on December 20, 2026
+
+## What you’ll need
+
+A GLB viewer or a 3D editor. For free model files, check the two licensing options. Sharing the files themselves under CC BY requires credit and a note about any changes.
+
+## Try this first
+
+Choose three props from the same kit. Open them together and compare their scale and colors. Save each model’s credit line with the project.
+
+[Back to Art and 3D](../README.md#art-and-3d)

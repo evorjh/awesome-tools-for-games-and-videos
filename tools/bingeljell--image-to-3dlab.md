@@ -1,0 +1,17 @@
+# AssetFurnace
+
+Turn a picture into textured 3D models for a game or video. Give a character a skeleton, try a walk cycle and export it as a GLB file.
+
+[Bingeljell/image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab) · [Set up the studio](https://github.com/Bingeljell/image-to-3dlab#install) · [Usage terms](https://github.com/Bingeljell/image-to-3dlab#licensing--provenance-non-negotiable) · [Open on Amusehall](https://amusehall.com/tools/#Bingeljell/image-to-3dlab)
+
+Art &amp; 3D · Local 3D studio · 1,493 stars on December 20, 2026
+
+## What you’ll need
+
+Install the local studio and choose a model for your hardware. On Apple silicon, Pixal3D needs a local build and about 8.4 GB of downloads for one view. Check each model’s terms before sharing your work.
+
+## Try this first
+
+Start with a clear picture of a single prop. Rotate the result to inspect the back, export the GLB and open it in Blender to check the shape and textures.
+
+[Back to Art and 3D](../README.md#art-and-3d)

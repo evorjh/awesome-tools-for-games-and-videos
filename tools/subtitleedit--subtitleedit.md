@@ -1,0 +1,17 @@
+# Subtitle Edit
+
+Write subtitles, align them with speech and fix lines that disappear too quickly.
+
+[SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) · [Get started](https://subtitleedit.github.io/subtitleedit/) · [Open on Amusehall](https://amusehall.com/tools/#SubtitleEdit/subtitleedit)
+
+Video · Captions · 15,401 stars on December 20, 2026
+
+## What you’ll need
+
+The desktop app and a video with speech. You can start from an empty subtitle file.
+
+## Try this first
+
+Caption two sentences. Use the audio waveform to place each start time, then watch once without sound and adjust the reading time.
+
+[Back to Video](../README.md#video)
