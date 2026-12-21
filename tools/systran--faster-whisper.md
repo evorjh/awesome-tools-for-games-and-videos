@@ -1,0 +1,21 @@
+# faster-whisper
+
+Transcribe audio with a choice of speed and memory settings.
+
+[SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) · [Project README](https://github.com/SYSTRAN/faster-whisper#readme) · [Open on Amusehall](https://amusehall.com/tools/#SYSTRAN/faster-whisper)
+
+Audio · Python · 27,661 stars on December 20, 2026
+
+## What you’ll need
+
+Python and a supported CPU or GPU configuration.
+
+## Try this first
+
+Compare a short clip with and without silence filtering. Check where the first subtitle starts.
+
+## Made with faster-whisper
+
+- [人是猫 · 文字PV](https://amusehall.com/videos/alt-humans-are-cats/) by -\_TYZQ-\_ · video · [Prompt excerpt](https://amusehall.com/videos/alt-humans-are-cats/#prompt)
+
+[Back to Audio](../README.md#audio)

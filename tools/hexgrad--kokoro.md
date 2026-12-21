@@ -1,0 +1,21 @@
+# Kokoro-82M
+
+Produce short narration tracks using a compact speech model.
+
+[hexgrad/kokoro](https://github.com/hexgrad/kokoro) · [Get started](https://huggingface.co/hexgrad/Kokoro-82M) · [Open on Amusehall](https://amusehall.com/tools/#hexgrad/kokoro)
+
+Audio · Python · 10,938 stars on December 20, 2026
+
+## What you’ll need
+
+Python, a supported voice and language-specific speech dependencies.
+
+## Try this first
+
+Read a short introduction in two available voices. Check names and numbers before recording the rest.
+
+## Made with Kokoro-82M
+
+- [Pusula Arena](https://amusehall.com/games/pusula-arena/) by @cxkki · game
+
+[Back to Audio](../README.md#audio)

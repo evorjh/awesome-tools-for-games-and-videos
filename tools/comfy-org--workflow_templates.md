@@ -1,0 +1,17 @@
+# ComfyUI templates
+
+Browse ready-made workflows for image, video and audio generation.
+
+[Comfy-Org/workflow\_templates](https://github.com/Comfy-Org/workflow_templates) · [Get started](https://docs.comfy.org/interface/features/template) · [Open on Amusehall](https://amusehall.com/tools/#Comfy-Org/workflow_templates)
+
+Starters · Visual editor · 1,612 stars on December 20, 2026
+
+## What you’ll need
+
+ComfyUI and the models required by the template you choose.
+
+## Try this first
+
+Find an image workflow in the template browser and inspect its model list before downloading anything.
+
+[Back to Starters](../README.md#starters)

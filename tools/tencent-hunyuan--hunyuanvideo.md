@@ -1,0 +1,17 @@
+# HunyuanVideo
+
+Generate video from written scene descriptions using Tencent’s model.
+
+[Tencent-Hunyuan/HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) · [Project README](https://github.com/Tencent-Hunyuan/HunyuanVideo#readme) · [Open on Amusehall](https://amusehall.com/tools/#Tencent-Hunyuan/HunyuanVideo)
+
+AI generation · Python · 12,951 stars on December 20, 2026
+
+## What you’ll need
+
+Model weights and a high-memory GPU environment. Read the hardware table before downloading.
+
+## Try this first
+
+Start with the example settings and describe one subject moving across a still background.
+
+[Back to AI generation](../README.md#ai-generation)

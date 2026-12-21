@@ -1,0 +1,21 @@
+# Chatterbox
+
+Generate spoken dialogue and experiment with vocal delivery.
+
+[resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) · [Project README](https://github.com/resemble-ai/chatterbox#readme) · [Open on Amusehall](https://amusehall.com/tools/#resemble-ai/chatterbox)
+
+Audio · Python · 29,044 stars on December 20, 2026
+
+## What you’ll need
+
+Python and the appropriate speech model. Use only authorized voice references.
+
+## Try this first
+
+Render one line with the default settings, then compare how a change in emphasis affects its length.
+
+## Made with Chatterbox
+
+- [Ram Man: Half Goat, Half God](https://amusehall.com/games/ram-man/) by @iaz54 · game
+
+[Back to Audio](../README.md#audio)

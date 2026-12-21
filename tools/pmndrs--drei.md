@@ -1,0 +1,17 @@
+# Drei
+
+Add ready-made camera controls, lighting and model loaders to React Three Fiber.
+
+[pmndrs/drei](https://github.com/pmndrs/drei) · [Get started](https://drei.docs.pmnd.rs/) · [Open on Amusehall](https://amusehall.com/tools/#pmndrs/drei)
+
+Art &amp; 3D · React · 10,303 stars on December 20, 2026
+
+## What you’ll need
+
+A React Three Fiber scene and a compatible version of Drei.
+
+## Try this first
+
+Add orbit controls to a scene with a single object. Limit the zoom so it stays in view.
+
+[Back to Art and 3D](../README.md#art-and-3d)

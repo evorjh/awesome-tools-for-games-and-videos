@@ -1,0 +1,17 @@
+# Wan 2.2
+
+Generate a short video from a text description or a starting image.
+
+[Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) · [Project README](https://github.com/Wan-Video/Wan2.2#readme) · [Open on Amusehall](https://amusehall.com/tools/#Wan-Video/Wan2.2)
+
+AI generation · Python · 20,408 stars on December 20, 2026
+
+## What you’ll need
+
+The matching Wan 2.2 model files and a compatible GPU setup, or a hosted demo.
+
+## Try this first
+
+Choose an image-to-video model. Start with one still and describe a single camera move.
+
+[Back to AI generation](../README.md#ai-generation)

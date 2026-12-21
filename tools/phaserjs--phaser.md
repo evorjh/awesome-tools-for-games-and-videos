@@ -1,0 +1,21 @@
+# Phaser
+
+Make 2D browser games with sprites, tile maps and collisions.
+
+[phaserjs/phaser](https://github.com/phaserjs/phaser) · [Get started](https://phaser.io/oss/docs/phaser/getting-started/making-your-first-phaser-game) · [Open on Amusehall](https://amusehall.com/tools/#phaserjs/phaser)
+
+Games · JavaScript · 41,109 stars on December 20, 2026
+
+## What you’ll need
+
+JavaScript and a browser. Use the online examples or a local web server.
+
+## Try this first
+
+Start with the platform game tutorial and change the jump speed. Check which ledges you can still reach.
+
+## Made with Phaser
+
+- [Trylight](https://amusehall.com/games/trylight/) by @SvitsGames · game
+
+[Back to Games](../README.md#games)

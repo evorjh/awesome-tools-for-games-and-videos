@@ -1,0 +1,23 @@
+name: Suggest a tool
+description: Share a GitHub project for making games or videos.
+title: "Tool suggestion — "
+body:
+  - type: input
+    id: repository
+    attributes:
+      label: GitHub repository
+      placeholder: https://github.com/owner/project
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: What could a creator make with it?
+      description: Give us a concrete first project. Mention any hardware, account or paid service it requires.
+    validations:
+      required: true
+  - type: input
+    id: guide
+    attributes:
+      label: Getting started guide or demo
+      description: Share a public link. If you work on the project, tell us above.

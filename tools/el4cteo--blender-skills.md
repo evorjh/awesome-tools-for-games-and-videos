@@ -1,0 +1,17 @@
+# Blender Agent Skills
+
+Have a coding assistant check an animation frame by frame or confirm that a 3D model exports correctly.
+
+[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) · [Compare results](https://el4cteo.github.io/blender-skills/comparison/) · [Open on Amusehall](https://amusehall.com/tools/#EL4CTEO/blender-skills)
+
+AI coding · Agent skills · 6,937 stars on December 20, 2026
+
+## What you’ll need
+
+Blender 5.2 or 5.3 and a supported assistant such as Codex or Claude Code.
+
+## Try this first
+
+Compare the two versions of the moving product shot. Check whether the object leaves enough room for a headline throughout the shot.
+
+[Back to AI coding](../README.md#ai-coding)

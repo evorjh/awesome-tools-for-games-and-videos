@@ -1,0 +1,17 @@
+# OpenAI Skills
+
+Find reusable instructions and scripts for recurring tasks in Codex.
+
+[openai/skills](https://github.com/openai/skills) · [Project README](https://github.com/openai/skills#readme) · [Open on Amusehall](https://amusehall.com/tools/#openai/skills)
+
+AI coding · Agent skills · 30,573 stars on December 20, 2026
+
+## What you’ll need
+
+Codex and a skill compatible with your project. Inspect its files and requirements first.
+
+## Try this first
+
+Browse the catalog for a task you repeat. Read the skill instructions and test it on a small sample.
+
+[Back to AI coding](../README.md#ai-coding)
