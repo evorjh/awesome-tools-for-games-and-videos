@@ -4,17 +4,17 @@ Turn React components into videos with precise frame timing.
 
 [remotion-dev/remotion](https://github.com/remotion-dev/remotion) · [Get started](https://www.remotion.dev/docs/) · [Open on Amusehall](https://amusehall.com/tools/#remotion-dev/remotion)
 
-Video · React · 80,607 stars on December 21, 2026
+Video · React · 80,834 stars on December 22, 2026
 
 <!-- tool-activity:start -->
 
-**[#11 in Rising Stars](../README.md#rising-stars)** · +35 stars (+0.0434%) in 4h 25m
+**[#14 in Rising Stars](../README.md#rising-stars)** · +227 stars (+0.282%) in 26h 20m
 
 ## Latest release
 
-[v4.0.550](https://github.com/remotion-dev/remotion/releases/tag/v4.0.550) · December 14, 2026 · [All releases](https://github.com/remotion-dev/remotion/releases)
+[v4.0.551](https://github.com/remotion-dev/remotion/releases/tag/v4.0.551) · December 21, 2026 · [All releases](https://github.com/remotion-dev/remotion/releases)
 
-> Add Banger Elements to the library directory
+> Add Google Antigravity plugin and open projects in Antigravity
 
 <!-- tool-activity:end -->
 

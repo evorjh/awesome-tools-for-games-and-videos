@@ -4,7 +4,7 @@ Build a 3D scene selector in React Three Fiber. Each card opens a miniature worl
 
 [amirmushichge/three-small-worlds](https://github.com/amirmushichge/three-small-worlds) · [Explore the scenes](https://three-small-worlds.vercel.app/) · [Usage terms](https://github.com/amirmushichge/three-small-worlds/blob/main/CREDITS.md) · [Open on Amusehall](https://amusehall.com/tools/#amirmushichge/three-small-worlds)
 
-Starters · React and Vite · 28 stars on December 21, 2026
+Starters · React and Vite · 28 stars on December 22, 2026
 
 <!-- tool-activity:start -->
 

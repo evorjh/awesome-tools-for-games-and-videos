@@ -4,9 +4,11 @@ Edit several tracks of video, dialogue and music on a desktop.
 
 [KDE/kdenlive](https://github.com/KDE/kdenlive) · [Get started](https://docs.kdenlive.org/en/getting_started/quickstart.html) · [Open on Amusehall](https://amusehall.com/tools/#KDE/kdenlive)
 
-Video · Visual editor · 6,358 stars on December 21, 2026
+Video · Visual editor · 6,370 stars on December 22, 2026
 
 <!-- tool-activity:start -->
+
+**[#18 in Rising Stars](../README.md#rising-stars)** · +12 stars (+0.189%) in 26h 20m
 
 ## Latest release
 

@@ -4,9 +4,11 @@ Model props, animate characters and render complete 3D scenes.
 
 [blender/blender](https://github.com/blender/blender) · [Get started](https://docs.blender.org/manual/en/latest/getting_started/index.html) · [Open on Amusehall](https://amusehall.com/tools/#blender/blender)
 
-Art &amp; 3D · Visual editor · 24,065 stars on December 21, 2026
+Art &amp; 3D · Visual editor · 24,116 stars on December 22, 2026
 
 <!-- tool-activity:start -->
+
+**[#17 in Rising Stars](../README.md#rising-stars)** · +51 stars (+0.212%) in 26h 20m
 
 ## Latest release
 
@@ -25,10 +27,10 @@ Set two keyframes on the default cube. Move the camera and render one frame to c
 ## Made with Blender
 
 - [Hyderabad in miniature](https://amusehall.com/videos/rd-hyderabad/) by u/skyrams1894 · video
-- [Star Wars Eclipse · Legend Edition](https://amusehall.com/games/eclipse-legend-edition/) by @Capuman · game
+- [Ossaria II — Wings of Dusk](https://amusehall.com/games/ossaria-ii/) by @TokenGremlin · game
 - [Inside a moving subway car](https://amusehall.com/videos/x-metro-carriage/) by Semichenko (@semichenkko) · video · [Prompt excerpt](https://amusehall.com/videos/x-metro-carriage/#prompt)
-- [森语旅人 · Whisperwood Travelers](https://amusehall.com/games/whisperwood-travelers/) by @Re7\_AI · game
+- [Star Wars Eclipse · Legend Edition](https://amusehall.com/games/eclipse-legend-edition/) by @Capuman · game
 
-[View all 57 examples](https://amusehall.com/tools/#blender/blender)
+[View all 58 examples](https://amusehall.com/tools/#blender/blender)
 
 [Back to Art and 3D](../README.md#art-and-3d)

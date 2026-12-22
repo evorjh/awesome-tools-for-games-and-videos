@@ -4,17 +4,17 @@ Create motion graphics and edit footage with HTML and a coding assistant.
 
 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · [Get started](https://hyperframes.studio/) · [Open on Amusehall](https://amusehall.com/tools/#heygen-com/hyperframes)
 
-Video · HTML · 111,178 stars on December 21, 2026
+Video · HTML · 111,726 stars on December 22, 2026
 
 <!-- tool-activity:start -->
 
-**[#7 in Rising Stars](../README.md#rising-stars)** · +114 stars (+0.103%) in 4h 25m
+**[#11 in Rising Stars](../README.md#rising-stars)** · +548 stars (+0.493%) in 26h 20m
 
 ## Latest release
 
-[v0.10.58](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.58) · December 20, 2026 · [All releases](https://github.com/heygen-com/hyperframes/releases)
+[v0.10.60](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.60) · December 21, 2026 · [All releases](https://github.com/heygen-com/hyperframes/releases)
 
-> CLI: Export a PNG background plate alongside a still cutout
+> Studio: useClipboard no longer takes waitForPendingDomEditSaves: remove it when you upgrade.
 
 <!-- tool-activity:end -->
 

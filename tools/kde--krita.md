@@ -4,7 +4,7 @@ Sketch a sequence of shots and add notes about timing, camera movement and dialo
 
 [KDE/krita](https://github.com/KDE/krita) · [Storyboard guide](https://docs.krita.org/en/reference_manual/dockers/storyboard_docker.html) · [Open on Amusehall](https://amusehall.com/tools/#KDE/krita)
 
-Art &amp; 3D · Storyboards · 11,018 stars on December 21, 2026
+Art &amp; 3D · Storyboards · 11,024 stars on December 22, 2026
 
 <!-- tool-activity:start -->
 

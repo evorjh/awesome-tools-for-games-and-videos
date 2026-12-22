@@ -4,7 +4,7 @@ Generate 3D objects from images or text and inspect them from every angle.
 
 [microsoft/TRELLIS](https://github.com/microsoft/TRELLIS) · [Project README](https://github.com/microsoft/TRELLIS#readme) · [Open on Amusehall](https://amusehall.com/tools/#microsoft/TRELLIS)
 
-Art &amp; 3D · Python · 14,635 stars on December 21, 2026
+Art &amp; 3D · Python · 14,655 stars on December 22, 2026
 
 <!-- tool-activity:start -->
 

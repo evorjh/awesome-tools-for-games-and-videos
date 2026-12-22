@@ -4,15 +4,17 @@ Start a browser game with a local development server and build a version you can
 
 [vitejs/vite](https://github.com/vitejs/vite) · [Get started](https://vite.dev/guide/) · [Open on Amusehall](https://amusehall.com/tools/#vitejs/vite)
 
-Starters · Web development · 84,593 stars on December 21, 2026
+Starters · Web development · 84,627 stars on December 22, 2026
 
 <!-- tool-activity:start -->
 
+**[#44 in Rising Stars](../README.md#rising-stars)** · +34 stars (+0.0402%) in 26h 20m
+
 ## Latest release
 
-[v8.4.4](https://github.com/vitejs/vite/releases/tag/v8.4.4) · December 15, 2026 · [All releases](https://github.com/vitejs/vite/releases)
+[create-vite@9.4.2](https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2) · December 21, 2026 · [All releases](https://github.com/vitejs/vite/releases)
 
-> point worker options and /public import errors at the source position
+> create-vite: update to TypeScript 7.1
 
 <!-- tool-activity:end -->
 

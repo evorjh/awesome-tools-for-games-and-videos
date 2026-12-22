@@ -4,7 +4,7 @@ Give a native game a window, graphics, sound and input from keyboards or control
 
 [libsdl-org/SDL](https://github.com/libsdl-org/SDL) · [SDL3 example](https://examples.libsdl.org/SDL3/renderer/01-clear/) · [Open on Amusehall](https://amusehall.com/tools/#libsdl-org/SDL)
 
-Games · C and C++ · 17,245 stars on December 21, 2026
+Games · C and C++ · 17,252 stars on December 22, 2026
 
 <!-- tool-activity:start -->
 

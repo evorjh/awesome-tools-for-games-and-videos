@@ -4,9 +4,11 @@ Pull highlights from a long recording without re-encoding the whole video.
 
 [mifi/lossless-cut](https://github.com/mifi/lossless-cut) · [Get started](https://losslesscut.app/docs/getting-started) · [Open on Amusehall](https://amusehall.com/tools/#mifi/lossless-cut)
 
-Video · Video trimming · 47,364 stars on December 21, 2026
+Video · Video trimming · 47,407 stars on December 22, 2026
 
 <!-- tool-activity:start -->
+
+**[#32 in Rising Stars](../README.md#rising-stars)** · +43 stars (+0.0908%) in 26h 20m
 
 ## Latest release
 

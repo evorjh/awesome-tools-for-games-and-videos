@@ -4,17 +4,17 @@ Write a melody and chords, revise a phrase and generate a song or instrumental t
 
 [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) · [Desktop releases](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases) · [Open on Amusehall](https://amusehall.com/tools/#ACE-Music/ACE-Music-V1-Flash)
 
-Audio · Music model · 6,651 stars on December 21, 2026
+Audio · Music model · 7,577 stars on December 22, 2026
 
 <!-- tool-activity:start -->
 
-**[#1 in Rising Stars](../README.md#rising-stars)** · +259 stars (+4.05%) in 4h
+**[#3 in Rising Stars](../README.md#rising-stars)** · +926 stars (+13.9%) in 26h 20m
 
 ## Latest release
 
-[v0.3.2](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.3.2) · December 17, 2026 · [All releases](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases)
+[v0.3.4](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.3.4) · December 22, 2026 · [All releases](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases)
 
-> This patch improves playback and export, keeps piano roll edits in tune and makes startup failures easier to diagnose.
+> Support opt-in audio Retake duration overrides
 
 <!-- tool-activity:end -->
 

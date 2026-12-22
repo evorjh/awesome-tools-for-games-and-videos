@@ -4,11 +4,11 @@ Have a coding assistant check an animation frame by frame or confirm that a 3D m
 
 [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) · [Compare results](https://el4cteo.github.io/blender-skills/comparison/) · [Open on Amusehall](https://amusehall.com/tools/#EL4CTEO/blender-skills)
 
-AI coding · Agent skills · 6,954 stars on December 21, 2026
+AI coding · Agent skills · 7,055 stars on December 22, 2026
 
 <!-- tool-activity:start -->
 
-**[#3 in Rising Stars](../README.md#rising-stars)** · +17 stars (+0.245%) in 4h
+**[#6 in Rising Stars](../README.md#rising-stars)** · +101 stars (+1.45%) in 26h 20m
 
 ## Latest release
 

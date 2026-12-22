@@ -1,11 +1,11 @@
 {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "tools": [
     {
       "name": "Claude Code",
       "category": "AI coding",
       "repository": "https://github.com/anthropics/claude-code",
-      "stars": 159928,
+      "stars": 160071,
       "setup": "Coding agent",
       "summary": "Work with a coding agent on scene logic, animations and editing scripts.",
       "needs": "Claude Code, supported account access and a project folder.",
@@ -14,13 +14,13 @@
       "amusehall": "https://amusehall.com/tools/#anthropics/claude-code",
       "examples": 92,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
-          "tag": "v2.1.353",
-          "publishedAt": "2026-12-18T20:34:55Z",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
-          "note": "Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn",
-          "day": "2026-12-18"
+          "tag": "v2.1.355",
+          "publishedAt": "2026-12-22T05:55:45Z",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+          "note": "Bug fixes and reliability improvements",
+          "day": "2026-12-21"
         }
       }
     },
@@ -28,7 +28,7 @@
       "name": "ComfyUI",
       "category": "AI generation",
       "repository": "https://github.com/Comfy-Org/ComfyUI",
-      "stars": 152249,
+      "stars": 152438,
       "setup": "Visual editor",
       "summary": "Connect models, images and editing steps into a reusable image or video workflow.",
       "needs": "A local installation with suitable models and hardware, or access to a hosted workspace.",
@@ -37,7 +37,7 @@
       "amusehall": "https://amusehall.com/tools/#Comfy-Org/ComfyUI",
       "examples": 16,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v0.49.0",
           "publishedAt": "2026-12-15T01:20:26Z",
@@ -51,7 +51,7 @@
       "name": "Codex",
       "category": "AI coding",
       "repository": "https://github.com/openai/codex",
-      "stars": 139408,
+      "stars": 139586,
       "setup": "Coding agent",
       "summary": "Ask a coding agent to build, inspect and test changes in a game or video project.",
       "needs": "Codex with a supported sign-in or API setup and a local project folder.",
@@ -60,7 +60,7 @@
       "amusehall": "https://amusehall.com/tools/#openai/codex",
       "examples": 57,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "rust-v0.179.0",
           "publishedAt": "2026-12-17T22:51:58Z",
@@ -74,7 +74,7 @@
       "name": "VoiceStudio",
       "category": "Audio",
       "repository": "https://github.com/debpalash/VoiceStudio",
-      "stars": 131889,
+      "stars": 133690,
       "setup": "Desktop app",
       "summary": "Record narration, transcribe dialogue and dub a video into another language on your computer.",
       "needs": "The desktop app and a download of your chosen voice model. Local tools work without an account. Paid services are optional.",
@@ -83,7 +83,7 @@
       "amusehall": "https://amusehall.com/tools/#debpalash/VoiceStudio",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v0.6.1",
           "publishedAt": "2026-12-12T18:17:55Z",
@@ -97,7 +97,7 @@
       "name": "Godot",
       "category": "Games",
       "repository": "https://github.com/godotengine/godot",
-      "stars": 122581,
+      "stars": 122659,
       "setup": "Visual editor",
       "summary": "Build a 2D or 3D game with a scene editor, scripting and built-in physics.",
       "needs": "The Godot editor and a little GDScript or C# for game logic.",
@@ -106,7 +106,7 @@
       "amusehall": "https://amusehall.com/tools/#godotengine/godot",
       "examples": 10,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "4.8-stable",
           "publishedAt": "2026-12-10T19:16:23Z",
@@ -120,16 +120,16 @@
       "name": "Three.js",
       "category": "Games",
       "repository": "https://github.com/mrdoob/three.js",
-      "stars": 121847,
+      "stars": 122019,
       "setup": "JavaScript",
       "summary": "Build 3D worlds that run in a browser, from a single room to a mountain road.",
       "needs": "A browser and a JavaScript project. The online editor also works for arranging a scene.",
       "first": "Create a box, then move the camera around it. Add a floor and one light so you can see how shadows change.",
       "guide": "https://threejs.org/manual/pages/creating-a-scene.html",
       "amusehall": "https://amusehall.com/tools/#mrdoob/three.js",
-      "examples": 138,
+      "examples": 140,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "r188",
           "publishedAt": "2026-12-21T04:44:54Z",
@@ -143,7 +143,7 @@
       "name": "Whisper",
       "category": "Audio",
       "repository": "https://github.com/openai/whisper",
-      "stars": 115223,
+      "stars": 115310,
       "setup": "Python",
       "summary": "Transcribe dialogue and create timed subtitles from recordings.",
       "needs": "Python, FFmpeg and a downloaded Whisper model. Smaller models require fewer resources.",
@@ -152,7 +152,7 @@
       "amusehall": "https://amusehall.com/tools/#openai/whisper",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v20250625",
           "publishedAt": "2025-06-26T01:06:09Z",
@@ -166,7 +166,7 @@
       "name": "HyperFrames",
       "category": "Video",
       "repository": "https://github.com/heygen-com/hyperframes",
-      "stars": 111178,
+      "stars": 111726,
       "setup": "HTML",
       "summary": "Create motion graphics and edit footage with HTML and a coding assistant.",
       "needs": "Node.js and a browser for previews. An AI assistant is optional for writing the HTML.",
@@ -175,13 +175,13 @@
       "amusehall": "https://amusehall.com/tools/#heygen-com/hyperframes",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
-          "tag": "v0.10.58",
-          "publishedAt": "2026-12-20T21:18:18Z",
-          "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.58",
-          "note": "CLI: Export a PNG background plate alongside a still cutout",
-          "day": "2026-12-20"
+          "tag": "v0.10.60",
+          "publishedAt": "2026-12-22T03:41:38Z",
+          "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.60",
+          "note": "Studio: useClipboard no longer takes waitForPendingDomEditSaves: remove it when you upgrade.",
+          "day": "2026-12-21"
         }
       }
     },
@@ -189,7 +189,7 @@
       "name": "OpenCut",
       "category": "Video",
       "repository": "https://github.com/OpenCut-app/OpenCut",
-      "stars": 100787,
+      "stars": 100842,
       "setup": "Visual editor",
       "summary": "Arrange footage and sound on a timeline in a browser.",
       "needs": "A supported browser for the web editor. Check the project status before relying on a feature.",
@@ -198,7 +198,7 @@
       "amusehall": "https://amusehall.com/tools/#OpenCut-app/OpenCut",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v0.3.0",
           "publishedAt": "2026-04-15T02:04:44Z",
@@ -212,7 +212,7 @@
       "name": "OpenMontage",
       "category": "AI generation",
       "repository": "https://github.com/OpenMontageInc/OpenMontage",
-      "stars": 90072,
+      "stars": 90315,
       "setup": "Video production",
       "summary": "Turn a brief into a script, scene plan, narration and edited video with AI assistants.",
       "needs": "The Studio app or a source setup with Python, Node.js and FFmpeg. Local models are an option. Hosted generation may require a provider account or credits.",
@@ -221,7 +221,7 @@
       "amusehall": "https://amusehall.com/tools/#OpenMontageInc/OpenMontage",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -229,7 +229,7 @@
       "name": "Vite",
       "category": "Starters",
       "repository": "https://github.com/vitejs/vite",
-      "stars": 84593,
+      "stars": 84627,
       "setup": "Web development",
       "summary": "Start a browser game with a local development server and build a version you can share.",
       "needs": "A supported version of Node.js, a terminal and a browser. The vanilla JavaScript template works without a framework.",
@@ -238,13 +238,13 @@
       "amusehall": "https://amusehall.com/tools/#vitejs/vite",
       "examples": 14,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
-          "tag": "v8.4.4",
-          "publishedAt": "2026-12-15T11:26:29Z",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4",
-          "note": "point worker options and /public import errors at the source position",
-          "day": "2026-12-15"
+          "tag": "create-vite@9.4.2",
+          "publishedAt": "2026-12-21T08:39:02Z",
+          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2",
+          "note": "create-vite: update to TypeScript 7.1",
+          "day": "2026-12-21"
         }
       }
     },
@@ -252,7 +252,7 @@
       "name": "OBS Studio",
       "category": "Video",
       "repository": "https://github.com/obsproject/obs-studio",
-      "stars": 81353,
+      "stars": 81429,
       "setup": "Screen recording",
       "summary": "Record gameplay, tutorials and voice commentary in a single take.",
       "needs": "The desktop app and permission to capture your screen. Add a microphone if you want narration.",
@@ -261,7 +261,7 @@
       "amusehall": "https://amusehall.com/tools/#obsproject/obs-studio",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "33.0.3",
           "publishedAt": "2026-11-22T02:06:35Z",
@@ -275,7 +275,7 @@
       "name": "Remotion",
       "category": "Video",
       "repository": "https://github.com/remotion-dev/remotion",
-      "stars": 80607,
+      "stars": 80834,
       "setup": "React",
       "summary": "Turn React components into videos with precise frame timing.",
       "needs": "Node.js, React and a browser for the preview.",
@@ -284,13 +284,13 @@
       "amusehall": "https://amusehall.com/tools/#remotion-dev/remotion",
       "examples": 2,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
-          "tag": "v4.0.550",
-          "publishedAt": "2026-12-14T14:19:08Z",
-          "url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.550",
-          "note": "Add Banger Elements to the library directory",
-          "day": "2026-12-14"
+          "tag": "v4.0.551",
+          "publishedAt": "2026-12-21T15:32:23Z",
+          "url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.551",
+          "note": "Add Google Antigravity plugin and open projects in Antigravity",
+          "day": "2026-12-21"
         }
       }
     },
@@ -298,7 +298,7 @@
       "name": "Anime.js",
       "category": "Art & 3D",
       "repository": "https://github.com/juliangarnier/anime",
-      "stars": 76230,
+      "stars": 76286,
       "setup": "JavaScript",
       "summary": "Animate text, web elements and vector drawings on a timeline.",
       "needs": "JavaScript and a browser.",
@@ -307,7 +307,7 @@
       "amusehall": "https://amusehall.com/tools/#juliangarnier/anime",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v5.1.0",
           "publishedAt": "2026-12-16T11:14:29Z",
@@ -321,7 +321,7 @@
       "name": "FFmpeg",
       "category": "Video",
       "repository": "https://github.com/FFmpeg/FFmpeg",
-      "stars": 70024,
+      "stars": 70115,
       "setup": "Command line",
       "summary": "Cut, convert and combine video, sound and image sequences.",
       "needs": "An FFmpeg build for your operating system and a terminal.",
@@ -330,7 +330,7 @@
       "amusehall": "https://amusehall.com/tools/#FFmpeg/FFmpeg",
       "examples": 8,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -338,7 +338,7 @@
       "name": "Bevy",
       "category": "Games",
       "repository": "https://github.com/bevyengine/bevy",
-      "stars": 50656,
+      "stars": 50708,
       "setup": "Rust",
       "summary": "Build games in Rust by combining small pieces of data and rules that act on them.",
       "needs": "Rust, Cargo and the platform libraries listed in the setup guide.",
@@ -347,7 +347,7 @@
       "amusehall": "https://amusehall.com/tools/#bevyengine/bevy",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v0.20.1",
           "publishedAt": "2026-10-28T22:05:06Z",
@@ -361,7 +361,7 @@
       "name": "PixiJS",
       "category": "Games",
       "repository": "https://github.com/pixijs/pixijs",
-      "stars": 49210,
+      "stars": 49247,
       "setup": "JavaScript",
       "summary": "Draw lots of moving sprites and interactive effects on a 2D canvas.",
       "needs": "A JavaScript project and a browser. You supply the rules and physics.",
@@ -370,7 +370,7 @@
       "amusehall": "https://amusehall.com/tools/#pixijs/pixijs",
       "examples": 3,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v8.24.0",
           "publishedAt": "2026-12-18T20:24:03Z",
@@ -384,7 +384,7 @@
       "name": "LosslessCut",
       "category": "Video",
       "repository": "https://github.com/mifi/lossless-cut",
-      "stars": 47364,
+      "stars": 47407,
       "setup": "Video trimming",
       "summary": "Pull highlights from a long recording without re-encoding the whole video.",
       "needs": "The desktop app and a compatible video file. In lossless mode, the available cut points depend on the file’s keyframes.",
@@ -393,7 +393,7 @@
       "amusehall": "https://amusehall.com/tools/#mifi/lossless-cut",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v3.70.2",
           "publishedAt": "2026-10-28T06:48:01Z",
@@ -407,7 +407,7 @@
       "name": "Manim",
       "category": "Video",
       "repository": "https://github.com/ManimCommunity/manim",
-      "stars": 44602,
+      "stars": 44658,
       "setup": "Python",
       "summary": "Animate equations, geometric shapes and diagrams in Python.",
       "needs": "Python with Manim Community installed. Some text effects also need LaTeX.",
@@ -416,7 +416,7 @@
       "amusehall": "https://amusehall.com/tools/#ManimCommunity/manim",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v0.22.1",
           "publishedAt": "2026-10-27T20:46:53Z",
@@ -430,7 +430,7 @@
       "name": "Aseprite",
       "category": "Art & 3D",
       "repository": "https://github.com/aseprite/aseprite",
-      "stars": 41705,
+      "stars": 41727,
       "setup": "Visual editor",
       "summary": "Draw pixel art, animate sprites and export game-ready sprite sheets.",
       "needs": "Aseprite on desktop. Ready-made builds are sold separately, and source builds have their own terms.",
@@ -439,7 +439,7 @@
       "amusehall": "https://amusehall.com/tools/#aseprite/aseprite",
       "examples": 1,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v1.3.18.7",
           "publishedAt": "2026-12-15T15:23:23Z",
@@ -453,7 +453,7 @@
       "name": "Phaser",
       "category": "Games",
       "repository": "https://github.com/phaserjs/phaser",
-      "stars": 41112,
+      "stars": 41122,
       "setup": "JavaScript",
       "summary": "Make 2D browser games with sprites, tile maps and collisions.",
       "needs": "JavaScript and a browser. Use the online examples or a local web server.",
@@ -462,7 +462,7 @@
       "amusehall": "https://amusehall.com/tools/#phaserjs/phaser",
       "examples": 1,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v4.3.0",
           "publishedAt": "2026-12-10T16:03:13Z",
@@ -476,7 +476,7 @@
       "name": "MCP for Blender",
       "category": "AI coding",
       "repository": "https://github.com/ahujasid/mcp-for-blender",
-      "stars": 40355,
+      "stars": 40605,
       "setup": "Blender add-on",
       "summary": "Connect an AI assistant to Blender to inspect and edit a scene.",
       "needs": "Blender, the community add-on and a compatible assistant. Review what the connection can execute.",
@@ -485,7 +485,7 @@
       "amusehall": "https://amusehall.com/tools/#ahujasid/mcp-for-blender",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -493,7 +493,7 @@
       "name": "raylib",
       "category": "Games",
       "repository": "https://github.com/raysan5/raylib",
-      "stars": 36057,
+      "stars": 36073,
       "setup": "C",
       "summary": "Write a game loop in C and draw shapes, textures and 3D models.",
       "needs": "A C compiler and raylib, or the online examples for a first look.",
@@ -502,7 +502,7 @@
       "amusehall": "https://amusehall.com/tools/#raysan5/raylib",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "6.2",
           "publishedAt": "2026-10-15T16:17:47Z",
@@ -516,7 +516,7 @@
       "name": "Diffusers",
       "category": "AI generation",
       "repository": "https://github.com/huggingface/diffusers",
-      "stars": 35149,
+      "stars": 35165,
       "setup": "Python",
       "summary": "Run and combine image, video and audio generation models from Python.",
       "needs": "Python, PyTorch and model files. Hardware requirements vary by model.",
@@ -525,7 +525,7 @@
       "amusehall": "https://amusehall.com/tools/#huggingface/diffusers",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v0.43.0",
           "publishedAt": "2026-11-12T05:22:22Z",
@@ -539,7 +539,7 @@
       "name": "React Three Fiber",
       "category": "Art & 3D",
       "repository": "https://github.com/pmndrs/react-three-fiber",
-      "stars": 34533,
+      "stars": 34567,
       "setup": "React",
       "summary": "Build interactive Three.js scenes out of reusable React components.",
       "needs": "A React project with Three.js and a matching version of Fiber.",
@@ -548,7 +548,7 @@
       "amusehall": "https://amusehall.com/tools/#pmndrs/react-three-fiber",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v9.8.2",
           "publishedAt": "2026-10-15T15:35:16Z",
@@ -562,7 +562,7 @@
       "name": "Lemo-Opuscar",
       "category": "AI coding",
       "repository": "https://github.com/lemomo-ai/lemo-opuscar",
-      "stars": 31425,
+      "stars": 31812,
       "setup": "Claude Code",
       "summary": "Browse 99 film styles and use their instructions to make animations with Claude Code.",
       "needs": "A browser for the gallery. To make a film, use Claude Code, Node.js 20+, FFmpeg 7+ and Python 3.11+ or uv. Some styles also need an image generator.",
@@ -572,7 +572,7 @@
       "amusehall": "https://amusehall.com/tools/#lemomo-ai/lemo-opuscar",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v2.0.0",
           "publishedAt": "2026-11-12T08:07:11Z",
@@ -586,7 +586,7 @@
       "name": "OpenAI Skills",
       "category": "AI coding",
       "repository": "https://github.com/openai/skills",
-      "stars": 30586,
+      "stars": 30678,
       "setup": "Agent skills",
       "summary": "Find reusable instructions and scripts for recurring tasks in Codex.",
       "needs": "Codex and a skill compatible with your project. Inspect its files and requirements first.",
@@ -595,7 +595,7 @@
       "amusehall": "https://amusehall.com/tools/#openai/skills",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -603,7 +603,7 @@
       "name": "GDevelop",
       "category": "Games",
       "repository": "https://github.com/4ian/GDevelop",
-      "stars": 30328,
+      "stars": 30375,
       "setup": "Visual editor",
       "summary": "Design games with visual rules for input, collisions and scoring.",
       "needs": "The web or desktop editor. You can start without writing code.",
@@ -612,13 +612,13 @@
       "amusehall": "https://amusehall.com/tools/#4ian/GDevelop",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
-          "tag": "v5.6.289",
-          "publishedAt": "2026-12-09T11:23:56Z",
-          "url": "https://github.com/4ian/GDevelop/releases/tag/v5.6.289",
-          "note": "Optimize GDJS runtime hot paths for JIT and JITless execution",
-          "day": "2026-12-09"
+          "tag": "v5.7.290",
+          "publishedAt": "2026-12-21T12:03:41Z",
+          "url": "https://github.com/4ian/GDevelop/releases/tag/v5.7.290",
+          "note": "You can see 2D (and 3D) effects, on objects or layers, directly from the editor.",
+          "day": "2026-12-21"
         }
       }
     },
@@ -626,7 +626,7 @@
       "name": "Chatterbox",
       "category": "Audio",
       "repository": "https://github.com/resemble-ai/chatterbox",
-      "stars": 29053,
+      "stars": 29105,
       "setup": "Python",
       "summary": "Generate spoken dialogue and experiment with vocal delivery.",
       "needs": "Python and the appropriate speech model. Use only authorized voice references.",
@@ -635,7 +635,7 @@
       "amusehall": "https://amusehall.com/tools/#resemble-ai/chatterbox",
       "examples": 1,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v0.1.2",
           "publishedAt": "2025-06-13T14:42:01Z",
@@ -649,7 +649,7 @@
       "name": "faster-whisper",
       "category": "Audio",
       "repository": "https://github.com/SYSTRAN/faster-whisper",
-      "stars": 27665,
+      "stars": 27693,
       "setup": "Python",
       "summary": "Transcribe audio with a choice of speed and memory settings.",
       "needs": "Python and a supported CPU or GPU configuration.",
@@ -658,7 +658,7 @@
       "amusehall": "https://amusehall.com/tools/#SYSTRAN/faster-whisper",
       "examples": 1,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v1.2.1",
           "publishedAt": "2025-10-31T11:34:00Z",
@@ -672,7 +672,7 @@
       "name": "Babylon.js",
       "category": "Games",
       "repository": "https://github.com/BabylonJS/Babylon.js",
-      "stars": 26733,
+      "stars": 26745,
       "setup": "JavaScript",
       "summary": "Create interactive 3D scenes with cameras, materials and animation.",
       "needs": "The browser playground or a JavaScript project.",
@@ -681,7 +681,7 @@
       "amusehall": "https://amusehall.com/tools/#BabylonJS/Babylon.js",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "9.40.0",
           "publishedAt": "2026-12-14T17:03:54Z",
@@ -695,7 +695,7 @@
       "name": "libGDX",
       "category": "Games",
       "repository": "https://github.com/libgdx/libgdx",
-      "stars": 25638,
+      "stars": 25656,
       "setup": "Java",
       "summary": "Build games in Java for desktop, mobile and web browsers from one project.",
       "needs": "A browser to try the tutorial. To edit the game, use a Java development kit and the libGDX project generator.",
@@ -704,7 +704,7 @@
       "amusehall": "https://amusehall.com/tools/#libgdx/libgdx",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "1.14.2",
           "publishedAt": "2026-06-05T08:18:26Z",
@@ -718,7 +718,7 @@
       "name": "howler.js",
       "category": "Audio",
       "repository": "https://github.com/goldfire/howler.js",
-      "stars": 25498,
+      "stars": 25501,
       "setup": "JavaScript",
       "summary": "Play game sound effects and control loops, fades and spatial audio.",
       "needs": "A JavaScript project, your audio files and a browser.",
@@ -727,7 +727,7 @@
       "amusehall": "https://amusehall.com/tools/#goldfire/howler.js",
       "examples": 1,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v2.2.4",
           "publishedAt": "2023-09-19T15:00:30Z",
@@ -741,7 +741,7 @@
       "name": "HandBrake",
       "category": "Video",
       "repository": "https://github.com/HandBrake/HandBrake",
-      "stars": 25460,
+      "stars": 25483,
       "setup": "Video compression",
       "summary": "Make a smaller copy of a finished video for sharing or playing on a phone.",
       "needs": "The desktop app, a source video and enough space for a separate output file.",
@@ -750,7 +750,7 @@
       "amusehall": "https://amusehall.com/tools/#HandBrake/HandBrake",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "1.12.0",
           "publishedAt": "2026-12-20T19:02:19Z",
@@ -764,16 +764,16 @@
       "name": "Blender",
       "category": "Art & 3D",
       "repository": "https://github.com/blender/blender",
-      "stars": 24065,
+      "stars": 24116,
       "setup": "Visual editor",
       "summary": "Model props, animate characters and render complete 3D scenes.",
       "needs": "The desktop app. The GitHub repository mirrors Blender’s development site.",
       "first": "Set two keyframes on the default cube. Move the camera and render one frame to check the composition.",
       "guide": "https://docs.blender.org/manual/en/latest/getting_started/index.html",
       "amusehall": "https://amusehall.com/tools/#blender/blender",
-      "examples": 57,
+      "examples": 58,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -781,7 +781,7 @@
       "name": "Wan 2.2",
       "category": "AI generation",
       "repository": "https://github.com/Wan-Video/Wan2.2",
-      "stars": 20421,
+      "stars": 20501,
       "setup": "Python",
       "summary": "Generate a short video from a text description or a starting image.",
       "needs": "The matching Wan 2.2 model files and a compatible GPU setup, or a hosted demo.",
@@ -790,7 +790,7 @@
       "amusehall": "https://amusehall.com/tools/#Wan-Video/Wan2.2",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -798,7 +798,7 @@
       "name": "LivePortrait",
       "category": "AI generation",
       "repository": "https://github.com/KlingAIResearch/LivePortrait",
-      "stars": 19815,
+      "stars": 19837,
       "setup": "Python",
       "summary": "Transfer expressions and head movements from a video to a portrait.",
       "needs": "Portrait and motion references you have permission to use, model files and a supported Python setup.",
@@ -807,7 +807,7 @@
       "amusehall": "https://amusehall.com/tools/#KlingAIResearch/LivePortrait",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -815,7 +815,7 @@
       "name": "Audacity",
       "category": "Audio",
       "repository": "https://github.com/audacity/audacity",
-      "stars": 19401,
+      "stars": 19420,
       "setup": "Audio editor",
       "summary": "Record a voice-over, trim pauses and balance dialogue against background sound.",
       "needs": "The desktop editor and a microphone or an existing audio recording.",
@@ -824,7 +824,7 @@
       "amusehall": "https://amusehall.com/tools/#audacity/audacity",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "Audacity-4.0.2",
           "publishedAt": "2026-11-02T10:01:34Z",
@@ -838,7 +838,7 @@
       "name": "Matter.js",
       "category": "Games",
       "repository": "https://github.com/liabru/matter-js",
-      "stars": 18797,
+      "stars": 18804,
       "setup": "2D physics",
       "summary": "Simulate bouncing balls, swinging platforms and stacks of blocks in a browser game.",
       "needs": "A browser for the interactive examples. Use JavaScript to build your own scene.",
@@ -847,7 +847,7 @@
       "amusehall": "https://amusehall.com/tools/#liabru/matter-js",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -855,7 +855,7 @@
       "name": "PlayCanvas Engine",
       "category": "Games",
       "repository": "https://github.com/playcanvas/engine",
-      "stars": 17547,
+      "stars": 17550,
       "setup": "JavaScript",
       "summary": "Create interactive 3D games that run directly in a desktop or mobile browser.",
       "needs": "A modern browser with WebGL 2 or WebGPU support and a text editor for the JavaScript example.",
@@ -864,7 +864,7 @@
       "amusehall": "https://amusehall.com/tools/#playcanvas/engine",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v2.25.0",
           "publishedAt": "2026-12-17T12:54:57Z",
@@ -878,7 +878,7 @@
       "name": "SDL",
       "category": "Games",
       "repository": "https://github.com/libsdl-org/SDL",
-      "stars": 17245,
+      "stars": 17252,
       "setup": "C and C++",
       "summary": "Give a native game a window, graphics, sound and input from keyboards or controllers.",
       "needs": "A browser to inspect the SDL3 example. To build it locally, use a C compiler and the SDL3 development libraries.",
@@ -887,7 +887,7 @@
       "amusehall": "https://amusehall.com/tools/#libsdl-org/SDL",
       "examples": 1,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "release-3.4.22",
           "publishedAt": "2026-12-01T16:46:21Z",
@@ -901,7 +901,7 @@
       "name": "ACE-Step 1.5",
       "category": "Audio",
       "repository": "https://github.com/ACE-Music/ACE-Step-1.5",
-      "stars": 16344,
+      "stars": 16397,
       "setup": "Music model",
       "summary": "Generate music from descriptions of style, instruments and mood.",
       "needs": "The model files and a supported local environment, or a hosted interface.",
@@ -910,7 +910,7 @@
       "amusehall": "https://amusehall.com/tools/#ACE-Music/ACE-Step-1.5",
       "examples": 1,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v0.1.8",
           "publishedAt": "2026-05-18T14:04:34Z",
@@ -924,7 +924,7 @@
       "name": "Shotcut",
       "category": "Video",
       "repository": "https://github.com/mltframework/shotcut",
-      "stars": 16009,
+      "stars": 16020,
       "setup": "Timeline editor",
       "summary": "Cut together multiple video and audio tracks, from a gameplay trailer to a narrated tutorial.",
       "needs": "The Shotcut desktop app and a few clips. Add a separate audio track if you have a voice-over.",
@@ -933,7 +933,7 @@
       "amusehall": "https://amusehall.com/tools/#mltframework/shotcut",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v26.11.15",
           "publishedAt": "2026-11-16T21:01:18Z",
@@ -947,7 +947,7 @@
       "name": "Subtitle Edit",
       "category": "Video",
       "repository": "https://github.com/SubtitleEdit/subtitleedit",
-      "stars": 15403,
+      "stars": 15412,
       "setup": "Captions",
       "summary": "Write subtitles, align them with speech and fix lines that disappear too quickly.",
       "needs": "The desktop app and a video with speech. You can start from an empty subtitle file.",
@@ -956,7 +956,7 @@
       "amusehall": "https://amusehall.com/tools/#SubtitleEdit/subtitleedit",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v5.5.0",
           "publishedAt": "2026-12-19T13:11:10Z",
@@ -970,7 +970,7 @@
       "name": "MoviePy",
       "category": "Video",
       "repository": "https://github.com/Zulko/moviepy",
-      "stars": 15371,
+      "stars": 15382,
       "setup": "Python",
       "summary": "Automate repeated edits across a folder of clips with Python.",
       "needs": "Python, MoviePy and access to FFmpeg for encoding.",
@@ -979,7 +979,7 @@
       "amusehall": "https://amusehall.com/tools/#Zulko/moviepy",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v2.2.1",
           "publishedAt": "2025-05-21T19:31:17Z",
@@ -993,7 +993,7 @@
       "name": "Tone.js",
       "category": "Audio",
       "repository": "https://github.com/Tonejs/Tone.js",
-      "stars": 15103,
+      "stars": 15108,
       "setup": "JavaScript",
       "summary": "Schedule notes, synths and rhythmic patterns in the browser.",
       "needs": "JavaScript and a browser. Start audio from a user gesture.",
@@ -1002,7 +1002,7 @@
       "amusehall": "https://amusehall.com/tools/#Tonejs/Tone.js",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "15.1.22",
           "publishedAt": "2026-07-12T15:06:38Z",
@@ -1016,7 +1016,7 @@
       "name": "TRELLIS",
       "category": "Art & 3D",
       "repository": "https://github.com/microsoft/TRELLIS",
-      "stars": 14635,
+      "stars": 14655,
       "setup": "Python",
       "summary": "Generate 3D objects from images or text and inspect them from every angle.",
       "needs": "The matching model and a compatible NVIDIA GPU setup, or the linked demo.",
@@ -1025,7 +1025,7 @@
       "amusehall": "https://amusehall.com/tools/#microsoft/TRELLIS",
       "examples": 2,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1033,7 +1033,7 @@
       "name": "TRELLIS.2",
       "category": "Art & 3D",
       "repository": "https://github.com/microsoft/TRELLIS.2",
-      "stars": 13852,
+      "stars": 13886,
       "setup": "Image to 3D",
       "summary": "Turn a reference image into textured models with surface detail that reacts to light.",
       "needs": "The documented local setup uses Linux and an NVIDIA graphics card with at least 24 GB of memory. Review the separate licenses for dependencies.",
@@ -1043,7 +1043,7 @@
       "amusehall": "https://amusehall.com/tools/#microsoft/TRELLIS.2",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1051,7 +1051,7 @@
       "name": "Meshroom",
       "category": "Art & 3D",
       "repository": "https://github.com/alicevision/Meshroom",
-      "stars": 13219,
+      "stars": 13227,
       "setup": "Photo scanning",
       "summary": "Reconstruct textured 3D models of real objects from photographs taken at different angles.",
       "needs": "Overlapping photos of a stationary object. The standard reconstruction workflow uses a compatible NVIDIA graphics card for depth maps.",
@@ -1060,7 +1060,7 @@
       "amusehall": "https://amusehall.com/tools/#alicevision/Meshroom",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v2025.1.0",
           "publishedAt": "2025-08-19T09:22:41Z",
@@ -1074,7 +1074,7 @@
       "name": "Tiled",
       "category": "Games",
       "repository": "https://github.com/mapeditor/tiled",
-      "stars": 13188,
+      "stars": 13193,
       "setup": "Level editor",
       "summary": "Paint a 2D level with reusable tiles and mark doors, hazards and starting positions.",
       "needs": "The Tiled desktop editor and a small sheet of tiles. A single image with floor and wall tiles is enough.",
@@ -1083,7 +1083,7 @@
       "amusehall": "https://amusehall.com/tools/#mapeditor/tiled",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v1.12.2",
           "publishedAt": "2026-05-27T15:17:56Z",
@@ -1097,7 +1097,7 @@
       "name": "HunyuanVideo",
       "category": "AI generation",
       "repository": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
-      "stars": 12951,
+      "stars": 12958,
       "setup": "Python",
       "summary": "Generate video from written scene descriptions using Tencent’s model.",
       "needs": "Model weights and a high-memory GPU environment. Read the hardware table before downloading.",
@@ -1106,7 +1106,7 @@
       "amusehall": "https://amusehall.com/tools/#Tencent-Hunyuan/HunyuanVideo",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1114,7 +1114,7 @@
       "name": "Z-Image Turbo",
       "category": "AI generation",
       "repository": "https://github.com/Tongyi-MAI/Z-Image",
-      "stars": 12303,
+      "stars": 12307,
       "setup": "Image model",
       "summary": "Generate reference frames from text to try out lighting and framing before a video shoot.",
       "needs": "The Turbo model and a compatible image workflow. The project describes a local setup with 16 GB of graphics memory.",
@@ -1123,7 +1123,7 @@
       "amusehall": "https://amusehall.com/tools/#Tongyi-MAI/Z-Image",
       "examples": 2,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1131,7 +1131,7 @@
       "name": "LTX-Video",
       "category": "AI generation",
       "repository": "https://github.com/Lightricks/LTX-Video",
-      "stars": 11782,
+      "stars": 11792,
       "setup": "Python",
       "summary": "Turn a prompt or a reference image into moving footage.",
       "needs": "A compatible video model, Python and a supported GPU, or a hosted example.",
@@ -1140,7 +1140,7 @@
       "amusehall": "https://amusehall.com/tools/#Lightricks/LTX-Video",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1148,7 +1148,7 @@
       "name": "Pixelorama",
       "category": "Art & 3D",
       "repository": "https://github.com/Orama-Interactive/Pixelorama",
-      "stars": 11507,
+      "stars": 11521,
       "setup": "Pixel art",
       "summary": "Draw tiny characters, animate their movements and export a sprite sheet for a game.",
       "needs": "A browser for the web editor or the desktop app. A mouse is enough to start.",
@@ -1157,7 +1157,7 @@
       "amusehall": "https://amusehall.com/tools/#Orama-Interactive/Pixelorama",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v1.2.4",
           "publishedAt": "2026-11-03T16:42:49Z",
@@ -1171,7 +1171,7 @@
       "name": "Krita",
       "category": "Art & 3D",
       "repository": "https://github.com/KDE/krita",
-      "stars": 11018,
+      "stars": 11024,
       "setup": "Storyboards",
       "summary": "Sketch a sequence of shots and add notes about timing, camera movement and dialogue.",
       "needs": "The Krita desktop app. Open its Storyboard panel to see the sequence alongside your drawings.",
@@ -1180,7 +1180,7 @@
       "amusehall": "https://amusehall.com/tools/#KDE/krita",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1188,7 +1188,7 @@
       "name": "Kokoro-82M",
       "category": "Audio",
       "repository": "https://github.com/hexgrad/kokoro",
-      "stars": 10940,
+      "stars": 10959,
       "setup": "Python",
       "summary": "Produce short narration tracks using a compact speech model.",
       "needs": "Python, a supported voice and language-specific speech dependencies.",
@@ -1197,7 +1197,7 @@
       "amusehall": "https://amusehall.com/tools/#hexgrad/kokoro",
       "examples": 1,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1205,7 +1205,7 @@
       "name": "LTX-2",
       "category": "AI generation",
       "repository": "https://github.com/Lightricks/LTX-2",
-      "stars": 10741,
+      "stars": 10773,
       "setup": "Python",
       "summary": "Turn text or a reference image into a short video with synchronized sound.",
       "needs": "Python, a supported graphics processor and separate downloads for the video model and text encoder. The model files have their own usage terms.",
@@ -1215,7 +1215,7 @@
       "amusehall": "https://amusehall.com/tools/#Lightricks/LTX-2",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v1.6.3",
           "publishedAt": "2026-11-24T17:23:52Z",
@@ -1229,7 +1229,7 @@
       "name": "Drei",
       "category": "Art & 3D",
       "repository": "https://github.com/pmndrs/drei",
-      "stars": 10304,
+      "stars": 10311,
       "setup": "React",
       "summary": "Add ready-made camera controls, lighting and model loaders to React Three Fiber.",
       "needs": "A React Three Fiber scene and a compatible version of Drei.",
@@ -1238,7 +1238,7 @@
       "amusehall": "https://amusehall.com/tools/#pmndrs/drei",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v10.7.9",
           "publishedAt": "2026-09-25T15:32:38Z",
@@ -1252,7 +1252,7 @@
       "name": "Godot demos",
       "category": "Starters",
       "repository": "https://github.com/godotengine/godot-demo-projects",
-      "stars": 10005,
+      "stars": 10007,
       "setup": "Godot",
       "summary": "Explore working Godot projects for movement, lighting and other techniques.",
       "needs": "The Godot editor. Choose the examples branch that matches your editor version.",
@@ -1261,7 +1261,7 @@
       "amusehall": "https://amusehall.com/tools/#godotengine/godot-demo-projects",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "4.7-6ad6167",
           "publishedAt": "2026-07-07T18:54:51Z",
@@ -1275,7 +1275,7 @@
       "name": "Remotion Skills",
       "category": "AI coding",
       "repository": "https://github.com/remotion-dev/skills",
-      "stars": 9890,
+      "stars": 9971,
       "setup": "Agent skills",
       "summary": "Give a coding assistant guidance on timing, captions and transitions in Remotion.",
       "needs": "An existing Remotion project and an assistant that supports skills.",
@@ -1284,7 +1284,7 @@
       "amusehall": "https://amusehall.com/tools/#remotion-dev/skills",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1292,7 +1292,7 @@
       "name": "LÖVE",
       "category": "Games",
       "repository": "https://github.com/love2d/love",
-      "stars": 9091,
+      "stars": 9094,
       "setup": "Lua",
       "summary": "Build a 2D game in Lua with drawing, sound and keyboard input.",
       "needs": "The LÖVE app and a text editor. Save your Lua code in a file named main.lua inside the game folder.",
@@ -1301,7 +1301,7 @@
       "amusehall": "https://amusehall.com/tools/#love2d/love",
       "examples": 1,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "11.5",
           "publishedAt": "2023-12-03T13:39:06Z",
@@ -1315,7 +1315,7 @@
       "name": "OpenToonz",
       "category": "Video",
       "repository": "https://github.com/opentoonz/opentoonz",
-      "stars": 8563,
+      "stars": 8582,
       "setup": "2D animation",
       "summary": "Draw an animated scene frame by frame and control how long each drawing stays on screen.",
       "needs": "The desktop app and a mouse or drawing tablet. A drawing level holds the individual frames.",
@@ -1324,7 +1324,7 @@
       "amusehall": "https://amusehall.com/tools/#opentoonz/opentoonz",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v1.8.0",
           "publishedAt": "2026-06-19T06:16:15Z",
@@ -1338,7 +1338,7 @@
       "name": "Google model-viewer",
       "category": "Art & 3D",
       "repository": "https://github.com/google/model-viewer",
-      "stars": 8443,
+      "stars": 8453,
       "setup": "Browser viewer",
       "summary": "Preview 3D models in a browser and embed an interactive turntable on a web page.",
       "needs": "A modern browser and a glTF or GLB file. The online editor lets you test the model before writing any HTML.",
@@ -1347,7 +1347,7 @@
       "amusehall": "https://amusehall.com/tools/#google/model-viewer",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v4.4.0",
           "publishedAt": "2026-10-09T20:12:31Z",
@@ -1361,7 +1361,7 @@
       "name": "TripoSR",
       "category": "Art & 3D",
       "repository": "https://github.com/VAST-AI-Research/TripoSR",
-      "stars": 7741,
+      "stars": 7758,
       "setup": "Image to 3D",
       "summary": "Reconstruct 3D models from a single picture to try out the shape of a prop.",
       "needs": "Python, PyTorch and the model files. The project reports about 6 GB of graphics memory at its default settings.",
@@ -1370,7 +1370,48 @@
       "amusehall": "https://amusehall.com/tools/#VAST-AI-Research/TripoSR",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
+        "latest": null
+      }
+    },
+    {
+      "name": "ACE Music V1 Flash",
+      "category": "Audio",
+      "repository": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "stars": 7577,
+      "setup": "Music model",
+      "summary": "Write a melody and chords, revise a phrase and generate a song or instrumental track locally.",
+      "needs": "The desktop app for macOS, Windows or Linux and space for the models it downloads on first launch.",
+      "first": "Make a short instrumental theme. Change the last few notes and play both versions over the same scene.",
+      "guide": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases",
+      "amusehall": "https://amusehall.com/tools/#ACE-Music/ACE-Music-V1-Flash",
+      "examples": 0,
+      "release": {
+        "checked": "2026-12-22",
+        "latest": {
+          "tag": "v0.3.4",
+          "publishedAt": "2026-12-22T06:53:51Z",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.3.4",
+          "note": "Support opt-in audio Retake duration overrides",
+          "day": "2026-12-22"
+        }
+      }
+    },
+    {
+      "name": "Google GNM",
+      "category": "Art & 3D",
+      "repository": "https://github.com/google/GNM",
+      "stars": 7395,
+      "setup": "Facial animation",
+      "summary": "Reconstruct a 3D head from a photo or video and transfer facial expressions to a character with matching controls.",
+      "needs": "Blender to try the four sample avatars. To capture expressions from video, use Google’s Colab notebook or set up Python 3.12 or newer with the model files and FFmpeg.",
+      "first": "Import avatar1.glb into Blender and select the face. In Shape Keys, slide JawDrop from 0 to 1, then try EyesClosedL and EyesClosedR together for a blink. The samples contain controls you can pose, with no recorded animation.",
+      "guide": "https://github.com/google/GNM/releases/tag/openxr-avatars-v1",
+      "terms": "https://github.com/google/GNM/blob/main/LICENSE",
+      "amusehall": "https://amusehall.com/tools/#google/GNM",
+      "examples": 0,
+      "release": {
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1378,7 +1419,7 @@
       "name": "Ren'Py",
       "category": "Games",
       "repository": "https://github.com/renpy/renpy",
-      "stars": 7168,
+      "stars": 7170,
       "setup": "Visual novels",
       "summary": "Write a story with dialogue, character portraits and choices that change the next scene.",
       "needs": "The Ren'Py launcher and a text editor. The included sample stories show how scenes and choices fit together.",
@@ -1387,7 +1428,7 @@
       "amusehall": "https://amusehall.com/tools/#renpy/renpy",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "8.6.2.26112614",
           "publishedAt": "2026-11-27T02:30:32Z",
@@ -1401,7 +1442,7 @@
       "name": "Blender Agent Skills",
       "category": "AI coding",
       "repository": "https://github.com/EL4CTEO/blender-skills",
-      "stars": 6954,
+      "stars": 7055,
       "setup": "Agent skills",
       "summary": "Have a coding assistant check an animation frame by frame or confirm that a 3D model exports correctly.",
       "needs": "Blender 5.2 or 5.3 and a supported assistant such as Codex or Claude Code.",
@@ -1410,7 +1451,7 @@
       "amusehall": "https://amusehall.com/tools/#EL4CTEO/blender-skills",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v2.1.1",
           "publishedAt": "2026-12-16T15:04:17Z",
@@ -1421,33 +1462,28 @@
       }
     },
     {
-      "name": "ACE Music V1 Flash",
-      "category": "Audio",
-      "repository": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "stars": 6651,
-      "setup": "Music model",
-      "summary": "Write a melody and chords, revise a phrase and generate a song or instrumental track locally.",
-      "needs": "The desktop app for macOS, Windows or Linux and space for the models it downloads on first launch.",
-      "first": "Make a short instrumental theme. Change the last few notes and play both versions over the same scene.",
-      "guide": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases",
-      "amusehall": "https://amusehall.com/tools/#ACE-Music/ACE-Music-V1-Flash",
+      "name": "Humanoit",
+      "category": "Art & 3D",
+      "repository": "https://github.com/azakhary/humanoit",
+      "stars": 6449,
+      "setup": "Character creation",
+      "summary": "Design, dress and animate 3D characters in your browser, with detailed controls for faces, hair, clothing and body proportions.",
+      "needs": "Open the hosted editor in desktop Chrome or Edge. Local setup needs separate character files, and cloth simulation requires Humanoit Companion. Check the asset terms before sharing exported 3D models.",
+      "first": "Choose New Project, change the character’s hairstyle and play Idle in the Animation library. Save the editable project before exporting a GLB model.",
+      "guide": "https://humanoit.dev/",
+      "terms": "https://github.com/azakhary/humanoit/blob/main/LICENSES.md",
+      "amusehall": "https://amusehall.com/tools/#azakhary/humanoit",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
-        "latest": {
-          "tag": "v0.3.2",
-          "publishedAt": "2026-12-18T03:30:02Z",
-          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.3.2",
-          "note": "This patch improves playback and export, keeps piano roll edits in tune and makes startup failures easier to diagnose.",
-          "day": "2026-12-17"
-        }
+        "checked": "2026-12-22",
+        "latest": null
       }
     },
     {
       "name": "Rapier",
       "category": "Games",
       "repository": "https://github.com/dimforge/rapier",
-      "stars": 6414,
+      "stars": 6428,
       "setup": "Rust or JavaScript",
       "summary": "Simulate gravity, bouncing objects and joints in 2D or 3D.",
       "needs": "Rust or JavaScript, plus your own way to draw the objects.",
@@ -1456,7 +1492,7 @@
       "amusehall": "https://amusehall.com/tools/#dimforge/rapier",
       "examples": 4,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1464,7 +1500,7 @@
       "name": "Blockbench",
       "category": "Art & 3D",
       "repository": "https://github.com/JannisX11/blockbench",
-      "stars": 6392,
+      "stars": 6397,
       "setup": "Low-poly modeling",
       "summary": "Build low-poly models from simple shapes, paint textures and animate moving parts.",
       "needs": "A browser or the desktop editor. Choose a model format that supports the features you plan to export.",
@@ -1473,7 +1509,7 @@
       "amusehall": "https://amusehall.com/tools/#JannisX11/blockbench",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v5.2.4",
           "publishedAt": "2026-11-30T12:13:53Z",
@@ -1487,7 +1523,7 @@
       "name": "Kdenlive",
       "category": "Video",
       "repository": "https://github.com/KDE/kdenlive",
-      "stars": 6358,
+      "stars": 6370,
       "setup": "Visual editor",
       "summary": "Edit several tracks of video, dialogue and music on a desktop.",
       "needs": "The Kdenlive desktop app and local media files.",
@@ -1496,25 +1532,7 @@
       "amusehall": "https://amusehall.com/tools/#KDE/kdenlive",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
-        "latest": null
-      }
-    },
-    {
-      "name": "Google GNM",
-      "category": "Art & 3D",
-      "repository": "https://github.com/google/GNM",
-      "stars": 6297,
-      "setup": "Facial animation",
-      "summary": "Reconstruct a 3D head from a photo or video and transfer facial expressions to a character with matching controls.",
-      "needs": "Blender to try the four sample avatars. To capture expressions from video, use Google’s Colab notebook or set up Python 3.12 or newer with the model files and FFmpeg.",
-      "first": "Import avatar1.glb into Blender and select the face. In Shape Keys, slide JawDrop from 0 to 1, then try EyesClosedL and EyesClosedR together for a blink. The samples contain controls you can pose, with no recorded animation.",
-      "guide": "https://github.com/google/GNM/releases/tag/openxr-avatars-v1",
-      "terms": "https://github.com/google/GNM/blob/main/LICENSE",
-      "amusehall": "https://amusehall.com/tools/#google/GNM",
-      "examples": 0,
-      "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1522,7 +1540,7 @@
       "name": "chaiNNer",
       "category": "AI generation",
       "repository": "https://github.com/chaiNNer-org/chaiNNer",
-      "stars": 6252,
+      "stars": 6255,
       "setup": "Desktop app",
       "summary": "Enlarge images and video frames by connecting a few visual steps, then reuse the same settings for a whole folder.",
       "needs": "The desktop app, a compatible processing package and an upscaling model. Check the model’s terms before using the results in a project.",
@@ -1531,7 +1549,7 @@
       "amusehall": "https://amusehall.com/tools/#chaiNNer-org/chaiNNer",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v0.26.1",
           "publishedAt": "2026-10-27T19:17:24Z",
@@ -1542,28 +1560,10 @@
       }
     },
     {
-      "name": "Humanoit",
-      "category": "Art & 3D",
-      "repository": "https://github.com/azakhary/humanoit",
-      "stars": 5620,
-      "setup": "Character creation",
-      "summary": "Design, dress and animate 3D characters in your browser, with detailed controls for faces, hair, clothing and body proportions.",
-      "needs": "Open the hosted editor in desktop Chrome or Edge. Local setup needs separate character files, and cloth simulation requires Humanoit Companion. Check the asset terms before sharing exported 3D models.",
-      "first": "Choose New Project, change the character’s hairstyle and play Idle in the Animation library. Save the editable project before exporting a GLB model.",
-      "guide": "https://humanoit.dev/",
-      "terms": "https://github.com/azakhary/humanoit/blob/main/LICENSES.md",
-      "amusehall": "https://amusehall.com/tools/#azakhary/humanoit",
-      "examples": 0,
-      "release": {
-        "checked": "2026-12-21",
-        "latest": null
-      }
-    },
-    {
       "name": "Mesh2Motion",
       "category": "Art & 3D",
       "repository": "https://github.com/Mesh2Motion/mesh2motion-app",
-      "stars": 3942,
+      "stars": 3948,
       "setup": "Character animation",
       "summary": "Fit a skeleton to a 3D character and export movements for a game or animated shot.",
       "needs": "A browser and a GLB or glTF character that fits one of the available skeletons.",
@@ -1572,7 +1572,7 @@
       "amusehall": "https://amusehall.com/tools/#Mesh2Motion/mesh2motion-app",
       "examples": 1,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1580,7 +1580,7 @@
       "name": "MMAudio",
       "category": "Audio",
       "repository": "https://github.com/hkchengrex/MMAudio",
-      "stars": 2434,
+      "stars": 2444,
       "setup": "Video to sound",
       "summary": "Generate a soundtrack that follows visible actions in a silent video.",
       "needs": "Python, PyTorch and a compatible graphics card for local use. The published model weights require attribution and are for noncommercial use only.",
@@ -1590,7 +1590,7 @@
       "amusehall": "https://amusehall.com/tools/#hkchengrex/MMAudio",
       "examples": 1,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v0.1",
           "publishedAt": "2024-12-07T19:33:18Z",
@@ -1604,7 +1604,7 @@
       "name": "glTF Transform",
       "category": "Art & 3D",
       "repository": "https://github.com/donmccurdy/glTF-Transform",
-      "stars": 2201,
+      "stars": 2203,
       "setup": "File optimization",
       "summary": "Inspect and shrink glTF and GLB models by removing duplicate data and resizing textures.",
       "needs": "A supported Node.js release, the glTF Transform command-line tool and a copy of your original asset.",
@@ -1613,7 +1613,7 @@
       "amusehall": "https://amusehall.com/tools/#donmccurdy/glTF-Transform",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1621,7 +1621,7 @@
       "name": "Scarlet",
       "category": "Video",
       "repository": "https://github.com/Forward-Future/scarlet",
-      "stars": 2120,
+      "stars": 2154,
       "setup": "Desktop editor",
       "summary": "Find a take by searching the transcript, ask for a cut and compare it with the original footage.",
       "needs": "The desktop editor and a compatible model connection for AI edits. Local transcription downloads a speech model on first use.",
@@ -1630,13 +1630,13 @@
       "amusehall": "https://amusehall.com/tools/#Forward-Future/scarlet",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
-          "tag": "v0.1.1532",
-          "publishedAt": "2026-12-21T06:12:32Z",
-          "url": "https://github.com/Forward-Future/scarlet/releases/tag/v0.1.1532",
+          "tag": "v0.1.1543",
+          "publishedAt": "2026-12-22T07:25:40Z",
+          "url": "https://github.com/Forward-Future/scarlet/releases/tag/v0.1.1543",
           "note": "",
-          "day": "2026-12-21"
+          "day": "2026-12-22"
         }
       }
     },
@@ -1654,7 +1654,7 @@
       "amusehall": "https://amusehall.com/tools/#phaserjs/examples",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1662,7 +1662,7 @@
       "name": "ComfyUI templates",
       "category": "Starters",
       "repository": "https://github.com/Comfy-Org/workflow_templates",
-      "stars": 1613,
+      "stars": 1615,
       "setup": "Visual editor",
       "summary": "Browse ready-made workflows for image, video and audio generation.",
       "needs": "ComfyUI and the models required by the template you choose.",
@@ -1671,13 +1671,13 @@
       "amusehall": "https://amusehall.com/tools/#Comfy-Org/workflow_templates",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
-          "tag": "v0.11.142",
-          "publishedAt": "2026-12-18T17:54:50Z",
-          "url": "https://github.com/Comfy-Org/workflow_templates/releases/tag/v0.11.142",
-          "note": "Update workflow catalog for 0.11.142",
-          "day": "2026-12-18"
+          "tag": "v0.11.144",
+          "publishedAt": "2026-12-21T17:46:33Z",
+          "url": "https://github.com/Comfy-Org/workflow_templates/releases/tag/v0.11.144",
+          "note": "ci(templates): validate subgraph labels against loaded models and instance titles",
+          "day": "2026-12-21"
         }
       }
     },
@@ -1685,7 +1685,7 @@
       "name": "AssetFurnace",
       "category": "Art & 3D",
       "repository": "https://github.com/Bingeljell/image-to-3dlab",
-      "stars": 1493,
+      "stars": 1502,
       "setup": "Local 3D studio",
       "summary": "Turn a picture into textured 3D models for a game or video. Give a character a skeleton, try a walk cycle and export it as a GLB file.",
       "needs": "Install the local studio and choose a model for your hardware. On Apple silicon, Pixal3D needs a local build and about 8.4 GB of downloads for one view. Check each model’s terms before sharing your work.",
@@ -1695,7 +1695,7 @@
       "amusehall": "https://amusehall.com/tools/#Bingeljell/image-to-3dlab",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v0.7.0",
           "publishedAt": "2026-12-03T09:17:36Z",
@@ -1709,7 +1709,7 @@
       "name": "glTF Sample Assets",
       "category": "Art & 3D",
       "repository": "https://github.com/KhronosGroup/glTF-Sample-Assets",
-      "stars": 1215,
+      "stars": 1220,
       "setup": "Sample models",
       "summary": "Test 3D models with animation, glass, metal and other materials in your own viewer or engine.",
       "needs": "A viewer that opens glTF or GLB files. Each model has its own license and credits in its folder’s README.",
@@ -1719,7 +1719,7 @@
       "amusehall": "https://amusehall.com/tools/#KhronosGroup/glTF-Sample-Assets",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1727,7 +1727,7 @@
       "name": "Polyfork",
       "category": "Art & 3D",
       "repository": "https://github.com/lucas-martinic/polyfork-catalog",
-      "stars": 1188,
+      "stars": 1195,
       "setup": "Model library",
       "summary": "Browse themed kits of low-poly models and load individual props into a browser scene.",
       "needs": "A GLB viewer or a 3D editor. For free model files, check the two licensing options. Sharing the files themselves under CC BY requires credit and a note about any changes.",
@@ -1737,7 +1737,7 @@
       "amusehall": "https://amusehall.com/tools/#lucas-martinic/polyfork-catalog",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1745,7 +1745,7 @@
       "name": "Godot Game Template",
       "category": "Starters",
       "repository": "https://github.com/crystal-bit/godot-game-template",
-      "stars": 1002,
+      "stars": 1004,
       "setup": "Godot",
       "summary": "Start with working menus, saved settings and transitions between game scenes.",
       "needs": "A browser to try the demo. The current starter project targets Godot 4.7.",
@@ -1754,7 +1754,7 @@
       "amusehall": "https://amusehall.com/tools/#crystal-bit/godot-game-template",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "2026.12.1",
           "publishedAt": "2026-12-14T18:11:46Z",
@@ -1768,7 +1768,7 @@
       "name": "MPFB",
       "category": "Art & 3D",
       "repository": "https://github.com/makehumancommunity/mpfb2",
-      "stars": 896,
+      "stars": 910,
       "setup": "Blender add-on",
       "summary": "Create human character models in Blender and give them a skeleton for posing and animation.",
       "needs": "Blender 4.2 or newer and the MPFB extension. You can start without installing the standalone MakeHuman app.",
@@ -1777,7 +1777,7 @@
       "amusehall": "https://amusehall.com/tools/#makehumancommunity/mpfb2",
       "examples": 1,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v2.0.18",
           "publishedAt": "2026-10-11T12:49:54Z",
@@ -1791,7 +1791,7 @@
       "name": "ZzFX",
       "category": "Audio",
       "repository": "https://github.com/KilledByAPixel/ZzFX",
-      "stars": 851,
+      "stars": 855,
       "setup": "Game sounds",
       "summary": "Design short game sounds in a browser and play them from a few lines of JavaScript.",
       "needs": "A browser with sound enabled. The sound designer lets you try effects before adding any code.",
@@ -1800,13 +1800,37 @@
       "amusehall": "https://amusehall.com/tools/#KilledByAPixel/ZzFX",
       "examples": 1,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v1.3.0",
           "publishedAt": "2024-07-01T03:48:18Z",
           "url": "https://github.com/KilledByAPixel/ZzFX/releases/tag/v1.3.0",
           "note": "Implemented biquad filters",
           "day": "2024-06-30"
+        }
+      }
+    },
+    {
+      "name": "OrkasVideoStudio",
+      "category": "Video",
+      "repository": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+      "stars": 732,
+      "setup": "Command line",
+      "summary": "Use a coding assistant to cut highlights from your footage, add captions and check the finished MP4.",
+      "needs": "Node.js 22 or newer, FFmpeg and ffprobe. Local cuts need no Orkas account or API key. Your coding assistant and optional services for generating images, video or speech may cost extra.",
+      "first": "Pick a jump in a gameplay recording. Ask your assistant to save the two seconds before takeoff and the three seconds after it as a new MP4. Watch the landing and listen for the impact.",
+      "guide": "https://github.com/Orkas-AI/Orkas-VideoStudio#npm",
+      "terms": "https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/LICENSE",
+      "amusehall": "https://amusehall.com/tools/#Orkas-AI/Orkas-VideoStudio",
+      "examples": 0,
+      "release": {
+        "checked": "2026-12-22",
+        "latest": {
+          "tag": "v2026.12.10",
+          "publishedAt": "2026-12-10T07:10:37Z",
+          "url": "https://github.com/Orkas-AI/Orkas-VideoStudio/releases/tag/v2026.12.10",
+          "note": "Generate word-timed captions from a transcript, highlight key words, and add timed headings to a finished video.",
+          "day": "2026-12-10"
         }
       }
     },
@@ -1823,7 +1847,7 @@
       "amusehall": "https://amusehall.com/tools/#maloyan/manim-web",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v0.42.0",
           "publishedAt": "2026-11-15T00:16:43Z",
@@ -1837,7 +1861,7 @@
       "name": "Blender Kiln",
       "category": "Art & 3D",
       "repository": "https://github.com/elithril/blender-kiln",
-      "stars": 285,
+      "stars": 286,
       "setup": "Claude Code plugin",
       "summary": "Turn a photo or description into an editable 3D prop in Blender. Pin a note to one part and compare the model before and after the edit.",
       "needs": "A browser for the examples. To build a prop, use Claude Code with a subscription or API key, a Blender connector, Blender 4.4 or newer and Python 3.",
@@ -1847,7 +1871,7 @@
       "amusehall": "https://amusehall.com/tools/#elithril/blender-kiln",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v3.0.0",
           "publishedAt": "2026-10-30T10:43:30Z",
@@ -1871,7 +1895,7 @@
       "amusehall": "https://amusehall.com/tools/#bakboem/ai-3d-character-pipeline",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1879,7 +1903,7 @@
       "name": "Poly Haven",
       "category": "Art & 3D",
       "repository": "https://github.com/Poly-Haven/polyhaven.com",
-      "stars": 95,
+      "stars": 96,
       "setup": "Model library",
       "summary": "Find realistic 3D models, surface textures and panoramic lighting for games and film scenes.",
       "needs": "Browse the site to download individual CC0 assets. GitHub hosts the website source. A 3D editor such as Blender can open the models.",
@@ -1889,7 +1913,7 @@
       "amusehall": "https://amusehall.com/tools/#Poly-Haven/polyhaven.com",
       "examples": 3,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1906,7 +1930,7 @@
       "amusehall": "https://amusehall.com/tools/#remotion-dev/template-helloworld",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1914,7 +1938,7 @@
       "name": "KayKit Adventurers",
       "category": "Art & 3D",
       "repository": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
-      "stars": 73,
+      "stars": 74,
       "setup": "Ready-made models",
       "summary": "Start with four animated low-poly characters and a set of weapons and accessories.",
       "needs": "Blender or a game engine that imports GLB files. The characters already have skeletons and animations. The included files use the CC0 license.",
@@ -1924,7 +1948,7 @@
       "amusehall": "https://amusehall.com/tools/#KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1942,7 +1966,7 @@
       "amusehall": "https://amusehall.com/tools/#KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -1960,7 +1984,7 @@
       "amusehall": "https://amusehall.com/tools/#mintdotgg/mint-blender-addon",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": {
           "tag": "v0.2.0",
           "publishedAt": "2026-12-18T05:40:19Z",
@@ -1984,7 +2008,7 @@
       "amusehall": "https://amusehall.com/tools/#KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -2002,7 +2026,7 @@
       "amusehall": "https://amusehall.com/tools/#amirmushichge/three-small-worlds",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     },
@@ -2020,7 +2044,7 @@
       "amusehall": "https://amusehall.com/tools/#KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0",
       "examples": 0,
       "release": {
-        "checked": "2026-12-21",
+        "checked": "2026-12-22",
         "latest": null
       }
     }
@@ -2032,139 +2056,363 @@
     "rows": [
       {
         "rank": 1,
-        "repository": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-        "change": 259,
-        "percent": 4.051939924906133,
-        "minutes": 239.75368333333333,
-        "percentPerHour": 1.0140256955150067
+        "repository": "https://github.com/google/GNM",
+        "change": 1098,
+        "percent": 17.436874702239162,
+        "minutes": 810.9524166666666,
+        "percentPerHour": 1.2901034149878912
       },
       {
         "rank": 2,
         "repository": "https://github.com/azakhary/humanoit",
-        "change": 63,
-        "percent": 1.133705236638474,
-        "minutes": 127.13798333333334,
-        "percentPerHour": 0.5350274749912144
+        "change": 829,
+        "percent": 14.750889679715302,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.5602290961114226
       },
       {
         "rank": 3,
-        "repository": "https://github.com/EL4CTEO/blender-skills",
-        "change": 17,
-        "percent": 0.24506270722214213,
-        "minutes": 239.75368333333333,
-        "percentPerHour": 0.061328619560291196
+        "repository": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "change": 926,
+        "percent": 13.9227183882123,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.5287756947140696
       },
       {
         "rank": 4,
-        "repository": "https://github.com/debpalash/VoiceStudio",
-        "change": 295,
-        "percent": 0.22417435445385048,
-        "minutes": 239.75368333333333,
-        "percentPerHour": 0.056101166331324476
+        "repository": "https://github.com/Forward-Future/scarlet",
+        "change": 34,
+        "percent": 1.6037735849056605,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.060910266793915514
       },
       {
         "rank": 5,
-        "repository": "https://github.com/lemomo-ai/lemo-opuscar",
-        "change": 40,
-        "percent": 0.12744941851202804,
-        "minutes": 239.75368333333333,
-        "percentPerHour": 0.0318950891782129
+        "repository": "https://github.com/makehumancommunity/mpfb2",
+        "change": 14,
+        "percent": 1.5625,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.05934272316318974
       },
       {
         "rank": 6,
-        "repository": "https://github.com/remotion-dev/skills",
-        "change": 12,
-        "percent": 0.12148208139299453,
-        "minutes": 265.19148333333334,
-        "percentPerHour": 0.027485516472706
+        "repository": "https://github.com/EL4CTEO/blender-skills",
+        "change": 101,
+        "percent": 1.452401495542134,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.05516125431792616
       },
       {
         "rank": 7,
-        "repository": "https://github.com/heygen-com/hyperframes",
-        "change": 114,
-        "percent": 0.1026435208528416,
-        "minutes": 265.19148333333334,
-        "percentPerHour": 0.023223261824850572
+        "repository": "https://github.com/debpalash/VoiceStudio",
+        "change": 1801,
+        "percent": 1.365542236274443,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.05186239673272147
       },
       {
         "rank": 8,
-        "repository": "https://github.com/ahujasid/mcp-for-blender",
-        "change": 32,
-        "percent": 0.07935917466458349,
-        "minutes": 265.19148333333334,
-        "percentPerHour": 0.01795514101744347
+        "repository": "https://github.com/lemomo-ai/lemo-opuscar",
+        "change": 387,
+        "percent": 1.2315035799522673,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.046771696652534084
       },
       {
         "rank": 9,
-        "repository": "https://github.com/ACE-Music/ACE-Step-1.5",
-        "change": 10,
-        "percent": 0.06122199093914534,
-        "minutes": 265.19148333333334,
-        "percentPerHour": 0.013851574002968749
+        "repository": "https://github.com/remotion-dev/skills",
+        "change": 81,
+        "percent": 0.8190091001011123,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.031105427389077414
       },
       {
         "rank": 10,
-        "repository": "https://github.com/OpenMontageInc/OpenMontage",
-        "change": 39,
-        "percent": 0.04331745026823498,
-        "minutes": 239.75368333333333,
-        "percentPerHour": 0.01084048837106124
+        "repository": "https://github.com/ahujasid/mcp-for-blender",
+        "change": 250,
+        "percent": 0.6195019204559534,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.023528275817396506
       },
       {
         "rank": 11,
-        "repository": "https://github.com/remotion-dev/remotion",
-        "change": 35,
-        "percent": 0.043439408231147295,
-        "minutes": 265.19148333333334,
-        "percentPerHour": 0.00982823603951398
+        "repository": "https://github.com/heygen-com/hyperframes",
+        "change": 548,
+        "percent": 0.4929032722301175,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.018720142355316615
       },
       {
         "rank": 12,
-        "repository": "https://github.com/openai/codex",
-        "change": 46,
-        "percent": 0.033007563037269844,
-        "minutes": 265.19148333333334,
-        "percentPerHour": 0.007468014271585233
+        "repository": "https://github.com/ACE-Music/ACE-Step-1.5",
+        "change": 53,
+        "percent": 0.324278022515908,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.012315866187563609
       },
       {
         "rank": 13,
-        "repository": "https://github.com/FFmpeg/FFmpeg",
-        "change": 17,
-        "percent": 0.024283285957118574,
-        "minutes": 265.19148333333334,
-        "percentPerHour": 0.005494132538169549
+        "repository": "https://github.com/Lightricks/LTX-2",
+        "change": 32,
+        "percent": 0.29792384321757753,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.01131495177713552
       },
       {
         "rank": 14,
-        "repository": "https://github.com/Comfy-Org/ComfyUI",
-        "change": 32,
-        "percent": 0.021022619024156305,
-        "minutes": 265.19148333333334,
-        "percentPerHour": 0.004756401395680988
+        "repository": "https://github.com/remotion-dev/remotion",
+        "change": 227,
+        "percent": 0.2816132593943454,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.010695486522446196
       },
       {
         "rank": 15,
-        "repository": "https://github.com/anthropics/claude-code",
-        "change": 25,
-        "percent": 0.015634478402531536,
-        "minutes": 265.19148333333334,
-        "percentPerHour": 0.003537325906400936
+        "repository": "https://github.com/OpenMontageInc/OpenMontage",
+        "change": 243,
+        "percent": 0.2697841726618705,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.010246225582133481
       },
       {
         "rank": 16,
-        "repository": "https://github.com/godotengine/godot",
-        "change": 17,
-        "percent": 0.013870304493978657,
-        "minutes": 265.19148333333334,
-        "percentPerHour": 0.0031381787196863324
+        "repository": "https://github.com/opentoonz/opentoonz",
+        "change": 19,
+        "percent": 0.22188485343921524,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.0084270409163189
       },
       {
         "rank": 17,
+        "repository": "https://github.com/blender/blender",
+        "change": 51,
+        "percent": 0.21192603365884063,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.008048811485753224
+      },
+      {
+        "rank": 18,
+        "repository": "https://github.com/KDE/kdenlive",
+        "change": 12,
+        "percent": 0.1887385970430953,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.0071681678813038255
+      },
+      {
+        "rank": 19,
+        "repository": "https://github.com/4ian/GDevelop",
+        "change": 47,
+        "percent": 0.1549723028224743,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.005885746217187905
+      },
+      {
+        "rank": 20,
         "repository": "https://github.com/mrdoob/three.js",
+        "change": 172,
+        "percent": 0.14116063587942254,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.005361188183380736
+      },
+      {
+        "rank": 21,
+        "repository": "https://github.com/FFmpeg/FFmpeg",
+        "change": 91,
+        "percent": 0.1299554438478236,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.00493562235379894
+      },
+      {
+        "rank": 22,
+        "repository": "https://github.com/openai/codex",
+        "change": 178,
+        "percent": 0.1276827728681281,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.004849307803533927
+      },
+      {
+        "rank": 23,
+        "repository": "https://github.com/ManimCommunity/manim",
+        "change": 56,
+        "percent": 0.12555490785166584,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.004768492888589571
+      },
+      {
+        "rank": 24,
+        "repository": "https://github.com/Comfy-Org/ComfyUI",
+        "change": 189,
+        "percent": 0.12413874639570703,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.004714708007158951
+      },
+      {
+        "rank": 25,
+        "repository": "https://github.com/Orama-Interactive/Pixelorama",
         "change": 14,
-        "percent": 0.011491139510641617,
-        "minutes": 265.19148333333334,
-        "percentPerHour": 0.0025998888123110173
+        "percent": 0.12166507343356218,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.0046207595336941005
+      },
+      {
+        "rank": 26,
+        "repository": "https://github.com/google/model-viewer",
+        "change": 10,
+        "percent": 0.11844131232974062,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.004498323205547962
+      },
+      {
+        "rank": 27,
+        "repository": "https://github.com/bevyengine/bevy",
+        "change": 52,
+        "percent": 0.10265319014529374,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.003898700700550684
+      },
+      {
+        "rank": 28,
+        "repository": "https://github.com/SYSTRAN/faster-whisper",
+        "change": 28,
+        "percent": 0.10121091632026026,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.003843924088503019
+      },
+      {
+        "rank": 29,
+        "repository": "https://github.com/pmndrs/react-three-fiber",
+        "change": 34,
+        "percent": 0.09845654880838618,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.00373931502050505
+      },
+      {
+        "rank": 30,
+        "repository": "https://github.com/audacity/audacity",
+        "change": 19,
+        "percent": 0.09793309623215299,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.0037194346356599524
+      },
+      {
+        "rank": 31,
+        "repository": "https://github.com/obsproject/obs-studio",
+        "change": 76,
+        "percent": 0.09342003368038056,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.0035480314858180387
+      },
+      {
+        "rank": 32,
+        "repository": "https://github.com/mifi/lossless-cut",
+        "change": 43,
+        "percent": 0.0907862511612195,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.0034480021565977998
+      },
+      {
+        "rank": 33,
+        "repository": "https://github.com/HandBrake/HandBrake",
+        "change": 23,
+        "percent": 0.09033778476040849,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.003430969697416155
+      },
+      {
+        "rank": 34,
+        "repository": "https://github.com/anthropics/claude-code",
+        "change": 143,
+        "percent": 0.08941523685658546,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.0033959319343048904
+      },
+      {
+        "rank": 35,
+        "repository": "https://github.com/pixijs/pixijs",
+        "change": 37,
+        "percent": 0.07518796992481203,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.0028555896860482277
+      },
+      {
+        "rank": 36,
+        "repository": "https://github.com/juliangarnier/anime",
+        "change": 56,
+        "percent": 0.07346189164370982,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.002790034367268425
+      },
+      {
+        "rank": 37,
+        "repository": "https://github.com/libgdx/libgdx",
+        "change": 18,
+        "percent": 0.07020828457758016,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.002666464509087861
+      },
+      {
+        "rank": 38,
+        "repository": "https://github.com/mltframework/shotcut",
+        "change": 11,
+        "percent": 0.06871134986570054,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.002609611912479579
+      },
+      {
+        "rank": 39,
+        "repository": "https://github.com/godotengine/godot",
+        "change": 78,
+        "percent": 0.06363139475122571,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.002416678555654165
+      },
+      {
+        "rank": 40,
+        "repository": "https://github.com/aseprite/aseprite",
+        "change": 22,
+        "percent": 0.052751468648843065,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.0020034661123071854
+      },
+      {
+        "rank": 41,
+        "repository": "https://github.com/huggingface/diffusers",
+        "change": 16,
+        "percent": 0.04552049844945802,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.0017288386161514208
+      },
+      {
+        "rank": 42,
+        "repository": "https://github.com/BabylonJS/Babylon.js",
+        "change": 12,
+        "percent": 0.044888340253619124,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.0017048296633123752
+      },
+      {
+        "rank": 43,
+        "repository": "https://github.com/raysan5/raylib",
+        "change": 16,
+        "percent": 0.04437418531769143,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.0016853023967358985
+      },
+      {
+        "rank": 44,
+        "repository": "https://github.com/vitejs/vite",
+        "change": 34,
+        "percent": 0.040192450912014,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.0015264828721419136
+      },
+      {
+        "rank": 45,
+        "repository": "https://github.com/phaserjs/phaser",
+        "change": 10,
+        "percent": 0.024323798404358825,
+        "minutes": 1579.8061666666667,
+        "percentPerHour": 0.0009238018783917453
       }
     ]
   }

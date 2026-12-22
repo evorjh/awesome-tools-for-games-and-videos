@@ -4,11 +4,11 @@ Connect an AI assistant to Blender to inspect and edit a scene.
 
 [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) · [Project README](https://github.com/ahujasid/mcp-for-blender#readme) · [Open on Amusehall](https://amusehall.com/tools/#ahujasid/mcp-for-blender)
 
-AI coding · Blender add-on · 40,355 stars on December 21, 2026
+AI coding · Blender add-on · 40,605 stars on December 22, 2026
 
 <!-- tool-activity:start -->
 
-**[#8 in Rising Stars](../README.md#rising-stars)** · +32 stars (+0.0794%) in 4h 25m
+**[#10 in Rising Stars](../README.md#rising-stars)** · +250 stars (+0.62%) in 26h 20m
 
 ## Latest release
 

@@ -4,9 +4,11 @@ Run and combine image, video and audio generation models from Python.
 
 [huggingface/diffusers](https://github.com/huggingface/diffusers) · [Get started](https://huggingface.co/docs/diffusers/quicktour) · [Open on Amusehall](https://amusehall.com/tools/#huggingface/diffusers)
 
-AI generation · Python · 35,149 stars on December 21, 2026
+AI generation · Python · 35,165 stars on December 22, 2026
 
 <!-- tool-activity:start -->
+
+**[#41 in Rising Stars](../README.md#rising-stars)** · +16 stars (+0.0455%) in 26h 20m
 
 ## Latest release
 

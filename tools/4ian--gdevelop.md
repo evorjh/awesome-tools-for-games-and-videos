@@ -4,15 +4,17 @@ Design games with visual rules for input, collisions and scoring.
 
 [4ian/GDevelop](https://github.com/4ian/GDevelop) · [Get started](https://wiki.gdevelop.io/gdevelop5/tutorials/) · [Open on Amusehall](https://amusehall.com/tools/#4ian/GDevelop)
 
-Games · Visual editor · 30,328 stars on December 21, 2026
+Games · Visual editor · 30,375 stars on December 22, 2026
 
 <!-- tool-activity:start -->
 
+**[#19 in Rising Stars](../README.md#rising-stars)** · +47 stars (+0.155%) in 26h 20m
+
 ## Latest release
 
-[v5.6.289](https://github.com/4ian/GDevelop/releases/tag/v5.6.289) · December 9, 2026 · [All releases](https://github.com/4ian/GDevelop/releases)
+[v5.7.290](https://github.com/4ian/GDevelop/releases/tag/v5.7.290) · December 21, 2026 · [All releases](https://github.com/4ian/GDevelop/releases)
 
-> Optimize GDJS runtime hot paths for JIT and JITless execution
+> You can see 2D (and 3D) effects, on objects or layers, directly from the editor.
 
 <!-- tool-activity:end -->
 

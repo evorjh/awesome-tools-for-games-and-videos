@@ -4,7 +4,7 @@ Enlarge images and video frames by connecting a few visual steps, then reuse the
 
 [chaiNNer-org/chaiNNer](https://github.com/chaiNNer-org/chaiNNer) · [Desktop releases](https://github.com/chaiNNer-org/chaiNNer/releases/latest) · [Open on Amusehall](https://amusehall.com/tools/#chaiNNer-org/chaiNNer)
 
-AI generation · Desktop app · 6,252 stars on December 21, 2026
+AI generation · Desktop app · 6,255 stars on December 22, 2026
 
 <!-- tool-activity:start -->
 

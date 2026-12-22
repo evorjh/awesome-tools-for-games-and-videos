@@ -4,7 +4,7 @@ Play game sound effects and control loops, fades and spatial audio.
 
 [goldfire/howler.js](https://github.com/goldfire/howler.js) · [Get started](https://howlerjs.com/) · [Open on Amusehall](https://amusehall.com/tools/#goldfire/howler.js)
 
-Audio · JavaScript · 25,498 stars on December 21, 2026
+Audio · JavaScript · 25,501 stars on December 22, 2026
 
 <!-- tool-activity:start -->
 

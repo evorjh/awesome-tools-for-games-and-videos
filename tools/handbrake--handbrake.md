@@ -4,9 +4,11 @@ Make a smaller copy of a finished video for sharing or playing on a phone.
 
 [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake) · [Get started](https://handbrake.fr/docs/en/latest/introduction/quick-start.html) · [Open on Amusehall](https://amusehall.com/tools/#HandBrake/HandBrake)
 
-Video · Video compression · 25,460 stars on December 21, 2026
+Video · Video compression · 25,483 stars on December 22, 2026
 
 <!-- tool-activity:start -->
+
+**[#33 in Rising Stars](../README.md#rising-stars)** · +23 stars (+0.0903%) in 26h 20m
 
 ## Latest release
 
