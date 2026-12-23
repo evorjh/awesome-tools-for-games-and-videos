@@ -4,11 +4,11 @@ Record gameplay, tutorials and voice commentary in a single take.
 
 [obsproject/obs-studio](https://github.com/obsproject/obs-studio) · [Get started](https://obsproject.com/kb/quick-start-guide) · [Open on Amusehall](https://amusehall.com/tools/#obsproject/obs-studio)
 
-Video · Screen recording · 81,429 stars on December 22, 2026
+Video · Screen recording · 81,510 stars on December 23, 2026
 
 <!-- tool-activity:start -->
 
-**[#31 in Rising Stars](../README.md#rising-stars)** · +76 stars (+0.0934%) in 26h 20m
+**[#36 in Rising Stars](../README.md#rising-stars)** · +81 stars (+0.0995%) in 29h 36m
 
 ## Latest release
 

@@ -4,11 +4,11 @@ Generate music from descriptions of style, instruments and mood.
 
 [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) · [Project README](https://github.com/ACE-Music/ACE-Step-1.5#readme) · [Open on Amusehall](https://amusehall.com/tools/#ACE-Music/ACE-Step-1.5)
 
-Audio · Music model · 16,397 stars on December 22, 2026
+Audio · Music model · 16,488 stars on December 23, 2026
 
 <!-- tool-activity:start -->
 
-**[#12 in Rising Stars](../README.md#rising-stars)** · +53 stars (+0.324%) in 26h 20m
+**[#12 in Rising Stars](../README.md#rising-stars)** · +91 stars (+0.555%) in 29h 36m
 
 ## Latest release
 

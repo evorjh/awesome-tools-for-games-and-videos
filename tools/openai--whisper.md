@@ -4,7 +4,7 @@ Transcribe dialogue and create timed subtitles from recordings.
 
 [openai/whisper](https://github.com/openai/whisper) · [Project README](https://github.com/openai/whisper#readme) · [Open on Amusehall](https://amusehall.com/tools/#openai/whisper)
 
-Audio · Python · 115,310 stars on December 22, 2026
+Audio · Python · 115,391 stars on December 23, 2026
 
 <!-- tool-activity:start -->
 

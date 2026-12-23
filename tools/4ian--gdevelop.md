@@ -4,11 +4,11 @@ Design games with visual rules for input, collisions and scoring.
 
 [4ian/GDevelop](https://github.com/4ian/GDevelop) · [Get started](https://wiki.gdevelop.io/gdevelop5/tutorials/) · [Open on Amusehall](https://amusehall.com/tools/#4ian/GDevelop)
 
-Games · Visual editor · 30,375 stars on December 22, 2026
+Games · Visual editor · 30,428 stars on December 23, 2026
 
 <!-- tool-activity:start -->
 
-**[#19 in Rising Stars](../README.md#rising-stars)** · +47 stars (+0.155%) in 26h 20m
+**[#19 in Rising Stars](../README.md#rising-stars)** · +53 stars (+0.174%) in 29h 36m
 
 ## Latest release
 

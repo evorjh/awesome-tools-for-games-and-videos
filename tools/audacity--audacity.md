@@ -4,11 +4,11 @@ Record a voice-over, trim pauses and balance dialogue against background sound.
 
 [audacity/audacity](https://github.com/audacity/audacity) · [Get started](https://www.audacityteam.org/manual/getting-started/) · [Open on Amusehall](https://amusehall.com/tools/#audacity/audacity)
 
-Audio · Audio editor · 19,420 stars on December 22, 2026
+Audio · Audio editor · 19,430 stars on December 23, 2026
 
 <!-- tool-activity:start -->
 
-**[#30 in Rising Stars](../README.md#rising-stars)** · +19 stars (+0.0979%) in 26h 20m
+**[#44 in Rising Stars](../README.md#rising-stars)** · +10 stars (+0.0515%) in 29h 36m
 
 ## Latest release
 

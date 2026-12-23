@@ -4,11 +4,11 @@ Turn a brief into a script, scene plan, narration and edited video with AI assis
 
 [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) · [Studio examples](https://openmontage.video/) · [Open on Amusehall](https://amusehall.com/tools/#OpenMontageInc/OpenMontage)
 
-AI generation · Video production · 90,315 stars on December 22, 2026
+AI generation · Video production · 90,595 stars on December 23, 2026
 
 <!-- tool-activity:start -->
 
-**[#15 in Rising Stars](../README.md#rising-stars)** · +243 stars (+0.27%) in 26h 20m
+**[#16 in Rising Stars](../README.md#rising-stars)** · +280 stars (+0.31%) in 29h 36m
 
 ## Latest release
 

@@ -4,11 +4,11 @@ Reconstruct a 3D head from a photo or video and transfer facial expressions to a
 
 [google/GNM](https://github.com/google/GNM) · [Get the sample avatars](https://github.com/google/GNM/releases/tag/openxr-avatars-v1) · [Usage terms](https://github.com/google/GNM/blob/main/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#google/GNM)
 
-Art &amp; 3D · Facial animation · 7,395 stars on December 22, 2026
+Art &amp; 3D · Facial animation · 8,748 stars on December 23, 2026
 
 <!-- tool-activity:start -->
 
-**[#1 in Rising Stars](../README.md#rising-stars)** · +1,098 stars (+17.4%) in 13h 31m
+**[#1 in Rising Stars](../README.md#rising-stars)** · +1,353 stars (+18.3%) in 29h 36m
 
 ## Latest release
 

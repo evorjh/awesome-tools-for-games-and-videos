@@ -4,7 +4,7 @@ Build low-poly models from simple shapes, paint textures and animate moving part
 
 [JannisX11/blockbench](https://github.com/JannisX11/blockbench) · [Get started](https://blockbench.net/quickstart/) · [Open on Amusehall](https://amusehall.com/tools/#JannisX11/blockbench)
 
-Art &amp; 3D · Low-poly modeling · 6,397 stars on December 22, 2026
+Art &amp; 3D · Low-poly modeling · 6,399 stars on December 23, 2026
 
 <!-- tool-activity:start -->
 

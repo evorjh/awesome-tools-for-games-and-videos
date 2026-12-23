@@ -4,11 +4,11 @@ Turn text or a reference image into a short video with synchronized sound.
 
 [Lightricks/LTX-2](https://github.com/Lightricks/LTX-2) · [Setup and examples](https://github.com/Lightricks/LTX-2/blob/main/packages/ltx-pipelines/docs/installation.md) · [Usage terms](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x) · [Open on Amusehall](https://amusehall.com/tools/#Lightricks/LTX-2)
 
-AI generation · Python · 10,773 stars on December 22, 2026
+AI generation · Python · 10,785 stars on December 23, 2026
 
 <!-- tool-activity:start -->
 
-**[#13 in Rising Stars](../README.md#rising-stars)** · +32 stars (+0.298%) in 26h 20m
+**[#33 in Rising Stars](../README.md#rising-stars)** · +12 stars (+0.111%) in 29h 36m
 
 ## Latest release
 

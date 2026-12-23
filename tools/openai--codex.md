@@ -4,17 +4,17 @@ Ask a coding agent to build, inspect and test changes in a game or video project
 
 [openai/codex](https://github.com/openai/codex) · [Project README](https://github.com/openai/codex#readme) · [Open on Amusehall](https://amusehall.com/tools/#openai/codex)
 
-AI coding · Coding agent · 139,586 stars on December 22, 2026
+AI coding · Coding agent · 139,775 stars on December 23, 2026
 
 <!-- tool-activity:start -->
 
-**[#22 in Rising Stars](../README.md#rising-stars)** · +178 stars (+0.128%) in 26h 20m
+**[#27 in Rising Stars](../README.md#rising-stars)** · +189 stars (+0.135%) in 29h 36m
 
 ## Latest release
 
-[rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) · December 17, 2026 · [All releases](https://github.com/openai/codex/releases)
+[rust-v0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) · December 22, 2026 · [All releases](https://github.com/openai/codex/releases)
 
-> Restore MCP tools on subsequent turns after temporary HTTP startup failures.
+> Fixed /export silently omitting messages when conversation history was only partially loaded.
 
 <!-- tool-activity:end -->
 

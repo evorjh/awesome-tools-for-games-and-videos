@@ -4,7 +4,7 @@ Build a miniature city from modular roads, buildings, cars and street furniture.
 
 [KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0](https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0) · [Browse model files](https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/tree/main/addons/kaykit_city_builder_bits/Assets/gltf) · [Usage terms](https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/blob/main/LICENSE.txt) · [Open on Amusehall](https://amusehall.com/tools/#KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0)
 
-Art &amp; 3D · Ready-made models · 49 stars on December 22, 2026
+Art &amp; 3D · Ready-made models · 49 stars on December 23, 2026
 
 <!-- tool-activity:start -->
 

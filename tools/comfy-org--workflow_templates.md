@@ -4,15 +4,15 @@ Browse ready-made workflows for image, video and audio generation.
 
 [Comfy-Org/workflow\_templates](https://github.com/Comfy-Org/workflow_templates) · [Get started](https://docs.comfy.org/interface/features/template) · [Open on Amusehall](https://amusehall.com/tools/#Comfy-Org/workflow_templates)
 
-Starters · Visual editor · 1,615 stars on December 22, 2026
+Starters · Visual editor · 1,621 stars on December 23, 2026
 
 <!-- tool-activity:start -->
 
 ## Latest release
 
-[v0.11.144](https://github.com/Comfy-Org/workflow_templates/releases/tag/v0.11.144) · December 21, 2026 · [All releases](https://github.com/Comfy-Org/workflow_templates/releases)
+[v0.11.145](https://github.com/Comfy-Org/workflow_templates/releases/tag/v0.11.145) · December 22, 2026 · [All releases](https://github.com/Comfy-Org/workflow_templates/releases)
 
-> ci(templates): validate subgraph labels against loaded models and instance titles
+> Add Seedance 2.6 Flash, MiniMax H3 character swap and Topaz workflows, and refresh LLM templates
 
 <!-- tool-activity:end -->
 

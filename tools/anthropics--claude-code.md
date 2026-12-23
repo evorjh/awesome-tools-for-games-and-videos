@@ -4,15 +4,15 @@ Work with a coding agent on scene logic, animations and editing scripts.
 
 [anthropics/claude-code](https://github.com/anthropics/claude-code) · [Get started](https://code.claude.com/docs/en/overview) · [Open on Amusehall](https://amusehall.com/tools/#anthropics/claude-code)
 
-AI coding · Coding agent · 160,071 stars on December 22, 2026
+AI coding · Coding agent · 160,208 stars on December 23, 2026
 
 <!-- tool-activity:start -->
 
-**[#34 in Rising Stars](../README.md#rising-stars)** · +143 stars (+0.0894%) in 26h 20m
+**[#39 in Rising Stars](../README.md#rising-stars)** · +137 stars (+0.0856%) in 29h 36m
 
 ## Latest release
 
-[v2.1.355](https://github.com/anthropics/claude-code/releases/tag/v2.1.355) · December 21, 2026 · [All releases](https://github.com/anthropics/claude-code/releases)
+[v2.1.357](https://github.com/anthropics/claude-code/releases/tag/v2.1.357) · December 22, 2026 · [All releases](https://github.com/anthropics/claude-code/releases)
 
 > Bug fixes and reliability improvements
 

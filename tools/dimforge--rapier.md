@@ -4,7 +4,7 @@ Simulate gravity, bouncing objects and joints in 2D or 3D.
 
 [dimforge/rapier](https://github.com/dimforge/rapier) · [Get started](https://rapier.rs/docs/) · [Open on Amusehall](https://amusehall.com/tools/#dimforge/rapier)
 
-Games · Rust or JavaScript · 6,428 stars on December 22, 2026
+Games · Rust or JavaScript · 6,449 stars on December 23, 2026
 
 <!-- tool-activity:start -->
 

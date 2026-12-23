@@ -4,17 +4,17 @@ Draw tiny characters, animate their movements and export a sprite sheet for a ga
 
 [Orama-Interactive/Pixelorama](https://github.com/Orama-Interactive/Pixelorama) · [Open the editor](https://www.oramainteractive.com/Pixelorama/) · [Open on Amusehall](https://amusehall.com/tools/#Orama-Interactive/Pixelorama)
 
-Art &amp; 3D · Pixel art · 11,521 stars on December 22, 2026
+Art &amp; 3D · Pixel art · 11,536 stars on December 23, 2026
 
 <!-- tool-activity:start -->
 
-**[#25 in Rising Stars](../README.md#rising-stars)** · +14 stars (+0.122%) in 26h 20m
+**[#28 in Rising Stars](../README.md#rising-stars)** · +15 stars (+0.13%) in 29h 36m
 
 ## Latest release
 
-[v1.2.4](https://github.com/Orama-Interactive/Pixelorama/releases/tag/v1.2.4) · November 3, 2026 · [All releases](https://github.com/Orama-Interactive/Pixelorama/releases)
+[v1.2.5](https://github.com/Orama-Interactive/Pixelorama/releases/tag/v1.2.5) · December 22, 2026 · [All releases](https://github.com/Orama-Interactive/Pixelorama/releases)
 
-> Added a new Luma layer effect.
+> Added touch gestures for undo, redo, zen mode toggling and canvas rotation.
 
 <!-- tool-activity:end -->
 
