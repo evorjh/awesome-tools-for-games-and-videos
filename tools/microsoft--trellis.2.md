@@ -4,7 +4,7 @@ Turn a reference image into textured models with surface detail that reacts to l
 
 [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) · [Project examples](https://microsoft.github.io/TRELLIS.2/) · [Usage terms](https://github.com/microsoft/TRELLIS.2#license) · [Open on Amusehall](https://amusehall.com/tools/#microsoft/TRELLIS.2)
 
-Art &amp; 3D · Image to 3D · 13,914 stars on December 23, 2026
+Art &amp; 3D · Image to 3D · 13,934 stars on December 24, 2026
 
 <!-- tool-activity:start -->
 

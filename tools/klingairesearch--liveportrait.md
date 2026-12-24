@@ -4,7 +4,7 @@ Transfer expressions and head movements from a video to a portrait.
 
 [KlingAIResearch/LivePortrait](https://github.com/KlingAIResearch/LivePortrait) · [Get started](https://liveportrait.github.io/) · [Open on Amusehall](https://amusehall.com/tools/#KlingAIResearch/LivePortrait)
 
-AI generation · Python · 19,891 stars on December 23, 2026
+AI generation · Python · 19,904 stars on December 24, 2026
 
 <!-- tool-activity:start -->
 

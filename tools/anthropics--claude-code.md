@@ -4,17 +4,17 @@ Work with a coding agent on scene logic, animations and editing scripts.
 
 [anthropics/claude-code](https://github.com/anthropics/claude-code) · [Get started](https://code.claude.com/docs/en/overview) · [Open on Amusehall](https://amusehall.com/tools/#anthropics/claude-code)
 
-AI coding · Coding agent · 160,208 stars on December 23, 2026
+AI coding · Coding agent · 160,316 stars on December 24, 2026
 
 <!-- tool-activity:start -->
 
-**[#39 in Rising Stars](../README.md#rising-stars)** · +137 stars (+0.0856%) in 29h 36m
+**[#39 in Rising Stars](../README.md#rising-stars)** · +108 stars (+0.0674%) in 26h 22m
 
 ## Latest release
 
-[v2.1.357](https://github.com/anthropics/claude-code/releases/tag/v2.1.357) · December 22, 2026 · [All releases](https://github.com/anthropics/claude-code/releases)
+[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) · December 23, 2026 · [All releases](https://github.com/anthropics/claude-code/releases)
 
-> Bug fixes and reliability improvements
+> Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out &amp;&amp; rm…
 
 <!-- tool-activity:end -->
 

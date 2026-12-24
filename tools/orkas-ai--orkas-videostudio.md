@@ -4,17 +4,17 @@ Use a coding assistant to cut highlights from your footage, add captions and che
 
 [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) · [Install with npm](https://github.com/Orkas-AI/Orkas-VideoStudio#npm) · [Usage terms](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#Orkas-AI/Orkas-VideoStudio)
 
-Video · Command line · 753 stars on December 23, 2026
+Video · Command line · 766 stars on December 24, 2026
 
 <!-- tool-activity:start -->
 
-**[#4 in Rising Stars](../README.md#rising-stars)** · +21 stars (+2.87%) in 29h 36m
+**[#4 in Rising Stars](../README.md#rising-stars)** · +13 stars (+1.73%) in 26h 22m
 
 ## Latest release
 
-[v2026.12.10](https://github.com/Orkas-AI/Orkas-VideoStudio/releases/tag/v2026.12.10) · December 10, 2026 · [All releases](https://github.com/Orkas-AI/Orkas-VideoStudio/releases)
+[v2026.12.24](https://github.com/Orkas-AI/Orkas-VideoStudio/releases/tag/v2026.12.24) · December 24, 2026 · [All releases](https://github.com/Orkas-AI/Orkas-VideoStudio/releases)
 
-> Generate word-timed captions from a transcript, highlight key words, and add timed headings to a finished video.
+> Edit individual shots in your browser, lock the ones you want to keep, and download or send the storyboard back to your…
 
 <!-- tool-activity:end -->
 

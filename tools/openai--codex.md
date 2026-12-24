@@ -4,11 +4,11 @@ Ask a coding agent to build, inspect and test changes in a game or video project
 
 [openai/codex](https://github.com/openai/codex) · [Project README](https://github.com/openai/codex#readme) · [Open on Amusehall](https://amusehall.com/tools/#openai/codex)
 
-AI coding · Coding agent · 139,775 stars on December 23, 2026
+AI coding · Coding agent · 139,896 stars on December 24, 2026
 
 <!-- tool-activity:start -->
 
-**[#27 in Rising Stars](../README.md#rising-stars)** · +189 stars (+0.135%) in 29h 36m
+**[#31 in Rising Stars](../README.md#rising-stars)** · +121 stars (+0.0866%) in 26h 22m
 
 ## Latest release
 

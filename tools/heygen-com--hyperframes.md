@@ -4,17 +4,17 @@ Create motion graphics and edit footage with HTML and a coding assistant.
 
 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · [Get started](https://hyperframes.studio/) · [Open on Amusehall](https://amusehall.com/tools/#heygen-com/hyperframes)
 
-Video · HTML · 112,618 stars on December 23, 2026
+Video · HTML · 113,296 stars on December 24, 2026
 
 <!-- tool-activity:start -->
 
-**[#9 in Rising Stars](../README.md#rising-stars)** · +892 stars (+0.798%) in 29h 36m
+**[#11 in Rising Stars](../README.md#rising-stars)** · +678 stars (+0.602%) in 26h 22m
 
 ## Latest release
 
-[v0.10.65](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.65) · December 23, 2026 · [All releases](https://github.com/heygen-com/hyperframes/releases)
+[v0.10.69](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.69) · December 24, 2026 · [All releases](https://github.com/heygen-com/hyperframes/releases)
 
-> Core: A scene file with no data-composition-id in its content shows in the preview again, also when its host is written in…
+> CLI: On a computer set to UTC, usage data now waits for hyperframes telemetry enable, as in Europe.
 
 <!-- tool-activity:end -->
 

@@ -4,17 +4,17 @@ Start a browser game with a local development server and build a version you can
 
 [vitejs/vite](https://github.com/vitejs/vite) · [Get started](https://vite.dev/guide/) · [Open on Amusehall](https://amusehall.com/tools/#vitejs/vite)
 
-Starters · Web development · 84,943 stars on December 23, 2026
+Starters · Web development · 85,005 stars on December 24, 2026
 
 <!-- tool-activity:start -->
 
-**[#14 in Rising Stars](../README.md#rising-stars)** · +316 stars (+0.373%) in 29h 36m
+**[#37 in Rising Stars](../README.md#rising-stars)** · +62 stars (+0.073%) in 26h 22m
 
 ## Latest release
 
-[v8.4.5](https://github.com/vitejs/vite/releases/tag/v8.4.5) · December 21, 2026 · [All releases](https://github.com/vitejs/vite/releases)
+[v8.4.6](https://github.com/vitejs/vite/releases/tag/v8.4.6) · December 23, 2026 · [All releases](https://github.com/vitejs/vite/releases)
 
-> remove unused resolver functions / parameters
+> build: fix flaky watch mode closeBundle test
 
 <!-- tool-activity:end -->
 

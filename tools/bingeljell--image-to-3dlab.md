@@ -4,15 +4,17 @@ Turn a picture into textured 3D models for a game or video. Give a character a s
 
 [Bingeljell/image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab) · [Set up the studio](https://github.com/Bingeljell/image-to-3dlab#install) · [Usage terms](https://github.com/Bingeljell/image-to-3dlab#licensing--provenance-non-negotiable) · [Open on Amusehall](https://amusehall.com/tools/#Bingeljell/image-to-3dlab)
 
-Art &amp; 3D · Local 3D studio · 1,511 stars on December 23, 2026
+Art &amp; 3D · Local 3D studio · 1,522 stars on December 24, 2026
 
 <!-- tool-activity:start -->
 
+**[#9 in Rising Stars](../README.md#rising-stars)** · +11 stars (+0.728%) in 26h 22m
+
 ## Latest release
 
-[v0.7.0](https://github.com/Bingeljell/image-to-3dlab/releases/tag/v0.7.0) · December 3, 2026 · [All releases](https://github.com/Bingeljell/image-to-3dlab/releases)
+[v0.8.0](https://github.com/Bingeljell/image-to-3dlab/releases/tag/v0.8.0) · December 23, 2026 · [All releases](https://github.com/Bingeljell/image-to-3dlab/releases)
 
-> Build from four pictures, and a steadier studio.
+> Ultra detail (Mac &amp; NVIDIA).
 
 <!-- tool-activity:end -->
 

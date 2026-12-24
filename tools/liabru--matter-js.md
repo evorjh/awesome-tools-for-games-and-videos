@@ -4,7 +4,7 @@ Simulate bouncing balls, swinging platforms and stacks of blocks in a browser ga
 
 [liabru/matter-js](https://github.com/liabru/matter-js) · [Physics playground](https://brm.io/matter-js/demo/#mixed) · [Open on Amusehall](https://amusehall.com/tools/#liabru/matter-js)
 
-Games · 2D physics · 18,809 stars on December 23, 2026
+Games · 2D physics · 18,816 stars on December 24, 2026
 
 <!-- tool-activity:start -->
 

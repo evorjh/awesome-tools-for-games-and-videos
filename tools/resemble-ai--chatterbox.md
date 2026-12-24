@@ -4,7 +4,7 @@ Generate spoken dialogue and experiment with vocal delivery.
 
 [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) · [Project README](https://github.com/resemble-ai/chatterbox#readme) · [Open on Amusehall](https://amusehall.com/tools/#resemble-ai/chatterbox)
 
-Audio · Python · 29,160 stars on December 23, 2026
+Audio · Python · 29,208 stars on December 24, 2026
 
 <!-- tool-activity:start -->
 

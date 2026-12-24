@@ -4,7 +4,7 @@ Generate a short video from a text description or a starting image.
 
 [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) · [Project README](https://github.com/Wan-Video/Wan2.2#readme) · [Open on Amusehall](https://amusehall.com/tools/#Wan-Video/Wan2.2)
 
-AI generation · Python · 20,608 stars on December 23, 2026
+AI generation · Python · 20,712 stars on December 24, 2026
 
 <!-- tool-activity:start -->
 

@@ -4,7 +4,7 @@ Build a dressed character from four views, adjust its skeleton in Blender and re
 
 [bakboem/ai-3d-character-pipeline](https://github.com/bakboem/ai-3d-character-pipeline) · [Try the sample ranger](https://github.com/bakboem/ai-3d-character-pipeline/tree/main/examples/sample-character) · [Usage terms](https://github.com/bakboem/ai-3d-character-pipeline/blob/main/examples/sample-character/LICENSE.md) · [Open on Amusehall](https://amusehall.com/tools/#bakboem/ai-3d-character-pipeline)
 
-Art &amp; 3D · Character animation · 179 stars on December 23, 2026
+Art &amp; 3D · Character animation · 180 stars on December 24, 2026
 
 <!-- tool-activity:start -->
 

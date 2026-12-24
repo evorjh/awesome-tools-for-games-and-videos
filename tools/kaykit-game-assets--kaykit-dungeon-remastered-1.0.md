@@ -4,7 +4,7 @@ Assemble rooms and passageways from more than 200 low-poly dungeon pieces and pr
 
 [KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0](https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0) · [Browse model files](https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/tree/main/addons/kaykit_dungeon_remastered/Assets/gltf) · [Usage terms](https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0/blob/main/LICENSE.txt) · [Open on Amusehall](https://amusehall.com/tools/#KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0)
 
-Art &amp; 3D · Ready-made models · 33 stars on December 23, 2026
+Art &amp; 3D · Ready-made models · 33 stars on December 24, 2026
 
 <!-- tool-activity:start -->
 

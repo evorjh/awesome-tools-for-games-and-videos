@@ -4,7 +4,7 @@ Browse themed kits of low-poly models and load individual props into a browser s
 
 [lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) · [Explore models](https://polyfork.dev/assets) · [Usage terms](https://polyfork.dev/licensing) · [Open on Amusehall](https://amusehall.com/tools/#lucas-martinic/polyfork-catalog)
 
-Art &amp; 3D · Model library · 1,202 stars on December 23, 2026
+Art &amp; 3D · Model library · 1,208 stars on December 24, 2026
 
 <!-- tool-activity:start -->
 
