@@ -4,11 +4,11 @@ Connect models, images and editing steps into a reusable image or video workflow
 
 [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) · [Get started](https://docs.comfy.org/get_started/first_generation) · [Open on Amusehall](https://amusehall.com/tools/#Comfy-Org/ComfyUI)
 
-AI generation · Visual editor · 152,853 stars on December 24, 2026
+AI generation · Visual editor · 152,978 stars on December 25, 2026
 
 <!-- tool-activity:start -->
 
-**[#23 in Rising Stars](../README.md#rising-stars)** · +191 stars (+0.125%) in 26h 22m
+**[#27 in Rising Stars](../README.md#rising-stars)** · +125 stars (+0.0818%) in 21h 43m
 
 ## Latest release
 

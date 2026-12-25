@@ -4,17 +4,17 @@ Create motion graphics and edit footage with HTML and a coding assistant.
 
 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · [Get started](https://hyperframes.studio/) · [Open on Amusehall](https://amusehall.com/tools/#heygen-com/hyperframes)
 
-Video · HTML · 113,296 stars on December 24, 2026
+Video · HTML · 113,666 stars on December 25, 2026
 
 <!-- tool-activity:start -->
 
-**[#11 in Rising Stars](../README.md#rising-stars)** · +678 stars (+0.602%) in 26h 22m
+**[#10 in Rising Stars](../README.md#rising-stars)** · +370 stars (+0.327%) in 21h 43m
 
 ## Latest release
 
-[v0.10.69](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.69) · December 24, 2026 · [All releases](https://github.com/heygen-com/hyperframes/releases)
+[v0.10.71](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.71) · December 25, 2026 · [All releases](https://github.com/heygen-com/hyperframes/releases)
 
-> CLI: On a computer set to UTC, usage data now waits for hyperframes telemetry enable, as in Europe.
+> Studio server: A host that runs the history itself can hold one gesture that saves in several parts as one whole step…
 
 <!-- tool-activity:end -->
 

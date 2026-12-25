@@ -4,11 +4,11 @@ Cut together multiple video and audio tracks, from a gameplay trailer to a narra
 
 [mltframework/shotcut](https://github.com/mltframework/shotcut) · [Video tutorials](https://www.shotcut.org/tutorials/) · [Open on Amusehall](https://amusehall.com/tools/#mltframework/shotcut)
 
-Video · Timeline editor · 16,042 stars on December 24, 2026
+Video · Timeline editor · 16,053 stars on December 25, 2026
 
 <!-- tool-activity:start -->
 
-**[#34 in Rising Stars](../README.md#rising-stars)** · +13 stars (+0.0811%) in 26h 22m
+**[#31 in Rising Stars](../README.md#rising-stars)** · +11 stars (+0.0686%) in 21h 43m
 
 ## Latest release
 

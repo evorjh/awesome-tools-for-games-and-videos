@@ -4,7 +4,7 @@ Generate reference frames from text to try out lighting and framing before a vid
 
 [Tongyi-MAI/Z-Image](https://github.com/Tongyi-MAI/Z-Image) · [Turbo model guide](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) · [Open on Amusehall](https://amusehall.com/tools/#Tongyi-MAI/Z-Image)
 
-AI generation · Image model · 12,318 stars on December 24, 2026
+AI generation · Image model · 12,324 stars on December 25, 2026
 
 <!-- tool-activity:start -->
 

@@ -4,11 +4,11 @@ Browse 99 film styles and use their instructions to make animations with Claude 
 
 [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · [Explore styles](https://lemomo-ai.github.io/lemo-opuscar/) · [Usage terms](https://github.com/lemomo-ai/lemo-opuscar#licence) · [Open on Amusehall](https://amusehall.com/tools/#lemomo-ai/lemo-opuscar)
 
-AI coding · Claude Code · 32,885 stars on December 24, 2026
+AI coding · Claude Code · 33,220 stars on December 25, 2026
 
 <!-- tool-activity:start -->
 
-**[#7 in Rising Stars](../README.md#rising-stars)** · +503 stars (+1.55%) in 26h 22m
+**[#5 in Rising Stars](../README.md#rising-stars)** · +335 stars (+1.02%) in 21h 43m
 
 ## Latest release
 

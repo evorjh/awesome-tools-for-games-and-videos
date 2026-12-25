@@ -4,7 +4,7 @@ Arrange modular buildings and solar panels into a science-fiction outpost.
 
 [KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0](https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0) · [Browse model files](https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/tree/main/addons/kaykit_space_base_bits/Assets/gltf) · [Usage terms](https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0/blob/main/LICENSE.txt) · [Open on Amusehall](https://amusehall.com/tools/#KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0)
 
-Art &amp; 3D · Ready-made models · 10 stars on December 24, 2026
+Art &amp; 3D · Ready-made models · 10 stars on December 25, 2026
 
 <!-- tool-activity:start -->
 

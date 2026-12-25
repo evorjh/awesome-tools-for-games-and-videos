@@ -4,15 +4,15 @@ Reconstruct textured 3D models of real objects from photographs taken at differe
 
 [alicevision/Meshroom](https://github.com/alicevision/Meshroom) · [Photo scanning guide](https://meshroom-manual.readthedocs.io/en/latest/pipelines/photogrammetry.html) · [Open on Amusehall](https://amusehall.com/tools/#alicevision/Meshroom)
 
-Art &amp; 3D · Photo scanning · 13,236 stars on December 24, 2026
+Art &amp; 3D · Photo scanning · 13,240 stars on December 25, 2026
 
 <!-- tool-activity:start -->
 
 ## Latest release
 
-[v2025.1.0](https://github.com/alicevision/Meshroom/releases/tag/v2025.1.0) · August 19, 2025 · [All releases](https://github.com/alicevision/Meshroom/releases)
+[v2026.1.0](https://github.com/alicevision/Meshroom/releases/tag/v2026.1.0) · December 24, 2026 · [All releases](https://github.com/alicevision/Meshroom/releases)
 
-> New InputNode type enabling interactive evaluation without explicit computation
+> New Homepage: Redesigned pipelines and projects view, with template info, the project's origin, a startup splash screen and direct access to the…
 
 <!-- tool-activity:end -->
 

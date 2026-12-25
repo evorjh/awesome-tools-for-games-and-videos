@@ -4,7 +4,7 @@ Run Phaser examples beside their JavaScript and adapt a camera, input or animati
 
 [phaserjs/examples](https://github.com/phaserjs/examples) · [Browse examples](https://phaser.io/oss/examples) · [Usage terms](https://github.com/phaserjs/examples#license) · [Open on Amusehall](https://amusehall.com/tools/#phaserjs/examples)
 
-Starters · Browser examples · 1,673 stars on December 24, 2026
+Starters · Browser examples · 1,674 stars on December 25, 2026
 
 <!-- tool-activity:start -->
 

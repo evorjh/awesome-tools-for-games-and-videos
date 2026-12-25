@@ -4,11 +4,11 @@ Turn a picture into textured 3D models for a game or video. Give a character a s
 
 [Bingeljell/image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab) · [Set up the studio](https://github.com/Bingeljell/image-to-3dlab#install) · [Usage terms](https://github.com/Bingeljell/image-to-3dlab#licensing--provenance-non-negotiable) · [Open on Amusehall](https://amusehall.com/tools/#Bingeljell/image-to-3dlab)
 
-Art &amp; 3D · Local 3D studio · 1,522 stars on December 24, 2026
+Art &amp; 3D · Local 3D studio · 1,532 stars on December 25, 2026
 
 <!-- tool-activity:start -->
 
-**[#9 in Rising Stars](../README.md#rising-stars)** · +11 stars (+0.728%) in 26h 22m
+**[#7 in Rising Stars](../README.md#rising-stars)** · +10 stars (+0.657%) in 21h 43m
 
 ## Latest release
 
