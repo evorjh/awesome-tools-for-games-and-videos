@@ -28,6 +28,6 @@ Compare a short clip with and without silence filtering. Check where the first s
 
 ## Made with faster-whisper
 
-- [人是猫 · 文字PV](https://amusehall.com/videos/alt-humans-are-cats/) by -\_TYZQ-\_ · video · [Prompt excerpt](https://amusehall.com/videos/alt-humans-are-cats/#prompt)
+- [人是猫 · 文字PV](https://amusehall.com/videos/alt-humans-are-cats/) by -\_TYZQ-\_ · video · [Multiple prompts](https://amusehall.com/videos/alt-humans-are-cats/#prompt)
 
 [Back to Audio](../README.md#audio)

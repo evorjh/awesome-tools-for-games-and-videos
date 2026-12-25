@@ -27,10 +27,10 @@ Set two keyframes on the default cube. Move the camera and render one frame to c
 ## Made with Blender
 
 - [Hyderabad in miniature](https://amusehall.com/videos/rd-hyderabad/) by u/skyrams1894 · video
-- [Ossaria II — Wings of Dusk](https://amusehall.com/games/ossaria-ii/) by @TokenGremlin · game
-- [Inside a moving subway car](https://amusehall.com/videos/x-metro-carriage/) by Semichenko (@semichenkko) · video · [Prompt excerpt](https://amusehall.com/videos/x-metro-carriage/#prompt)
-- [Star Wars Eclipse · Legend Edition](https://amusehall.com/games/eclipse-legend-edition/) by @Capuman · game
+- [HARROW](https://amusehall.com/games/harrow/) by @TokenGremlin · game
+- [Moody lighting, Blender rig vs AI](https://amusehall.com/videos/yt-moody-lighting/) by Ben Crawshaw · video
+- [The Christmas ad in coloured blocks](https://amusehall.com/videos/rd-christmas-blocking/) by Arturo Pola (u/a-ijoe) · video · [Multiple prompts](https://amusehall.com/videos/rd-christmas-blocking/#prompt)
 
-[View all 58 examples](https://amusehall.com/tools/#blender/blender)
+[View all 62 examples](https://amusehall.com/tools/#blender/blender)
 
 [Back to Art and 3D](../README.md#art-and-3d)

@@ -2,7 +2,7 @@
 
 Choose a tool, see what it takes to run, and try a small first project. Each guide links to the original GitHub repository and to games or videos that credit it when available.
 
-**97 tools** · **7 categories** · **225 games** and **44 videos** with tool credits
+**99 tools** · **7 categories** · **226 games** and **51 videos** with tool credits
 
 [Rising Stars](#rising-stars) · [Latest releases](#latest-releases) · [Browse by category](#find-a-tool)
 
@@ -89,7 +89,7 @@ Each tool’s latest full GitHub release, newest first. Dates use Edmonton time.
 | 2026-12-24 | [VoiceStudio](tools/debpalash--voicestudio.md) | [v0.6.3](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3) |
 
 <details>
-<summary>Show 58 more releases</summary>
+<summary>Show 60 more releases</summary>
 
 | Published | Tool | Version |
 | --- | --- | --- |
@@ -102,12 +102,14 @@ Each tool’s latest full GitHub release, newest first. Dates use Edmonton time.
 | 2026-12-22 | [Blender Agent Skills](tools/el4cteo--blender-skills.md) | [v2.1.2](https://github.com/EL4CTEO/blender-skills/releases/tag/v2.1.2) |
 | 2026-12-22 | [ComfyUI templates](tools/comfy-org--workflow_templates.md) | [v0.11.145](https://github.com/Comfy-Org/workflow_templates/releases/tag/v0.11.145) |
 | 2026-12-22 | [Pixelorama](tools/orama-interactive--pixelorama.md) | [v1.2.5](https://github.com/Orama-Interactive/Pixelorama/releases/tag/v1.2.5) |
+| 2026-12-21 | [Vork](tools/voyager-so--vork.md) | [v0.9.5](https://github.com/voyager-so/vork/releases/tag/v0.9.5) |
 | 2026-12-21 | [Remotion](tools/remotion-dev--remotion.md) | [v4.0.551](https://github.com/remotion-dev/remotion/releases/tag/v4.0.551) |
 | 2026-12-21 | [GDevelop](tools/4ian--gdevelop.md) | [v5.7.290](https://github.com/4ian/GDevelop/releases/tag/v5.7.290) |
 | 2026-12-20 | [Three.js](tools/mrdoob--three.js.md) | [r188](https://github.com/mrdoob/three.js/releases/tag/r188) |
 | 2026-12-20 | [HandBrake](tools/handbrake--handbrake.md) | [1.12.0](https://github.com/HandBrake/HandBrake/releases/tag/1.12.0) |
 | 2026-12-19 | [Subtitle Edit](tools/subtitleedit--subtitleedit.md) | [v5.5.0](https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0) |
 | 2026-12-18 | [PixiJS](tools/pixijs--pixijs.md) | [v8.24.0](https://github.com/pixijs/pixijs/releases/tag/v8.24.0) |
+| 2026-12-18 | [Toonflow](tools/hbai-ltd--toonflow-app.md) | [v2.1.0](https://github.com/HBAI-Ltd/Toonflow-app/releases/tag/v2.1.0) |
 | 2026-12-17 | [Mint for Blender](tools/mintdotgg--mint-blender-addon.md) | [v0.2.0](https://github.com/mintdotgg/mint-blender-addon/releases/tag/v0.2.0) |
 | 2026-12-17 | [PlayCanvas Engine](tools/playcanvas--engine.md) | [v2.25.0](https://github.com/playcanvas/engine/releases/tag/v2.25.0) |
 | 2026-12-16 | [Anime.js](tools/juliangarnier--anime.md) | [v5.1.0](https://github.com/juliangarnier/anime/releases/tag/v5.1.0) |
@@ -211,6 +213,7 @@ Open a tool name for its first exercise or follow the repository link to GitHub.
 | [ComfyUI](tools/comfy-org--comfyui.md) | Connect models, images and editing steps into a reusable image or video workflow. | 152,978 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) |
 | [OpenMontage](tools/openmontageinc--openmontage.md) | Turn a brief into a script, scene plan, narration and edited video with AI assistants. | 90,994 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) |
 | [Diffusers](tools/huggingface--diffusers.md) | Run and combine image, video and audio generation models from Python. | 35,189 | [huggingface/diffusers](https://github.com/huggingface/diffusers) |
+| [Toonflow](tools/hbai-ltd--toonflow-app.md) | Turn a script into a 3D storyboard. Place characters, plan camera angles and generate video one shot at a time. | 25,254 | [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) |
 | [Wan 2.2](tools/wan-video--wan2.2.md) | Generate a short video from a text description or a starting image. | 20,783 | [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) |
 | [LivePortrait](tools/klingairesearch--liveportrait.md) | Transfer expressions and head movements from a video to a portrait. | 19,916 | [KlingAIResearch/LivePortrait](https://github.com/KlingAIResearch/LivePortrait) |
 | [HunyuanVideo](tools/tencent-hunyuan--hunyuanvideo.md) | Generate video from written scene descriptions using Tencent’s model. | 12,978 | [Tencent-Hunyuan/HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) |
@@ -239,6 +242,7 @@ Open a tool name for its first exercise or follow the repository link to GitHub.
 | [Humanoit](tools/azakhary--humanoit.md) | Design, dress and animate 3D characters in your browser, with detailed controls for faces, hair, clothing and body proportions. | 7,729 | [azakhary/humanoit](https://github.com/azakhary/humanoit) |
 | [Blockbench](tools/jannisx11--blockbench.md) | Build low-poly models from simple shapes, paint textures and animate moving parts. | 6,406 | [JannisX11/blockbench](https://github.com/JannisX11/blockbench) |
 | [Mesh2Motion](tools/mesh2motion--mesh2motion-app.md) | Fit a skeleton to a 3D character and export movements for a game or animated shot. | 3,974 | [Mesh2Motion/mesh2motion-app](https://github.com/Mesh2Motion/mesh2motion-app) |
+| [Vork](tools/voyager-so--vork.md) | Build a 3D shot in code and change the camera, lighting or effects without rebuilding the scene. | 2,826 | [voyager-so/vork](https://github.com/voyager-so/vork) |
 | [glTF Transform](tools/donmccurdy--gltf-transform.md) | Inspect and shrink glTF and GLB models by removing duplicate data and resizing textures. | 2,210 | [donmccurdy/glTF-Transform](https://github.com/donmccurdy/glTF-Transform) |
 | [AssetFurnace](tools/bingeljell--image-to-3dlab.md) | Turn a picture into textured 3D models for a game or video. Give a character a skeleton, try a walk cycle and export it as a GLB file. | 1,532 | [Bingeljell/image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab) |
 | [glTF Sample Assets](tools/khronosgroup--gltf-sample-assets.md) | Test 3D models with animation, glass, metal and other materials in your own viewer or engine. | 1,228 | [KhronosGroup/glTF-Sample-Assets](https://github.com/KhronosGroup/glTF-Sample-Assets) |

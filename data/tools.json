@@ -12,7 +12,7 @@
       "first": "Ask for an explanation of the animation timing. Try changing the length of one shot and review the result.",
       "guide": "https://code.claude.com/docs/en/overview",
       "amusehall": "https://amusehall.com/tools/#anthropics/claude-code",
-      "examples": 92,
+      "examples": 94,
       "release": {
         "checked": "2026-12-25",
         "latest": {
@@ -35,7 +35,7 @@
       "first": "Load a template, keep the seed fixed and change one phrase. Compare the two images before trying video.",
       "guide": "https://docs.comfy.org/get_started/first_generation",
       "amusehall": "https://amusehall.com/tools/#Comfy-Org/ComfyUI",
-      "examples": 16,
+      "examples": 17,
       "release": {
         "checked": "2026-12-25",
         "latest": {
@@ -58,7 +58,7 @@
       "first": "Ask Codex to identify the camera controls. Then request one change and compare the same view before and after.",
       "guide": "https://github.com/openai/codex#readme",
       "amusehall": "https://amusehall.com/tools/#openai/codex",
-      "examples": 57,
+      "examples": 61,
       "release": {
         "checked": "2026-12-25",
         "latest": {
@@ -761,6 +761,30 @@
       }
     },
     {
+      "name": "Toonflow",
+      "category": "AI generation",
+      "repository": "https://github.com/HBAI-Ltd/Toonflow-app",
+      "stars": 25254,
+      "setup": "Video production",
+      "summary": "Turn a script into a 3D storyboard. Place characters, plan camera angles and generate video one shot at a time.",
+      "needs": "A browser for the demo. You can plan shots in the app without an AI service. Generating video requires a model connection and may cost extra.",
+      "first": "Watch the market scene in the demo. See how the camera moves from a wide view of both speakers to a view over one shoulder. Try planning the same two shots for a conversation in your script.",
+      "guide": "https://github.com/HBAI-Ltd/Toonflow-app/blob/master/docs/images/gifs/trumanMapScript.gif",
+      "terms": "https://github.com/HBAI-Ltd/Toonflow-app/blob/master/LICENSE",
+      "amusehall": "https://amusehall.com/tools/#HBAI-Ltd/Toonflow-app",
+      "examples": 0,
+      "release": {
+        "checked": "2026-12-25",
+        "latest": {
+          "tag": "v2.1.0",
+          "publishedAt": "2026-12-18T19:03:03Z",
+          "url": "https://github.com/HBAI-Ltd/Toonflow-app/releases/tag/v2.1.0",
+          "note": "",
+          "day": "2026-12-18"
+        }
+      }
+    },
+    {
       "name": "Blender",
       "category": "Art & 3D",
       "repository": "https://github.com/blender/blender",
@@ -771,7 +795,7 @@
       "first": "Set two keyframes on the default cube. Move the camera and render one frame to check the composition.",
       "guide": "https://docs.blender.org/manual/en/latest/getting_started/index.html",
       "amusehall": "https://amusehall.com/tools/#blender/blender",
-      "examples": 58,
+      "examples": 62,
       "release": {
         "checked": "2026-12-25",
         "latest": null
@@ -1574,6 +1598,30 @@
       "release": {
         "checked": "2026-12-25",
         "latest": null
+      }
+    },
+    {
+      "name": "Vork",
+      "category": "Art & 3D",
+      "repository": "https://github.com/voyager-so/vork",
+      "stars": 2826,
+      "setup": "3D rendering",
+      "summary": "Build a 3D shot in code and change the camera, lighting or effects without rebuilding the scene.",
+      "needs": "A browser for the example. Local rendering needs an Apple silicon Mac with macOS 15 or later, a recent NVIDIA graphics card on Windows or Linux, or a supported AMD card on Linux.",
+      "first": "Open Lamplighter and compare frames 30 and 672. Look at the fog around the robot before the streetlamp lights up, then follow the beam down to the wet stones.",
+      "guide": "https://github.com/voyager-so/vork-examples/tree/main/examples/stylized/lamplighter",
+      "terms": "https://github.com/voyager-so/vork/blob/main/LICENSE",
+      "amusehall": "https://amusehall.com/tools/#voyager-so/vork",
+      "examples": 0,
+      "release": {
+        "checked": "2026-12-25",
+        "latest": {
+          "tag": "v0.9.5",
+          "publishedAt": "2026-12-22T05:25:52Z",
+          "url": "https://github.com/voyager-so/vork/releases/tag/v0.9.5",
+          "note": "",
+          "day": "2026-12-21"
+        }
       }
     },
     {

@@ -28,11 +28,11 @@ Ask for an explanation of the animation timing. Try changing the length of one s
 
 ## Made with Claude Code
 
+- [Rug Washing](https://amusehall.com/games/rug-washing/) by @zhangdashan · game
+- [Three brass keys and a lighthouse](https://amusehall.com/videos/yt-marble-lighthouse/) by ErtanLabs · video · [Full prompt](https://amusehall.com/videos/yt-marble-lighthouse/#prompt)
+- [Zombie Outbreak](https://amusehall.com/videos/yt-zombie-outbreak/) by ProvenTube · video
 - [Oathband](https://amusehall.com/games/oathband/) by @rsjabberv · game
-- [Claude becomes Skynet](https://amusehall.com/videos/rd-claude-skynet/) by u/ThePsyPaul\_ · video · [Full prompt](https://amusehall.com/videos/rd-claude-skynet/#prompt)
-- [The Dodaios ghost](https://amusehall.com/videos/rd-dodaios/) by u/InternationalGap3698 · video · [Prompt excerpt](https://amusehall.com/videos/rd-dodaios/#prompt)
-- [千本樱](https://amusehall.com/videos/alt-senbonzakura/) by BlackDawn · video · [Prompt excerpt](https://amusehall.com/videos/alt-senbonzakura/#prompt)
 
-[View all 92 examples](https://amusehall.com/tools/#anthropics/claude-code)
+[View all 94 examples](https://amusehall.com/tools/#anthropics/claude-code)
 
 [Back to AI coding](../README.md#ai-coding)
