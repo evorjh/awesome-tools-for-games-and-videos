@@ -4,7 +4,7 @@ Turn a photo or description into an editable 3D prop in Blender. Pin a note to o
 
 [elithril/blender-kiln](https://github.com/elithril/blender-kiln) · [Watch the lantern edit](https://elithril.github.io/blender-kiln/#studio) · [Usage terms](https://github.com/elithril/blender-kiln#what-you-can-ship) · [Open on Amusehall](https://amusehall.com/tools/#elithril/blender-kiln)
 
-Art &amp; 3D · Claude Code plugin · 289 stars on December 25, 2026
+Art &amp; 3D · Claude Code plugin · 291 stars on December 26, 2026
 
 <!-- tool-activity:start -->
 

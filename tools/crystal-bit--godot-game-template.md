@@ -4,7 +4,7 @@ Start with working menus, saved settings and transitions between game scenes.
 
 [crystal-bit/godot-game-template](https://github.com/crystal-bit/godot-game-template) · [Play the demo](https://crystalbit.itch.io/godot-game-template) · [Open on Amusehall](https://amusehall.com/tools/#crystal-bit/godot-game-template)
 
-Starters · Godot · 1,004 stars on December 25, 2026
+Starters · Godot · 1,005 stars on December 26, 2026
 
 <!-- tool-activity:start -->
 

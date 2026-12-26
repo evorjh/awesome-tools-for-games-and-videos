@@ -4,11 +4,11 @@ Build games in Rust by combining small pieces of data and rules that act on them
 
 [bevyengine/bevy](https://github.com/bevyengine/bevy) · [Get started](https://bevy.org/learn/quick-start/getting-started/) · [Open on Amusehall](https://amusehall.com/tools/#bevyengine/bevy)
 
-Games · Rust · 50,830 stars on December 25, 2026
+Games · Rust · 50,861 stars on December 26, 2026
 
 <!-- tool-activity:start -->
 
-**[#35 in Rising Stars](../README.md#rising-stars)** · +24 stars (+0.0472%) in 21h 43m
+**[#38 in Rising Stars](../README.md#rising-stars)** · +31 stars (+0.061%) in 24h 1m
 
 ## Latest release
 

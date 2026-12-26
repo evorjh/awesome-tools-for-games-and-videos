@@ -4,7 +4,7 @@ Test 3D models with animation, glass, metal and other materials in your own view
 
 [KhronosGroup/glTF-Sample-Assets](https://github.com/KhronosGroup/glTF-Sample-Assets) · [Sample gallery](https://github.khronos.org/glTF-Assets/) · [Usage terms](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models) · [Open on Amusehall](https://amusehall.com/tools/#KhronosGroup/glTF-Sample-Assets)
 
-Art &amp; 3D · Sample models · 1,228 stars on December 25, 2026
+Art &amp; 3D · Sample models · 1,232 stars on December 26, 2026
 
 <!-- tool-activity:start -->
 

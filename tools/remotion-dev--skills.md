@@ -4,11 +4,11 @@ Give a coding assistant guidance on timing, captions and transitions in Remotion
 
 [remotion-dev/skills](https://github.com/remotion-dev/skills) · [Get started](https://www.remotion.dev/docs/agents/skills) · [Open on Amusehall](https://amusehall.com/tools/#remotion-dev/skills)
 
-AI coding · Agent skills · 10,226 stars on December 25, 2026
+AI coding · Agent skills · 10,287 stars on December 26, 2026
 
 <!-- tool-activity:start -->
 
-**[#8 in Rising Stars](../README.md#rising-stars)** · +54 stars (+0.531%) in 21h 43m
+**[#9 in Rising Stars](../README.md#rising-stars)** · +61 stars (+0.597%) in 24h 1m
 
 ## Latest release
 

@@ -4,7 +4,7 @@ Produce short narration tracks using a compact speech model.
 
 [hexgrad/kokoro](https://github.com/hexgrad/kokoro) · [Get started](https://huggingface.co/hexgrad/Kokoro-82M) · [Open on Amusehall](https://amusehall.com/tools/#hexgrad/kokoro)
 
-Audio · Python · 11,026 stars on December 25, 2026
+Audio · Python · 11,056 stars on December 26, 2026
 
 <!-- tool-activity:start -->
 

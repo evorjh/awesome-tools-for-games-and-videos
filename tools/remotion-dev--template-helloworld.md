@@ -4,7 +4,7 @@ Start with a short animated title that you can customize and render.
 
 [remotion-dev/template-helloworld](https://github.com/remotion-dev/template-helloworld) · [Get started](https://www.remotion.dev/templates/hello-world) · [Open on Amusehall](https://amusehall.com/tools/#remotion-dev/template-helloworld)
 
-Starters · React · 81 stars on December 25, 2026
+Starters · React · 81 stars on December 26, 2026
 
 <!-- tool-activity:start -->
 
