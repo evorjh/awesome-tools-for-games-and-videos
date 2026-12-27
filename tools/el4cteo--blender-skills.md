@@ -4,17 +4,17 @@ Have a coding assistant check an animation frame by frame or confirm that a 3D m
 
 [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) · [Compare results](https://el4cteo.github.io/blender-skills/comparison/) · [Open on Amusehall](https://amusehall.com/tools/#EL4CTEO/blender-skills)
 
-AI coding · Agent skills · 7,629 stars on December 26, 2026
+AI coding · Agent skills · 7,792 stars on December 27, 2026
 
 <!-- tool-activity:start -->
 
-**[#4 in Rising Stars](../README.md#rising-stars)** · +137 stars (+1.83%) in 24h 1m
+**[#3 in Rising Stars](../README.md#rising-stars)** · +855 stars (+12.3%) in 7 days
 
 ## Latest release
 
-[v2.1.2](https://github.com/EL4CTEO/blender-skills/releases/tag/v2.1.2) · December 22, 2026 · [All releases](https://github.com/EL4CTEO/blender-skills/releases)
+[v2.1.3](https://github.com/EL4CTEO/blender-skills/releases/tag/v2.1.3) · December 26, 2026 · [All releases](https://github.com/EL4CTEO/blender-skills/releases)
 
-> Batch conversion: batch\_process --op convert --set accepts numbers.
+> Installers: user installs honor CLAUDE\_CONFIG\_DIR and XDG\_CONFIG\_HOME.
 
 <!-- tool-activity:end -->
 

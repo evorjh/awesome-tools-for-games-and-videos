@@ -4,9 +4,11 @@ Write a story with dialogue, character portraits and choices that change the nex
 
 [renpy/renpy](https://github.com/renpy/renpy) · [Get started](https://www.renpy.org/doc/html/quickstart.html) · [Open on Amusehall](https://amusehall.com/tools/#renpy/renpy)
 
-Games · Visual novels · 7,189 stars on December 26, 2026
+Games · Visual novels · 7,197 stars on December 27, 2026
 
 <!-- tool-activity:start -->
+
+**[#48 in Rising Stars](../README.md#rising-stars)** · +29 stars (+0.405%) in 7 days
 
 ## Latest release
 

@@ -4,11 +4,11 @@ Turn React components into videos with precise frame timing.
 
 [remotion-dev/remotion](https://github.com/remotion-dev/remotion) · [Get started](https://www.remotion.dev/docs/) · [Open on Amusehall](https://amusehall.com/tools/#remotion-dev/remotion)
 
-Video · React · 81,642 stars on December 26, 2026
+Video · React · 81,846 stars on December 27, 2026
 
 <!-- tool-activity:start -->
 
-**[#16 in Rising Stars](../README.md#rising-stars)** · +185 stars (+0.227%) in 24h 1m
+**[#15 in Rising Stars](../README.md#rising-stars)** · +1,274 stars (+1.58%) in 7 days
 
 ## Latest release
 

@@ -4,17 +4,17 @@ Create motion graphics and edit footage with HTML and a coding assistant.
 
 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · [Get started](https://hyperframes.studio/) · [Open on Amusehall](https://amusehall.com/tools/#heygen-com/hyperframes)
 
-Video · HTML · 114,192 stars on December 26, 2026
+Video · HTML · 114,766 stars on December 27, 2026
 
 <!-- tool-activity:start -->
 
-**[#11 in Rising Stars](../README.md#rising-stars)** · +526 stars (+0.463%) in 24h 1m
+**[#10 in Rising Stars](../README.md#rising-stars)** · +3,702 stars (+3.33%) in 7 days
 
 ## Latest release
 
-[v0.10.75](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.75) · December 26, 2026 · [All releases](https://github.com/heygen-com/hyperframes/releases)
+[v0.10.78](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.78) · December 27, 2026 · [All releases](https://github.com/heygen-com/hyperframes/releases)
 
-> Playback: In Studio, Play past the first clip no longer waits eight seconds for that clip after the player has let go…
+> Render: renderChunk and renderChunkV2 accept largeRasterTiles: true.
 
 <!-- tool-activity:end -->
 

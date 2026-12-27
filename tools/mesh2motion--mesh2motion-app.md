@@ -4,9 +4,11 @@ Fit a skeleton to a 3D character and export movements for a game or animated sho
 
 [Mesh2Motion/mesh2motion-app](https://github.com/Mesh2Motion/mesh2motion-app) · [Open the editor](https://app.mesh2motion.org/) · [Open on Amusehall](https://amusehall.com/tools/#Mesh2Motion/mesh2motion-app)
 
-Art &amp; 3D · Character animation · 3,978 stars on December 26, 2026
+Art &amp; 3D · Character animation · 3,991 stars on December 27, 2026
 
 <!-- tool-activity:start -->
+
+**[#20 in Rising Stars](../README.md#rising-stars)** · +50 stars (+1.27%) in 7 days
 
 ## Latest release
 

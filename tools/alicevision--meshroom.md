@@ -4,9 +4,11 @@ Reconstruct textured 3D models of real objects from photographs taken at differe
 
 [alicevision/Meshroom](https://github.com/alicevision/Meshroom) · [Photo scanning guide](https://meshroom-manual.readthedocs.io/en/latest/pipelines/photogrammetry.html) · [Open on Amusehall](https://amusehall.com/tools/#alicevision/Meshroom)
 
-Art &amp; 3D · Photo scanning · 13,242 stars on December 26, 2026
+Art &amp; 3D · Photo scanning · 13,246 stars on December 27, 2026
 
 <!-- tool-activity:start -->
+
+**[#59 in Rising Stars](../README.md#rising-stars)** · +28 stars (+0.212%) in 7 days
 
 ## Latest release
 

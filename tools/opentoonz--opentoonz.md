@@ -4,9 +4,11 @@ Draw an animated scene frame by frame and control how long each drawing stays on
 
 [opentoonz/opentoonz](https://github.com/opentoonz/opentoonz) · [Drawing guide](https://opentoonz.readthedocs.io/en/latest/drawing_animation_levels.html) · [Open on Amusehall](https://amusehall.com/tools/#opentoonz/opentoonz)
 
-Video · 2D animation · 8,622 stars on December 26, 2026
+Video · 2D animation · 8,633 stars on December 27, 2026
 
 <!-- tool-activity:start -->
+
+**[#28 in Rising Stars](../README.md#rising-stars)** · +71 stars (+0.829%) in 7 days
 
 ## Latest release
 

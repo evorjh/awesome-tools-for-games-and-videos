@@ -4,11 +4,11 @@ Draw pixel art, animate sprites and export game-ready sprite sheets.
 
 [aseprite/aseprite](https://github.com/aseprite/aseprite) · [Get started](https://aseprite.org/docs/) · [Open on Amusehall](https://amusehall.com/tools/#aseprite/aseprite)
 
-Art &amp; 3D · Visual editor · 41,824 stars on December 26, 2026
+Art &amp; 3D · Visual editor · 41,842 stars on December 27, 2026
 
 <!-- tool-activity:start -->
 
-**[#40 in Rising Stars](../README.md#rising-stars)** · +24 stars (+0.0574%) in 24h 1m
+**[#52 in Rising Stars](../README.md#rising-stars)** · +142 stars (+0.341%) in 7 days
 
 ## Latest release
 

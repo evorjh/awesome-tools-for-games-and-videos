@@ -4,11 +4,11 @@ Build interactive Three.js scenes out of reusable React components.
 
 [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) · [Get started](https://r3f.docs.pmnd.rs/getting-started/introduction) · [Open on Amusehall](https://amusehall.com/tools/#pmndrs/react-three-fiber)
 
-Art &amp; 3D · React · 34,682 stars on December 26, 2026
+Art &amp; 3D · React · 34,715 stars on December 27, 2026
 
 <!-- tool-activity:start -->
 
-**[#34 in Rising Stars](../README.md#rising-stars)** · +25 stars (+0.0721%) in 24h 1m
+**[#39 in Rising Stars](../README.md#rising-stars)** · +184 stars (+0.533%) in 7 days
 
 ## Latest release
 

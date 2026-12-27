@@ -4,15 +4,15 @@ Build a 3D shot in code and change the camera, lighting or effects without rebui
 
 [voyager-so/vork](https://github.com/voyager-so/vork) · [Explore Lamplighter](https://github.com/voyager-so/vork-examples/tree/main/examples/stylized/lamplighter) · [Usage terms](https://github.com/voyager-so/vork/blob/main/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#voyager-so/vork)
 
-Art &amp; 3D · 3D rendering · 2,846 stars on December 26, 2026
+Art &amp; 3D · 3D rendering · 2,863 stars on December 27, 2026
 
 <!-- tool-activity:start -->
 
-**[#7 in Rising Stars](../README.md#rising-stars)** · +20 stars (+0.708%) in 21h 48m
-
 ## Latest release
 
-[v0.9.5](https://github.com/voyager-so/vork/releases/tag/v0.9.5) · December 21, 2026 · [All releases](https://github.com/voyager-so/vork/releases)
+[v0.9.6](https://github.com/voyager-so/vork/releases/tag/v0.9.6) · December 26, 2026 · [All releases](https://github.com/voyager-so/vork/releases)
+
+> Changing only the sample count or the seed no longer makes vork check the whole scene again.
 
 <!-- tool-activity:end -->
 

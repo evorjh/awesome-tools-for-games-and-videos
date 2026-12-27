@@ -4,17 +4,17 @@ Write a melody and chords, revise a phrase and generate a song or instrumental t
 
 [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) · [Desktop releases](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases) · [Open on Amusehall](https://amusehall.com/tools/#ACE-Music/ACE-Music-V1-Flash)
 
-Audio · Music model · 8,154 stars on December 26, 2026
+Audio · Music model · 8,303 stars on December 27, 2026
 
 <!-- tool-activity:start -->
 
-**[#6 in Rising Stars](../README.md#rising-stars)** · +87 stars (+1.08%) in 24h 1m
+**[#2 in Rising Stars](../README.md#rising-stars)** · +1,911 stars (+29.9%) in 7 days
 
 ## Latest release
 
-[v0.4.1](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.4.1) · December 24, 2026 · [All releases](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases)
+[v0.4.2](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.4.2) · December 27, 2026 · [All releases](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases)
 
-> Songs made online: ACE Music V1 and V1.1 Preview through the ACE Music API, with your own API key.
+> Updates no longer reinstall everything.
 
 <!-- tool-activity:end -->
 
