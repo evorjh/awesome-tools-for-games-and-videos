@@ -2,7 +2,7 @@
 
 Choose a tool, see what it takes to run, and try a small first project. Each guide links to the original GitHub repository and to games or videos that credit it when available.
 
-**99 tools** · **7 categories** · **226 games** and **51 videos** with tool credits
+**106 tools** · **7 categories** · **250 games** and **55 videos** with tool credits
 
 [Rising Stars](#rising-stars) · [Latest releases](#latest-releases) · [Browse by category](#find-a-tool)
 
@@ -11,7 +11,7 @@ Choose a tool, see what it takes to run, and try a small first project. Each gui
 ## What creators made
 
 <table><tr>
-<td width="33%" valign="top"><a href="https://amusehall.com/games/jeep-pass/"><img width="100%" src="https://media.amusehall.com/jeep-pass/still.webp?v=db7e95bf46" alt="Jeep Pass"></a><br><b><a href="tools/mrdoob--three.js.md">Three.js</a></b><br><a href="https://amusehall.com/games/jeep-pass/">Jeep Pass</a></td>
+<td width="33%" valign="top"><a href="https://amusehall.com/games/jeep-pass/"><img width="100%" src="https://media.amusehall.com/jeep-pass/still.webp?v=466eb9d57d" alt="Jeep Pass"></a><br><b><a href="tools/mrdoob--three.js.md">Three.js</a></b><br><a href="https://amusehall.com/games/jeep-pass/">Jeep Pass</a></td>
 <td width="33%" valign="top"><a href="https://amusehall.com/videos/rd-paper-riders/"><img width="100%" src="https://amusehall.com/film-previews/rd-paper-riders/0a22a2af7553dbaa.webp" alt="Riders in paper cutouts"></a><br><b><a href="tools/comfy-org--comfyui.md">ComfyUI</a></b><br><a href="https://amusehall.com/videos/rd-paper-riders/">Riders in paper cutouts</a></td>
 <td width="33%" valign="top"><a href="https://amusehall.com/videos/rd-hyderabad/"><img width="100%" src="https://amusehall.com/film-previews/rd-hyderabad/b8dc29a6b9b08acb.webp" alt="Hyderabad in miniature"></a><br><b><a href="tools/blender--blender.md">Blender</a></b><br><a href="https://amusehall.com/videos/rd-hyderabad/">Hyderabad in miniature</a></td>
 </tr></table>
@@ -109,16 +109,20 @@ Each tool’s latest full GitHub release, newest first. Dates use Edmonton time.
 | 2026-12-28 | [ACE Music V1 Flash](tools/ace-music--ace-music-v1-flash.md) | [v0.4.3](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.4.3) |
 | 2026-12-28 | [HyperFrames](tools/heygen-com--hyperframes.md) | [v0.10.80](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.80) |
 | 2026-12-28 | [Remotion](tools/remotion-dev--remotion.md) | [v4.0.552](https://github.com/remotion-dev/remotion/releases/tag/v4.0.552) |
+| 2026-12-28 | [img2threejs](tools/img2threejs--img2threejs.md) | [v2.5.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.1) |
 | 2026-12-27 | [Vork](tools/voyager-so--vork.md) | [v0.9.7](https://github.com/voyager-so/vork/releases/tag/v0.9.7) |
-| 2026-12-26 | [Scarlet](tools/forward-future--scarlet.md) | [v0.1.1675](https://github.com/Forward-Future/scarlet/releases/tag/v0.1.1675) |
 
 <details>
-<summary>Show 60 more releases</summary>
+<summary>Show 66 more releases</summary>
 
 | Published | Tool | Version |
 | --- | --- | --- |
+| 2026-12-26 | [Scarlet](tools/forward-future--scarlet.md) | [v0.1.1675](https://github.com/Forward-Future/scarlet/releases/tag/v0.1.1675) |
 | 2026-12-26 | [Blender Agent Skills](tools/el4cteo--blender-skills.md) | [v2.1.3](https://github.com/EL4CTEO/blender-skills/releases/tag/v2.1.3) |
+| 2026-12-26 | [Cinetic Studio](tools/leonxlnx--cinetic.md) | [v3.1.0](https://github.com/Leonxlnx/cinetic/releases/tag/v3.1.0) |
+| 2026-12-26 | [SculptForge](tools/islandmed--sculptforge.md) | [v0.16.26](https://github.com/islandmed/SculptForge/releases/tag/v0.16.26) |
 | 2026-12-26 | [AssetFurnace](tools/bingeljell--image-to-3dlab.md) | [v0.9.0](https://github.com/Bingeljell/image-to-3dlab/releases/tag/v0.9.0) |
+| 2026-12-25 | [Bloodshot](tools/anomalyco--bloodshot.md) | [v0.1.1](https://github.com/anomalyco/bloodshot/releases/tag/v0.1.1) |
 | 2026-12-24 | [Meshroom](tools/alicevision--meshroom.md) | [v2026.1.0](https://github.com/alicevision/Meshroom/releases/tag/v2026.1.0) |
 | 2026-12-24 | [VoiceStudio](tools/debpalash--voicestudio.md) | [v0.6.3](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3) |
 | 2026-12-24 | [OrkasVideoStudio](tools/orkas-ai--orkas-videostudio.md) | [v2026.12.24](https://github.com/Orkas-AI/Orkas-VideoStudio/releases/tag/v2026.12.24) |
@@ -143,6 +147,8 @@ Each tool’s latest full GitHub release, newest first. Dates use Edmonton time.
 | 2026-12-10 | [Godot](tools/godotengine--godot.md) | [4.8-stable](https://github.com/godotengine/godot/releases/tag/4.8-stable) |
 | 2026-12-10 | [Phaser](tools/phaserjs--phaser.md) | [v4.3.0](https://github.com/phaserjs/phaser/releases/tag/v4.3.0) |
 | 2026-12-01 | [SDL](tools/libsdl-org--sdl.md) | [release-3.4.22](https://github.com/libsdl-org/SDL/releases/tag/release-3.4.22) |
+| 2026-12-01 | [Luanti](tools/luanti-org--luanti.md) | [5.18.1](https://github.com/luanti-org/luanti/releases/tag/5.18.1) |
+| 2026-11-30 | [Rigby2D](tools/jaisurya-dev-art--rigby2d.md) | [v0.6.2](https://github.com/jaisurya-dev-art/rigby2d/releases/tag/v0.6.2) |
 | 2026-11-30 | [Blockbench](tools/jannisx11--blockbench.md) | [v5.2.4](https://github.com/JannisX11/blockbench/releases/tag/v5.2.4) |
 | 2026-11-26 | [Ren'Py](tools/renpy--renpy.md) | [8.6.2.26112614](https://github.com/renpy/renpy/releases/tag/8.6.2.26112614) |
 | 2026-11-24 | [LTX-2](tools/lightricks--ltx-2.md) | [v1.6.3](https://github.com/Lightricks/LTX-2/releases/tag/v1.6.3) |
@@ -204,10 +210,12 @@ Open a tool name for its first exercise or follow the repository link to GitHub.
 | [Matter.js](tools/liabru--matter-js.md) | Simulate bouncing balls, swinging platforms and stacks of blocks in a browser game. | 18,867 | [liabru/matter-js](https://github.com/liabru/matter-js) |
 | [PlayCanvas Engine](tools/playcanvas--engine.md) | Create interactive 3D games that run directly in a desktop or mobile browser. | 17,636 | [playcanvas/engine](https://github.com/playcanvas/engine) |
 | [SDL](tools/libsdl-org--sdl.md) | Give a native game a window, graphics, sound and input from keyboards or controllers. | 17,304 | [libsdl-org/SDL](https://github.com/libsdl-org/SDL) |
+| [Luanti](tools/luanti-org--luanti.md) | Build a multiplayer world from blocks and use Lua to give its creatures, terrain and tools their own rules. | 14,028 | [luanti-org/luanti](https://github.com/luanti-org/luanti) |
 | [Tiled](tools/mapeditor--tiled.md) | Paint a 2D level with reusable tiles and mark doors, hazards and starting positions. | 13,215 | [mapeditor/tiled](https://github.com/mapeditor/tiled) |
 | [LÖVE](tools/love2d--love.md) | Build a 2D game in Lua with drawing, sound and keyboard input. | 9,111 | [love2d/love](https://github.com/love2d/love) |
 | [Ren'Py](tools/renpy--renpy.md) | Write a story with dialogue, character portraits and choices that change the next scene. | 7,197 | [renpy/renpy](https://github.com/renpy/renpy) |
 | [Rapier](tools/dimforge--rapier.md) | Simulate gravity, bouncing objects and joints in 2D or 3D. | 6,606 | [dimforge/rapier](https://github.com/dimforge/rapier) |
+| [Rigby2D](tools/jaisurya-dev-art--rigby2d.md) | Give layered artwork a movable skeleton and animate a character for a game or short film. | 795 | [jaisurya-dev-art/rigby2d](https://github.com/jaisurya-dev-art/rigby2d) |
 
 ## Video
 
@@ -224,8 +232,11 @@ Open a tool name for its first exercise or follow the repository link to GitHub.
 | [Shotcut](tools/mltframework--shotcut.md) | Cut together multiple video and audio tracks, from a gameplay trailer to a narrated tutorial. | 16,079 | [mltframework/shotcut](https://github.com/mltframework/shotcut) |
 | [Subtitle Edit](tools/subtitleedit--subtitleedit.md) | Write subtitles, align them with speech and fix lines that disappear too quickly. | 15,486 | [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) |
 | [MoviePy](tools/zulko--moviepy.md) | Automate repeated edits across a folder of clips with Python. | 15,450 | [Zulko/moviepy](https://github.com/Zulko/moviepy) |
+| [Cinetic Studio](tools/leonxlnx--cinetic.md) | Animate titles in time with a voice recording, curve text along a path or play footage inside the letters. | 14,959 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) |
 | [OpenToonz](tools/opentoonz--opentoonz.md) | Draw an animated scene frame by frame and control how long each drawing stays on screen. | 8,644 | [opentoonz/opentoonz](https://github.com/opentoonz/opentoonz) |
 | [Kdenlive](tools/kde--kdenlive.md) | Edit several tracks of video, dialogue and music on a desktop. | 6,427 | [KDE/kdenlive](https://github.com/KDE/kdenlive) |
+| [Bloodshot](tools/anomalyco--bloodshot.md) | Write a 3D shot in code and time the camera, lighting and sound effects to the same frame. | 5,761 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) |
+| [Cinecode](tools/sarpstar--cinecode.md) | Make a 2D or 3D film with a coding assistant. Time camera moves and cuts to the beat of your own music. | 3,671 | [sarpstar/cinecode](https://github.com/sarpstar/cinecode) |
 | [Scarlet](tools/forward-future--scarlet.md) | Find a take by searching the transcript, ask for a cut and compare it with the original footage. | 2,221 | [Forward-Future/scarlet](https://github.com/Forward-Future/scarlet) |
 | [OrkasVideoStudio](tools/orkas-ai--orkas-videostudio.md) | Use a coding assistant to cut highlights from your footage, add captions and check the finished MP4. | 854 | [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) |
 | [Manim Web](tools/maloyan--manim-web.md) | Animate diagrams, equations and 3D scenes with JavaScript, then export a video with narration. | 539 | [maloyan/manim-web](https://github.com/maloyan/manim-web) |
@@ -254,6 +265,7 @@ Open a tool name for its first exercise or follow the repository link to GitHub.
 | [Aseprite](tools/aseprite--aseprite.md) | Draw pixel art, animate sprites and export game-ready sprite sheets. | 41,866 | [aseprite/aseprite](https://github.com/aseprite/aseprite) |
 | [React Three Fiber](tools/pmndrs--react-three-fiber.md) | Build interactive Three.js scenes out of reusable React components. | 34,736 | [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) |
 | [Blender](tools/blender--blender.md) | Model props, animate characters and render complete 3D scenes. | 24,504 | [blender/blender](https://github.com/blender/blender) |
+| [img2threejs](tools/img2threejs--img2threejs.md) | Turn a photo into an editable Three.js model. Give a radio a dial you can turn or a camera a lens you can animate. | 24,088 | [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) |
 | [TRELLIS](tools/microsoft--trellis.md) | Generate 3D objects from images or text and inspect them from every angle. | 14,733 | [microsoft/TRELLIS](https://github.com/microsoft/TRELLIS) |
 | [TRELLIS.2](tools/microsoft--trellis.2.md) | Turn a reference image into textured models with surface detail that reacts to light. | 14,114 | [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) |
 | [Meshroom](tools/alicevision--meshroom.md) | Reconstruct textured 3D models of real objects from photographs taken at different angles. | 13,247 | [alicevision/Meshroom](https://github.com/alicevision/Meshroom) |
@@ -272,6 +284,7 @@ Open a tool name for its first exercise or follow the repository link to GitHub.
 | [glTF Sample Assets](tools/khronosgroup--gltf-sample-assets.md) | Test 3D models with animation, glass, metal and other materials in your own viewer or engine. | 1,235 | [KhronosGroup/glTF-Sample-Assets](https://github.com/KhronosGroup/glTF-Sample-Assets) |
 | [Polyfork](tools/lucas-martinic--polyfork-catalog.md) | Browse themed kits of low-poly models and load individual props into a browser scene. | 1,219 | [lucas-martinic/polyfork-catalog](https://github.com/lucas-martinic/polyfork-catalog) |
 | [MPFB](tools/makehumancommunity--mpfb2.md) | Create human character models in Blender and give them a skeleton for posing and animation. | 1,007 | [makehumancommunity/mpfb2](https://github.com/makehumancommunity/mpfb2) |
+| [SculptForge](tools/islandmed--sculptforge.md) | Sculpt details into a 3D model and send it back to Blender with its materials and modifiers in place. | 942 | [islandmed/SculptForge](https://github.com/islandmed/SculptForge) |
 | [Blender Kiln](tools/elithril--blender-kiln.md) | Turn a photo or description into an editable 3D prop in Blender. Pin a note to one part and compare the model before and after the edit. | 295 | [elithril/blender-kiln](https://github.com/elithril/blender-kiln) |
 | [AI 3D Character Pipeline](tools/bakboem--ai-3d-character-pipeline.md) | Build a dressed character from four views, adjust its skeleton in Blender and reuse Mixamo movements across outfits. | 188 | [bakboem/ai-3d-character-pipeline](https://github.com/bakboem/ai-3d-character-pipeline) |
 | [Poly Haven](tools/poly-haven--polyhaven.com.md) | Find realistic 3D models, surface textures and panoramic lighting for games and film scenes. | 99 | [Poly-Haven/polyhaven.com](https://github.com/Poly-Haven/polyhaven.com) |

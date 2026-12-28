@@ -26,6 +26,7 @@ Create a character, adjust the proportions and add a rig. Bend one elbow and ins
 
 ## Made with MPFB
 
+- [Sakura Fantasy](https://amusehall.com/games/sakura-fantasy/) by @billpwchan · game
 - [No Flat Ground](https://amusehall.com/games/no-flat-ground/) by @Split82 · game
 
 [Back to Art and 3D](../README.md#art-and-3d)

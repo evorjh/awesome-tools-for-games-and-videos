@@ -28,11 +28,11 @@ Start a vanilla project and draw a square on a canvas. Change its color, check t
 
 ## Made with Vite
 
+- [Trollvei 84](https://amusehall.com/games/trollvei-84/) by @matthewabides · game
+- [Halcyon](https://amusehall.com/games/halcyon/) by @billpwchan · game
+- [Sakura Fantasy](https://amusehall.com/games/sakura-fantasy/) by @billpwchan · game
 - [Oathband](https://amusehall.com/games/oathband/) by @rsjabberv · game
-- [No Flat Ground](https://amusehall.com/games/no-flat-ground/) by @Split82 · game
-- [swingverse](https://amusehall.com/games/2-5d/) by @earthtojake · game
-- [Jeep Pass](https://amusehall.com/games/jeep-pass/) by @prasenx · game · [Full prompt](https://amusehall.com/games/jeep-pass/#prompt)
 
-[View all 14 examples](https://amusehall.com/tools/#vitejs/vite)
+[View all 17 examples](https://amusehall.com/tools/#vitejs/vite)
 
 [Back to Starters](../README.md#starters)

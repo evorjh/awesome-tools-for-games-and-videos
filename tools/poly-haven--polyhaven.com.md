@@ -24,8 +24,11 @@ Pick a rock or tree and download a small texture size. Place it near the camera 
 
 ## Made with Poly Haven
 
-- [Vesper · Mechanical Beast Rider](https://amusehall.com/games/vesper-sunfall/) by @pradeepXkapoor · game
-- [No Flat Ground](https://amusehall.com/games/no-flat-ground/) by @Split82 · game
-- [Jeep Pass](https://amusehall.com/games/jeep-pass/) by @prasenx · game · [Full prompt](https://amusehall.com/games/jeep-pass/#prompt)
+- [Trollvei 84](https://amusehall.com/games/trollvei-84/) by @matthewabides · game
+- [High Pass](https://amusehall.com/games/high-pass/) by @alexmichael · game
+- [Halcyon](https://amusehall.com/games/halcyon/) by @billpwchan · game
+- [Sakura Fantasy](https://amusehall.com/games/sakura-fantasy/) by @billpwchan · game
+
+[View all 7 examples](https://amusehall.com/tools/#Poly-Haven/polyhaven.com)
 
 [Back to Art and 3D](../README.md#art-and-3d)

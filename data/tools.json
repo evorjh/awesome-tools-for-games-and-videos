@@ -12,7 +12,7 @@
       "first": "Ask for an explanation of the animation timing. Try changing the length of one shot and review the result.",
       "guide": "https://code.claude.com/docs/en/overview",
       "amusehall": "https://amusehall.com/tools/#anthropics/claude-code",
-      "examples": 94,
+      "examples": 103,
       "release": {
         "checked": "2026-12-28",
         "latest": {
@@ -58,7 +58,7 @@
       "first": "Ask Codex to identify the camera controls. Then request one change and compare the same view before and after.",
       "guide": "https://github.com/openai/codex#readme",
       "amusehall": "https://amusehall.com/tools/#openai/codex",
-      "examples": 61,
+      "examples": 75,
       "release": {
         "checked": "2026-12-28",
         "latest": {
@@ -104,7 +104,7 @@
       "first": "Create a box, then move the camera around it. Add a floor and one light so you can see how shadows change.",
       "guide": "https://threejs.org/manual/pages/creating-a-scene.html",
       "amusehall": "https://amusehall.com/tools/#mrdoob/three.js",
-      "examples": 140,
+      "examples": 146,
       "release": {
         "checked": "2026-12-28",
         "latest": {
@@ -236,7 +236,7 @@
       "first": "Start a vanilla project and draw a square on a canvas. Change its color, check the browser update and preview the production build.",
       "guide": "https://vite.dev/guide/",
       "amusehall": "https://amusehall.com/tools/#vitejs/vite",
-      "examples": 14,
+      "examples": 17,
       "release": {
         "checked": "2026-12-28",
         "latest": {
@@ -328,7 +328,7 @@
       "first": "Make a five-second clip from a recording. Export to a new filename and check that the audio stays in sync.",
       "guide": "https://ffmpeg.org/ffmpeg.html",
       "amusehall": "https://amusehall.com/tools/#FFmpeg/FFmpeg",
-      "examples": 8,
+      "examples": 9,
       "release": {
         "checked": "2026-12-28",
         "latest": null
@@ -795,10 +795,34 @@
       "first": "Set two keyframes on the default cube. Move the camera and render one frame to check the composition.",
       "guide": "https://docs.blender.org/manual/en/latest/getting_started/index.html",
       "amusehall": "https://amusehall.com/tools/#blender/blender",
-      "examples": 62,
+      "examples": 70,
       "release": {
         "checked": "2026-12-28",
         "latest": null
+      }
+    },
+    {
+      "name": "img2threejs",
+      "category": "Art & 3D",
+      "repository": "https://github.com/img2threejs/img2threejs",
+      "stars": 24088,
+      "setup": "Photo to 3D",
+      "summary": "Turn a photo into an editable Three.js model. Give a radio a dial you can turn or a camera a lens you can animate.",
+      "needs": "A coding assistant that can read images, Git, Node.js 18 or newer and Python 3.10 or newer. The installer supports macOS and Linux.",
+      "first": "Photograph a radio from the front. Ask for a Three.js model with a separate volume dial, then rotate just the dial. Check the back against a second photo to spot details the assistant had to guess.",
+      "guide": "https://github.com/img2threejs/img2threejs#try-it-with-one-photo",
+      "terms": "https://github.com/img2threejs/img2threejs/blob/main/LICENSE",
+      "amusehall": "https://amusehall.com/tools/#img2threejs/img2threejs",
+      "examples": 0,
+      "release": {
+        "checked": "2026-12-28",
+        "latest": {
+          "tag": "v2.5.1",
+          "publishedAt": "2026-12-28T07:49:59Z",
+          "url": "https://github.com/img2threejs/img2threejs/releases/tag/v2.5.1",
+          "note": "Fix. Instanced clusters now emit the helper their base geometry needs.",
+          "day": "2026-12-28"
+        }
       }
     },
     {
@@ -1037,6 +1061,30 @@
       }
     },
     {
+      "name": "Cinetic Studio",
+      "category": "Video",
+      "repository": "https://github.com/Leonxlnx/cinetic",
+      "stars": 14959,
+      "setup": "Motion graphics",
+      "summary": "Animate titles in time with a voice recording, curve text along a path or play footage inside the letters.",
+      "needs": "A browser and the Cinetic Studio files for the timing editor. It saves a silent HTML shot. Local video rendering also needs Python 3.10 or newer, FFmpeg and supporting libraries.",
+      "first": "Open assets/phrasing.html in the Studio folder. Record yourself saying “Ready, set, go” and load the recording. Drag each word to its sound, then move “go” a little earlier and compare the two versions.",
+      "guide": "https://github.com/Leonxlnx/cinetic/blob/v3.1.0/README.md#inside-the-31-update",
+      "terms": "https://github.com/Leonxlnx/cinetic/blob/main/LICENSE",
+      "amusehall": "https://amusehall.com/tools/#Leonxlnx/cinetic",
+      "examples": 0,
+      "release": {
+        "checked": "2026-12-28",
+        "latest": {
+          "tag": "v3.1.0",
+          "publishedAt": "2026-12-26T18:28:59Z",
+          "url": "https://github.com/Leonxlnx/cinetic/releases/tag/v3.1.0",
+          "note": "Open assets/studies.html in the installed folder for four interactive motion studies.",
+          "day": "2026-12-26"
+        }
+      }
+    },
+    {
       "name": "TRELLIS",
       "category": "Art & 3D",
       "repository": "https://github.com/microsoft/TRELLIS",
@@ -1069,6 +1117,30 @@
       "release": {
         "checked": "2026-12-28",
         "latest": null
+      }
+    },
+    {
+      "name": "Luanti",
+      "category": "Games",
+      "repository": "https://github.com/luanti-org/luanti",
+      "stars": 14028,
+      "setup": "Voxel game engine",
+      "summary": "Build a multiplayer world from blocks and use Lua to give its creatures, terrain and tools their own rules.",
+      "needs": "Luanti, formerly Minetest, with the Development Test game for this exercise. You can try the blocks without writing code. Custom game behavior uses Lua.",
+      "first": "Create a Development Test world and dig a dark tunnel. Find Light Source (5) in the Bag of Everything and place it inside. Swap it for Light Source (14) and see how much farther the light reaches.",
+      "guide": "https://github.com/luanti-org/luanti/blob/5.18.1/games/devtest/README.md#getting-started",
+      "terms": "https://github.com/luanti-org/luanti/blob/5.18.1/LICENSE.txt",
+      "amusehall": "https://amusehall.com/tools/#luanti-org/luanti",
+      "examples": 0,
+      "release": {
+        "checked": "2026-12-28",
+        "latest": {
+          "tag": "5.18.1",
+          "publishedAt": "2026-12-01T16:22:13Z",
+          "url": "https://github.com/luanti-org/luanti/releases/tag/5.18.1",
+          "note": "This release fixes security vulnerabilities affecting the client.",
+          "day": "2026-12-01"
+        }
       }
     },
     {
@@ -1514,7 +1586,7 @@
       "first": "Drop a ball onto a fixed floor. Change its bounce and compare how high it rises.",
       "guide": "https://rapier.rs/docs/",
       "amusehall": "https://amusehall.com/tools/#dimforge/rapier",
-      "examples": 4,
+      "examples": 3,
       "release": {
         "checked": "2026-12-28",
         "latest": null
@@ -1584,6 +1656,30 @@
       }
     },
     {
+      "name": "Bloodshot",
+      "category": "Video",
+      "repository": "https://github.com/anomalyco/bloodshot",
+      "stars": 5761,
+      "setup": "Films in code",
+      "summary": "Write a 3D shot in code and time the camera, lighting and sound effects to the same frame.",
+      "needs": "An Apple silicon Mac or an x86-64 Linux computer for the ready-made builds. The tutorial uses the source project and its development tools. Early versions can break older projects.",
+      "first": "Follow the Copper Relay lesson. Compare frames 89 and 90 to see when the moving pin makes contact. Play the shot with sound and listen for the impact at that moment.",
+      "guide": "https://github.com/anomalyco/bloodshot/blob/v0.1.1/skills/bloodshot/references/first-film.md",
+      "terms": "https://github.com/anomalyco/bloodshot/blob/dev/LICENSE",
+      "amusehall": "https://amusehall.com/tools/#anomalyco/bloodshot",
+      "examples": 0,
+      "release": {
+        "checked": "2026-12-28",
+        "latest": {
+          "tag": "v0.1.1",
+          "publishedAt": "2026-12-25T23:58:42Z",
+          "url": "https://github.com/anomalyco/bloodshot/releases/tag/v0.1.1",
+          "note": "Updater for both platforms.",
+          "day": "2026-12-25"
+        }
+      }
+    },
+    {
       "name": "Mesh2Motion",
       "category": "Art & 3D",
       "repository": "https://github.com/Mesh2Motion/mesh2motion-app",
@@ -1595,6 +1691,24 @@
       "guide": "https://app.mesh2motion.org/",
       "amusehall": "https://amusehall.com/tools/#Mesh2Motion/mesh2motion-app",
       "examples": 1,
+      "release": {
+        "checked": "2026-12-28",
+        "latest": null
+      }
+    },
+    {
+      "name": "Cinecode",
+      "category": "Video",
+      "repository": "https://github.com/sarpstar/cinecode",
+      "stars": 3671,
+      "setup": "Animation in code",
+      "summary": "Make a 2D or 3D film with a coding assistant. Time camera moves and cuts to the beat of your own music.",
+      "needs": "A coding assistant that can run local tools, Node.js 22 or newer, Python 3.9 or newer, FFmpeg and a Chromium browser. The assistant may cost extra.",
+      "first": "In Quick mode, ask for a 15-second film of a paper boat sailing under a bridge. Watch the draft, then ask for a closer shot as the boat comes out. Export the result as an MP4.",
+      "guide": "https://github.com/sarpstar/cinecode/blob/main/README.en.md#quick-start",
+      "terms": "https://github.com/sarpstar/cinecode/blob/main/LICENSE",
+      "amusehall": "https://amusehall.com/tools/#sarpstar/cinecode",
+      "examples": 0,
       "release": {
         "checked": "2026-12-28",
         "latest": null
@@ -1800,7 +1914,7 @@
       "first": "Create a character, adjust the proportions and add a rig. Bend one elbow and inspect how the arm deforms before adding clothing.",
       "guide": "https://static.makehumancommunity.org/mpfb/docs/getting_started.html",
       "amusehall": "https://amusehall.com/tools/#makehumancommunity/mpfb2",
-      "examples": 1,
+      "examples": 2,
       "release": {
         "checked": "2026-12-28",
         "latest": {
@@ -1832,6 +1946,30 @@
           "url": "https://github.com/crystal-bit/godot-game-template/releases/tag/2026.12.1",
           "note": "Improved gamepad navigation",
           "day": "2026-12-14"
+        }
+      }
+    },
+    {
+      "name": "SculptForge",
+      "category": "Art & 3D",
+      "repository": "https://github.com/islandmed/SculptForge",
+      "stars": 942,
+      "setup": "3D sculpting",
+      "summary": "Sculpt details into a 3D model and send it back to Blender with its materials and modifiers in place.",
+      "needs": "SculptForge runs on Windows, macOS and Linux. For this exercise, use Blender 4.2 or newer with the SculptForge add-on.",
+      "first": "Give a sphere a blue material in Blender. Select it and choose Send to SculptForge. Press a dent into the surface, then choose File → Blender → Send to Blender. Turn the sphere to see how the light catches the dent.",
+      "guide": "https://github.com/islandmed/SculptForge/blob/v0.16.26/docs/guide/blender.md",
+      "terms": "https://github.com/islandmed/SculptForge/blob/main/LICENSE",
+      "amusehall": "https://amusehall.com/tools/#islandmed/SculptForge",
+      "examples": 0,
+      "release": {
+        "checked": "2026-12-28",
+        "latest": {
+          "tag": "v0.16.26",
+          "publishedAt": "2026-12-26T16:29:58Z",
+          "url": "https://github.com/islandmed/SculptForge/releases/tag/v0.16.26",
+          "note": "Membership screen, first sign-in: a device the membership service refuses is now told to sign in again in a minute, and with…",
+          "day": "2026-12-26"
         }
       }
     },
@@ -1879,6 +2017,30 @@
           "url": "https://github.com/Orkas-AI/Orkas-VideoStudio/releases/tag/v2026.12.24",
           "note": "Edit individual shots in your browser, lock the ones you want to keep, and download or send the storyboard back to your…",
           "day": "2026-12-24"
+        }
+      }
+    },
+    {
+      "name": "Rigby2D",
+      "category": "Games",
+      "repository": "https://github.com/jaisurya-dev-art/rigby2d",
+      "stars": 795,
+      "setup": "2D character animation",
+      "summary": "Give layered artwork a movable skeleton and animate a character for a game or short film.",
+      "needs": "The browser editor includes the demos. The desktop editor downloads them on first use. Use your own artwork for a finished game or film because the demo characters have separate terms.",
+      "first": "Choose File → Open demo and select NILA. Switch from idle to wave. Watch how her braid keeps moving after her head stops, then play the wave again and follow just the tip of the braid.",
+      "guide": "https://github.com/jaisurya-dev-art/rigby2d/blob/v0.6.2/docs/demos.md",
+      "terms": "https://github.com/jaisurya-dev-art/rigby2d/blob/v0.6.2/README.md#license",
+      "amusehall": "https://amusehall.com/tools/#jaisurya-dev-art/rigby2d",
+      "examples": 0,
+      "release": {
+        "checked": "2026-12-28",
+        "latest": {
+          "tag": "v0.6.2",
+          "publishedAt": "2026-11-30T13:28:18Z",
+          "url": "https://github.com/jaisurya-dev-art/rigby2d/releases/tag/v0.6.2",
+          "note": "New to Rigby2D? Beginner tutorial #3 walks through every part of the editor in 0.6.2.",
+          "day": "2026-11-30"
         }
       }
     },
@@ -1959,7 +2121,7 @@
       "guide": "https://polyhaven.com/models",
       "terms": "https://polyhaven.com/license",
       "amusehall": "https://amusehall.com/tools/#Poly-Haven/polyhaven.com",
-      "examples": 3,
+      "examples": 7,
       "release": {
         "checked": "2026-12-28",
         "latest": null

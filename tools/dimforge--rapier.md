@@ -24,7 +24,6 @@ Drop a ball onto a fixed floor. Change its bounce and compare how high it rises.
 
 ## Made with Rapier
 
-- [Iron Maw](https://amusehall.com/games/iron-maw/) by @vib3coded · game · [Full prompt](https://amusehall.com/games/iron-maw/#prompt)
 - [Outpost Racer](https://amusehall.com/games/outpost-racer/) by @shash122tfu · game
 - [Roadster Stunt Arena](https://amusehall.com/games/roadster-stunt-arena/) by @aymericrabot · game
 - [FIRESTARTER - LET IT BURN](https://amusehall.com/games/firestarter-let-it-burn/) by @todd\_dillerson · game

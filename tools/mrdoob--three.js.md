@@ -29,10 +29,10 @@ Create a box, then move the camera around it. Add a floor and one light so you c
 ## Made with Three.js
 
 - [Jeep Pass](https://amusehall.com/games/jeep-pass/) by @prasenx · game · [Full prompt](https://amusehall.com/games/jeep-pass/#prompt)
-- [HARROW](https://amusehall.com/games/harrow/) by @TokenGremlin · game
+- [Rapid Tide](https://amusehall.com/games/rapid-tide/) by @CaffinatedAK · game
 - [A launch in Thumba](https://amusehall.com/videos/yt-thumba-launch/) by Luv Sankhla · video · [Multiple prompts](https://amusehall.com/videos/yt-thumba-launch/#prompt)
-- [Gate of Mists · 雾隐山门](https://amusehall.com/games/gate-of-mists/) by @op7418 · game
+- [MERIDIAN: Stormfront](https://amusehall.com/games/meridian-stormfront/) by @Lionieio · game
 
-[View all 140 examples](https://amusehall.com/tools/#mrdoob/three.js)
+[View all 146 examples](https://amusehall.com/tools/#mrdoob/three.js)
 
 [Back to Games](../README.md#games)

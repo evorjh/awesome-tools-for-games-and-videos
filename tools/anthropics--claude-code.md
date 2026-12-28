@@ -28,11 +28,11 @@ Ask for an explanation of the animation timing. Try changing the length of one s
 
 ## Made with Claude Code
 
-- [Rug Washing](https://amusehall.com/games/rug-washing/) by @zhangdashan · game
-- [Three brass keys and a lighthouse](https://amusehall.com/videos/yt-marble-lighthouse/) by ErtanLabs · video · [Full prompt](https://amusehall.com/videos/yt-marble-lighthouse/#prompt)
-- [Zombie Outbreak](https://amusehall.com/videos/yt-zombie-outbreak/) by ProvenTube · video
-- [Oathband](https://amusehall.com/games/oathband/) by @rsjabberv · game
+- [Helike](https://amusehall.com/games/helike/) by @Ok\_Insurance\_919 · game
+- [A duel above the clouds](https://amusehall.com/videos/yt-duel-above-clouds/) by Jack Roberts · video
+- [BOTBURNER](https://amusehall.com/games/botburner/) by @FinnBots · game
+- [DRUM PUSH](https://amusehall.com/games/drum-push/) by @FinnBots · game
 
-[View all 94 examples](https://amusehall.com/tools/#anthropics/claude-code)
+[View all 103 examples](https://amusehall.com/tools/#anthropics/claude-code)
 
 [Back to AI coding](../README.md#ai-coding)

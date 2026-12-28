@@ -28,11 +28,11 @@ Ask Codex to identify the camera controls. Then request one change and compare t
 
 ## Made with Codex
 
-- [Frosted!](https://amusehall.com/games/frosted/) by @Erathul · game
-- [Two takes on a Christmas ornament](https://amusehall.com/videos/x-ornament-match/) by Ben Mildenhall (@BenMildenhall) · video
-- [Three brass keys and a lighthouse](https://amusehall.com/videos/yt-marble-lighthouse/) by ErtanLabs · video · [Full prompt](https://amusehall.com/videos/yt-marble-lighthouse/#prompt)
-- [Star Wars Eclipse · Legend Edition](https://amusehall.com/games/eclipse-legend-edition/) by @Capuman · game
+- [Rapid Tide](https://amusehall.com/games/rapid-tide/) by @CaffinatedAK · game
+- [The yellow lunchbox](https://amusehall.com/videos/yt-yellow-lunchbox/) by The AI Plug · video
+- [Coaster Clash](https://amusehall.com/games/coaster-clash/) by @MelihTOKSARI · game
+- [EV Loong: Desert Rave](https://amusehall.com/games/ev-loong-desert-rave/) by @OakcoderX · game
 
-[View all 61 examples](https://amusehall.com/tools/#openai/codex)
+[View all 75 examples](https://amusehall.com/tools/#openai/codex)
 
 [Back to AI coding](../README.md#ai-coding)
