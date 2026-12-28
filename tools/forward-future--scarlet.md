@@ -4,11 +4,11 @@ Find a take by searching the transcript, ask for a cut and compare it with the o
 
 [Forward-Future/scarlet](https://github.com/Forward-Future/scarlet) · [Desktop releases](https://github.com/Forward-Future/scarlet/releases) · [Open on Amusehall](https://amusehall.com/tools/#Forward-Future/scarlet)
 
-Video · Desktop editor · 2,212 stars on December 27, 2026
+Video · Desktop editor · 2,221 stars on December 28, 2026
 
 <!-- tool-activity:start -->
 
-**[#6 in Rising Stars](../README.md#rising-stars)** · +92 stars (+4.34%) in 7 days
+**[#9 in Rising Stars](../README.md#rising-stars)** · +101 stars (+4.76%) in 7 days
 
 ## Latest release
 

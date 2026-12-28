@@ -4,17 +4,17 @@ Turn React components into videos with precise frame timing.
 
 [remotion-dev/remotion](https://github.com/remotion-dev/remotion) · [Get started](https://www.remotion.dev/docs/) · [Open on Amusehall](https://amusehall.com/tools/#remotion-dev/remotion)
 
-Video · React · 81,846 stars on December 27, 2026
+Video · React · 82,045 stars on December 28, 2026
 
 <!-- tool-activity:start -->
 
-**[#15 in Rising Stars](../README.md#rising-stars)** · +1,274 stars (+1.58%) in 7 days
+**[#17 in Rising Stars](../README.md#rising-stars)** · +1,438 stars (+1.78%) in 7 days
 
 ## Latest release
 
-[v4.0.551](https://github.com/remotion-dev/remotion/releases/tag/v4.0.551) · December 21, 2026 · [All releases](https://github.com/remotion-dev/remotion/releases)
+[v4.0.552](https://github.com/remotion-dev/remotion/releases/tag/v4.0.552) · December 28, 2026 · [All releases](https://github.com/remotion-dev/remotion/releases)
 
-> Add Google Antigravity plugin and open projects in Antigravity
+> remotion: Fix playback getting stuck in Safari with pauseWhenBuffering
 
 <!-- tool-activity:end -->
 

@@ -4,11 +4,11 @@ Model props, animate characters and render complete 3D scenes.
 
 [blender/blender](https://github.com/blender/blender) · [Get started](https://docs.blender.org/manual/en/latest/getting_started/index.html) · [Open on Amusehall](https://amusehall.com/tools/#blender/blender)
 
-Art &amp; 3D · Visual editor · 24,438 stars on December 27, 2026
+Art &amp; 3D · Visual editor · 24,504 stars on December 28, 2026
 
 <!-- tool-activity:start -->
 
-**[#14 in Rising Stars](../README.md#rising-stars)** · +381 stars (+1.58%) in 7 days
+**[#15 in Rising Stars](../README.md#rising-stars)** · +439 stars (+1.82%) in 7 days
 
 ## Latest release
 

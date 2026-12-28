@@ -4,11 +4,11 @@ Preview 3D models in a browser and embed an interactive turntable on a web page.
 
 [google/model-viewer](https://github.com/google/model-viewer) · [Open the editor](https://modelviewer.dev/editor/) · [Open on Amusehall](https://amusehall.com/tools/#google/model-viewer)
 
-Art &amp; 3D · Browser viewer · 8,485 stars on December 27, 2026
+Art &amp; 3D · Browser viewer · 8,487 stars on December 28, 2026
 
 <!-- tool-activity:start -->
 
-**[#40 in Rising Stars](../README.md#rising-stars)** · +42 stars (+0.497%) in 7 days
+**[#47 in Rising Stars](../README.md#rising-stars)** · +44 stars (+0.521%) in 7 days
 
 ## Latest release
 

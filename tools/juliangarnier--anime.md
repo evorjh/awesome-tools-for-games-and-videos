@@ -4,11 +4,11 @@ Animate text, web elements and vector drawings on a timeline.
 
 [juliangarnier/anime](https://github.com/juliangarnier/anime) · [Get started](https://animejs.com/documentation/) · [Open on Amusehall](https://amusehall.com/tools/#juliangarnier/anime)
 
-Art &amp; 3D · JavaScript · 76,571 stars on December 27, 2026
+Art &amp; 3D · JavaScript · 76,638 stars on December 28, 2026
 
 <!-- tool-activity:start -->
 
-**[#43 in Rising Stars](../README.md#rising-stars)** · +350 stars (+0.459%) in 7 days
+**[#45 in Rising Stars](../README.md#rising-stars)** · +408 stars (+0.535%) in 7 days
 
 ## Latest release
 

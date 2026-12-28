@@ -4,11 +4,11 @@ Draw lots of moving sprites and interactive effects on a 2D canvas.
 
 [pixijs/pixijs](https://github.com/pixijs/pixijs) · [Get started](https://pixijs.com/8.x/guides/getting-started/quick-start) · [Open on Amusehall](https://amusehall.com/tools/#pixijs/pixijs)
 
-Games · JavaScript · 49,358 stars on December 27, 2026
+Games · JavaScript · 49,381 stars on December 28, 2026
 
 <!-- tool-activity:start -->
 
-**[#55 in Rising Stars](../README.md#rising-stars)** · +150 stars (+0.305%) in 7 days
+**[#57 in Rising Stars](../README.md#rising-stars)** · +171 stars (+0.347%) in 7 days
 
 ## Latest release
 

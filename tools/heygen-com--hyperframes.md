@@ -4,17 +4,17 @@ Create motion graphics and edit footage with HTML and a coding assistant.
 
 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · [Get started](https://hyperframes.studio/) · [Open on Amusehall](https://amusehall.com/tools/#heygen-com/hyperframes)
 
-Video · HTML · 114,766 stars on December 27, 2026
+Video · HTML · 115,399 stars on December 28, 2026
 
 <!-- tool-activity:start -->
 
-**[#10 in Rising Stars](../README.md#rising-stars)** · +3,702 stars (+3.33%) in 7 days
+**[#12 in Rising Stars](../README.md#rising-stars)** · +4,221 stars (+3.8%) in 7 days
 
 ## Latest release
 
-[v0.10.78](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.78) · December 27, 2026 · [All releases](https://github.com/heygen-com/hyperframes/releases)
+[v0.10.80](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.80) · December 28, 2026 · [All releases](https://github.com/heygen-com/hyperframes/releases)
 
-> Render: renderChunk and renderChunkV2 accept largeRasterTiles: true.
+> Default render filenames now include a random suffix after the timestamp so simultaneous renders get separate files.
 
 <!-- tool-activity:end -->
 

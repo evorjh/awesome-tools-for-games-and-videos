@@ -4,11 +4,11 @@ Browse ready-made workflows for image, video and audio generation.
 
 [Comfy-Org/workflow\_templates](https://github.com/Comfy-Org/workflow_templates) · [Get started](https://docs.comfy.org/interface/features/template) · [Open on Amusehall](https://amusehall.com/tools/#Comfy-Org/workflow_templates)
 
-Starters · Visual editor · 1,635 stars on December 27, 2026
+Starters · Visual editor · 1,636 stars on December 28, 2026
 
 <!-- tool-activity:start -->
 
-**[#17 in Rising Stars](../README.md#rising-stars)** · +23 stars (+1.43%) in 7 days
+**[#22 in Rising Stars](../README.md#rising-stars)** · +23 stars (+1.43%) in 7 days
 
 ## Latest release
 

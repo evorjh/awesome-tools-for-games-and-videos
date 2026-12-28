@@ -4,11 +4,11 @@ Design short game sounds in a browser and play them from a few lines of JavaScri
 
 [KilledByAPixel/ZzFX](https://github.com/KilledByAPixel/ZzFX) · [Sound designer](https://killedbyapixel.github.io/ZzFX/) · [Open on Amusehall](https://amusehall.com/tools/#KilledByAPixel/ZzFX)
 
-Audio · Game sounds · 862 stars on December 27, 2026
+Audio · Game sounds · 865 stars on December 28, 2026
 
 <!-- tool-activity:start -->
 
-**[#18 in Rising Stars](../README.md#rising-stars)** · +11 stars (+1.29%) in 7 days
+**[#20 in Rising Stars](../README.md#rising-stars)** · +14 stars (+1.65%) in 7 days
 
 ## Latest release
 

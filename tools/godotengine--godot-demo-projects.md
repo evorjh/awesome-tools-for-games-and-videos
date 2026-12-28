@@ -4,11 +4,11 @@ Explore working Godot projects for movement, lighting and other techniques.
 
 [godotengine/godot-demo-projects](https://github.com/godotengine/godot-demo-projects) · [Project README](https://github.com/godotengine/godot-demo-projects#readme) · [Open on Amusehall](https://amusehall.com/tools/#godotengine/godot-demo-projects)
 
-Starters · Godot · 10,040 stars on December 27, 2026
+Starters · Godot · 10,048 stars on December 28, 2026
 
 <!-- tool-activity:start -->
 
-**[#51 in Rising Stars](../README.md#rising-stars)** · +36 stars (+0.36%) in 7 days
+**[#52 in Rising Stars](../README.md#rising-stars)** · +43 stars (+0.43%) in 7 days
 
 ## Latest release
 

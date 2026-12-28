@@ -4,17 +4,17 @@ Write a melody and chords, revise a phrase and generate a song or instrumental t
 
 [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) · [Desktop releases](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases) · [Open on Amusehall](https://amusehall.com/tools/#ACE-Music/ACE-Music-V1-Flash)
 
-Audio · Music model · 8,303 stars on December 27, 2026
+Audio · Music model · 8,462 stars on December 28, 2026
 
 <!-- tool-activity:start -->
 
-**[#2 in Rising Stars](../README.md#rising-stars)** · +1,911 stars (+29.9%) in 7 days
+**[#3 in Rising Stars](../README.md#rising-stars)** · +1,811 stars (+27.2%) in 7 days
 
 ## Latest release
 
-[v0.4.2](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.4.2) · December 27, 2026 · [All releases](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases)
+[v0.4.3](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.4.3) · December 28, 2026 · [All releases](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases)
 
-> Updates no longer reinstall everything.
+> Fixes: setup on Windows when uv's download folder is a broken link or PowerShell is not in PATH, a language-model process that…
 
 <!-- tool-activity:end -->
 
