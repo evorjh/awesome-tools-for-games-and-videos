@@ -4,11 +4,11 @@ Build a 2D game in Lua with drawing, sound and keyboard input.
 
 [love2d/love](https://github.com/love2d/love) · [Download and examples](https://love2d.org/) · [Open on Amusehall](https://amusehall.com/tools/#love2d/love)
 
-Games · Lua · 9,111 stars on December 28, 2026
+Games · Lua · 9,118 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
-**[#62 in Rising Stars](../README.md#rising-stars)** · +20 stars (+0.22%) in 7 days
+**[#61 in Rising Stars](../README.md#rising-stars)** · +19 stars (+0.209%) in 7 days
 
 ## Latest release
 

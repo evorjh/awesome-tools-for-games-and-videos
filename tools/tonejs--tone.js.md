@@ -4,11 +4,11 @@ Schedule notes, synths and rhythmic patterns in the browser.
 
 [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js) · [Get started](https://tonejs.github.io/) · [Open on Amusehall](https://amusehall.com/tools/#Tonejs/Tone.js)
 
-Audio · JavaScript · 15,194 stars on December 28, 2026
+Audio · JavaScript · 15,212 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
-**[#40 in Rising Stars](../README.md#rising-stars)** · +91 stars (+0.603%) in 7 days
+**[#41 in Rising Stars](../README.md#rising-stars)** · +83 stars (+0.549%) in 7 days
 
 ## Latest release
 

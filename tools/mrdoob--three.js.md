@@ -4,11 +4,11 @@ Build 3D worlds that run in a browser, from a single room to a mountain road.
 
 [mrdoob/three.js](https://github.com/mrdoob/three.js) · [Get started](https://threejs.org/manual/pages/creating-a-scene.html) · [Open on Amusehall](https://amusehall.com/tools/#mrdoob/three.js)
 
-Games · JavaScript · 123,170 stars on December 28, 2026
+Games · JavaScript · 123,471 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
-**[#25 in Rising Stars](../README.md#rising-stars)** · +1,323 stars (+1.09%) in 7 days
+**[#26 in Rising Stars](../README.md#rising-stars)** · +1,263 stars (+1.03%) in 7 days
 
 ## Latest release
 
@@ -29,10 +29,10 @@ Create a box, then move the camera around it. Add a floor and one light so you c
 ## Made with Three.js
 
 - [Jeep Pass](https://amusehall.com/games/jeep-pass/) by @prasenx · game · [Full prompt](https://amusehall.com/games/jeep-pass/#prompt)
-- [Rapid Tide](https://amusehall.com/games/rapid-tide/) by @CaffinatedAK · game
+- [Down the Wall](https://amusehall.com/games/down-the-wall/) by @anstapnever · game
 - [A launch in Thumba](https://amusehall.com/videos/yt-thumba-launch/) by Luv Sankhla · video · [Multiple prompts](https://amusehall.com/videos/yt-thumba-launch/#prompt)
-- [MERIDIAN: Stormfront](https://amusehall.com/games/meridian-stormfront/) by @Lionieio · game
+- [Great Library of Alexandria (48 BC)](https://amusehall.com/games/great-library-of-alexandria/) by @protortyp\_3d · game
 
-[View all 146 examples](https://amusehall.com/tools/#mrdoob/three.js)
+[View all 159 examples](https://amusehall.com/tools/#mrdoob/three.js)
 
 [Back to Games](../README.md#games)

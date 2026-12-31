@@ -4,7 +4,7 @@ Generate a soundtrack that follows visible actions in a silent video.
 
 [hkchengrex/MMAudio](https://github.com/hkchengrex/MMAudio) · [Listen to examples](https://hkchengrex.com/MMAudio/) · [Usage terms](https://github.com/hkchengrex/MMAudio#license) · [Open on Amusehall](https://amusehall.com/tools/#hkchengrex/MMAudio)
 
-Audio · Video to sound · 2,505 stars on December 28, 2026
+Audio · Video to sound · 2,527 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 

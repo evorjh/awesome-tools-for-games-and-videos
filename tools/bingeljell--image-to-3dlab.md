@@ -4,17 +4,17 @@ Turn a picture into textured 3D models for a game or video. Give a character a s
 
 [Bingeljell/image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab) · [Set up the studio](https://github.com/Bingeljell/image-to-3dlab#install) · [Usage terms](https://github.com/Bingeljell/image-to-3dlab#licensing--provenance-non-negotiable) · [Open on Amusehall](https://amusehall.com/tools/#Bingeljell/image-to-3dlab)
 
-Art &amp; 3D · Local 3D studio · 1,573 stars on December 28, 2026
+Art &amp; 3D · Local 3D studio · 1,593 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
-**[#8 in Rising Stars](../README.md#rising-stars)** · +80 stars (+5.36%) in 7 days
+**[#8 in Rising Stars](../README.md#rising-stars)** · +82 stars (+5.43%) in 7 days
 
 ## Latest release
 
-[v0.9.0](https://github.com/Bingeljell/image-to-3dlab/releases/tag/v0.9.0) · December 26, 2026 · [All releases](https://github.com/Bingeljell/image-to-3dlab/releases)
+[v0.10.0](https://github.com/Bingeljell/image-to-3dlab/releases/tag/v0.10.0) · December 30, 2026 · [All releases](https://github.com/Bingeljell/image-to-3dlab/releases)
 
-> Build a fast grey 3D shape first (--shape-only) to check silhouette and proportions, then run Paint (--reuse-shape / --paint-from) without rebuilding geometry.
+> Split parts (SAMPart3D): optional step between Finish and Rig that splits a solid 3D model into individual selectable parts (helmet, boots, armour,…
 
 <!-- tool-activity:end -->
 

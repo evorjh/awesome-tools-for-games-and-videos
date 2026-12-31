@@ -4,11 +4,11 @@ Ask a coding agent to build, inspect and test changes in a game or video project
 
 [openai/codex](https://github.com/openai/codex) · [Project README](https://github.com/openai/codex#readme) · [Open on Amusehall](https://amusehall.com/tools/#openai/codex)
 
-AI coding · Coding agent · 140,396 stars on December 28, 2026
+AI coding · Coding agent · 140,701 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
-**[#35 in Rising Stars](../README.md#rising-stars)** · +988 stars (+0.709%) in 7 days
+**[#36 in Rising Stars](../README.md#rising-stars)** · +926 stars (+0.662%) in 7 days
 
 ## Latest release
 
@@ -28,11 +28,11 @@ Ask Codex to identify the camera controls. Then request one change and compare t
 
 ## Made with Codex
 
-- [Rapid Tide](https://amusehall.com/games/rapid-tide/) by @CaffinatedAK · game
-- [The yellow lunchbox](https://amusehall.com/videos/yt-yellow-lunchbox/) by The AI Plug · video
-- [Coaster Clash](https://amusehall.com/games/coaster-clash/) by @MelihTOKSARI · game
-- [EV Loong: Desert Rave](https://amusehall.com/games/ev-loong-desert-rave/) by @OakcoderX · game
+- [Great Library of Alexandria (48 BC)](https://amusehall.com/games/great-library-of-alexandria/) by @protortyp\_3d · game
+- [The speedboat chase](https://amusehall.com/videos/yt-speedboat-chase/) by WealthWise · video
+- [A Kitten’s Way Home](https://amusehall.com/games/a-kittens-way-home/) by @SoloPup · game
+- [Second Crown](https://amusehall.com/games/second-crown/) by @MelihTOKSARI · game
 
-[View all 75 examples](https://amusehall.com/tools/#openai/codex)
+[View all 80 examples](https://amusehall.com/tools/#openai/codex)
 
 [Back to AI coding](../README.md#ai-coding)

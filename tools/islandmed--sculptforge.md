@@ -4,15 +4,15 @@ Sculpt details into a 3D model and send it back to Blender with its materials an
 
 [islandmed/SculptForge](https://github.com/islandmed/SculptForge) · [Connect to Blender](https://github.com/islandmed/SculptForge/blob/v0.16.26/docs/guide/blender.md) · [Usage terms](https://github.com/islandmed/SculptForge/blob/main/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#islandmed/SculptForge)
 
-Art &amp; 3D · 3D sculpting · 942 stars on December 28, 2026
+Art &amp; 3D · 3D sculpting · 948 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
 ## Latest release
 
-[v0.16.26](https://github.com/islandmed/SculptForge/releases/tag/v0.16.26) · December 26, 2026 · [All releases](https://github.com/islandmed/SculptForge/releases)
+[v0.16.27](https://github.com/islandmed/SculptForge/releases/tag/v0.16.27) · December 29, 2026 · [All releases](https://github.com/islandmed/SculptForge/releases)
 
-> Membership screen, first sign-in: a device the membership service refuses is now told to sign in again in a minute, and with…
+> Fixes a crash with the Cloth brush on models of two million points or more.
 
 <!-- tool-activity:end -->
 

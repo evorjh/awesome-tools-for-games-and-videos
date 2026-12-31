@@ -4,7 +4,7 @@ Find realistic 3D models, surface textures and panoramic lighting for games and 
 
 [Poly-Haven/polyhaven.com](https://github.com/Poly-Haven/polyhaven.com) · [Browse models](https://polyhaven.com/models) · [Usage terms](https://polyhaven.com/license) · [Open on Amusehall](https://amusehall.com/tools/#Poly-Haven/polyhaven.com)
 
-Art &amp; 3D · Model library · 99 stars on December 28, 2026
+Art &amp; 3D · Model library · 100 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
@@ -24,11 +24,11 @@ Pick a rock or tree and download a small texture size. Place it near the camera 
 
 ## Made with Poly Haven
 
+- [Down the Wall](https://amusehall.com/games/down-the-wall/) by @anstapnever · game
 - [Trollvei 84](https://amusehall.com/games/trollvei-84/) by @matthewabides · game
 - [High Pass](https://amusehall.com/games/high-pass/) by @alexmichael · game
 - [Halcyon](https://amusehall.com/games/halcyon/) by @billpwchan · game
-- [Sakura Fantasy](https://amusehall.com/games/sakura-fantasy/) by @billpwchan · game
 
-[View all 7 examples](https://amusehall.com/tools/#Poly-Haven/polyhaven.com)
+[View all 8 examples](https://amusehall.com/tools/#Poly-Haven/polyhaven.com)
 
 [Back to Art and 3D](../README.md#art-and-3d)

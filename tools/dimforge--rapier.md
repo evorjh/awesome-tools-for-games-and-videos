@@ -4,7 +4,7 @@ Simulate gravity, bouncing objects and joints in 2D or 3D.
 
 [dimforge/rapier](https://github.com/dimforge/rapier) · [Get started](https://rapier.rs/docs/) · [Open on Amusehall](https://amusehall.com/tools/#dimforge/rapier)
 
-Games · Rust or JavaScript · 6,606 stars on December 28, 2026
+Games · Rust or JavaScript · 6,642 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
@@ -24,6 +24,7 @@ Drop a ball onto a fixed floor. Change its bounce and compare how high it rises.
 
 ## Made with Rapier
 
+- [MORBO](https://amusehall.com/games/morbo/) by @daniele93cc · game
 - [Outpost Racer](https://amusehall.com/games/outpost-racer/) by @shash122tfu · game
 - [Roadster Stunt Arena](https://amusehall.com/games/roadster-stunt-arena/) by @aymericrabot · game
 - [FIRESTARTER - LET IT BURN](https://amusehall.com/games/firestarter-let-it-burn/) by @todd\_dillerson · game

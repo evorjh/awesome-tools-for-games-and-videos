@@ -4,15 +4,15 @@ Search Mint’s free 3D models and import props directly into a Blender scene.
 
 [mintdotgg/mint-blender-addon](https://github.com/mintdotgg/mint-blender-addon) · [Blender setup](https://docs.mint.gg/integrations/blender-addon) · [Usage terms](https://mint.gg/terms) · [Open on Amusehall](https://amusehall.com/tools/#mintdotgg/mint-blender-addon)
 
-Art &amp; 3D · Blender add-on · 38 stars on December 28, 2026
+Art &amp; 3D · Blender add-on · 38 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
 ## Latest release
 
-[v0.2.0](https://github.com/mintdotgg/mint-blender-addon/releases/tag/v0.2.0) · December 17, 2026 · [All releases](https://github.com/mintdotgg/mint-blender-addon/releases)
+[v0.2.1](https://github.com/mintdotgg/mint-blender-addon/releases/tag/v0.2.1) · December 29, 2026 · [All releases](https://github.com/mintdotgg/mint-blender-addon/releases)
 
-> Add a Free CC0 Library section: search Mint's 8,500+ free CC0 3D models by name, category or style and import any of…
+> Fixed stale onboarding copy in the Blender panel: Replaced the outdated free "5,000 Credits" text in the add-on UI with accurate Mint…
 
 <!-- tool-activity:end -->
 

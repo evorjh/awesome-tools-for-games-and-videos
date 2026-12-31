@@ -2,15 +2,15 @@
 
 Arrange footage and sound on a timeline in a browser.
 
-[OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) · [Get started](https://opencut.app/) · [Open on Amusehall](https://amusehall.com/tools/#OpenCut-app/OpenCut)
+[OpenCut-app/editor](https://github.com/OpenCut-app/editor) · [Get started](https://opencut.app/) · [Open on Amusehall](https://amusehall.com/tools/#OpenCut-app/OpenCut)
 
-Video · Visual editor · 101,235 stars on December 28, 2026
+Video · Visual editor · 101,382 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
 ## Latest release
 
-[v0.3.0](https://github.com/OpenCut-app/OpenCut/releases/tag/v0.3.0) · April 14, 2026 · [All releases](https://github.com/OpenCut-app/OpenCut/releases)
+[v0.3.0](https://github.com/OpenCut-app/editor/releases/tag/v0.3.0) · April 14, 2026 · [All releases](https://github.com/OpenCut-app/editor/releases)
 
 > This release adds masks, a graph editor for keyframe curves, volume and speed controls, preview zoom, canvas backgrounds, stickers, and a lot…
 

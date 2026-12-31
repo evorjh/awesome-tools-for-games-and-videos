@@ -4,11 +4,11 @@ Build a 2D or 3D game with a scene editor, scripting and built-in physics.
 
 [godotengine/godot](https://github.com/godotengine/godot) · [Get started](https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html) · [Open on Amusehall](https://amusehall.com/tools/#godotengine/godot)
 
-Games · Visual editor · 123,058 stars on December 28, 2026
+Games · Visual editor · 123,226 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
-**[#55 in Rising Stars](../README.md#rising-stars)** · +477 stars (+0.389%) in 7 days
+**[#55 in Rising Stars](../README.md#rising-stars)** · +455 stars (+0.371%) in 7 days
 
 ## Latest release
 
@@ -28,11 +28,11 @@ Open the first 2D game tutorial. Get the player moving before adding the first e
 
 ## Made with Godot
 
+- [Ironbound](https://amusehall.com/games/ironbound/) by @SirTanta · game
 - [森语旅人 · Whisperwood Travelers](https://amusehall.com/games/whisperwood-travelers/) by @Re7\_AI · game
 - [CURSED ARSENAL](https://amusehall.com/games/cursed-arsenal/) by @GoodJunghee · game
 - [Tabletop Arena Demo](https://amusehall.com/games/tabletop-arena-demo/) by @OblivionKnight117 · game
-- [A Guilda (The Guild)](https://amusehall.com/games/a-guilda/) by @labiel1 · game
 
-[View all 10 examples](https://amusehall.com/tools/#godotengine/godot)
+[View all 11 examples](https://amusehall.com/tools/#godotengine/godot)
 
 [Back to Games](../README.md#games)

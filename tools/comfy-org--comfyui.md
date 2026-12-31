@@ -4,11 +4,11 @@ Connect models, images and editing steps into a reusable image or video workflow
 
 [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) · [Get started](https://docs.comfy.org/get_started/first_generation) · [Open on Amusehall](https://amusehall.com/tools/#Comfy-Org/ComfyUI)
 
-AI generation · Visual editor · 153,558 stars on December 28, 2026
+AI generation · Visual editor · 153,919 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
-**[#32 in Rising Stars](../README.md#rising-stars)** · +1,309 stars (+0.86%) in 7 days
+**[#32 in Rising Stars](../README.md#rising-stars)** · +1,257 stars (+0.823%) in 7 days
 
 ## Latest release
 
@@ -29,10 +29,10 @@ Load a template, keep the seed fixed and change one phrase. Compare the two imag
 ## Made with ComfyUI
 
 - [Riders in paper cutouts](https://amusehall.com/videos/rd-paper-riders/) by u/luckyyirish · video
+- [Halfway Out](https://amusehall.com/videos/yt-halfway-out/) by The AI Brief · video · [Multiple prompts](https://amusehall.com/videos/yt-halfway-out/#prompt)
 - [Maybe](https://amusehall.com/videos/rd-maybe-after-party/) by Dorothy Jean Thompson (u/Cheap\_Credit\_3957) · video
 - [A three-step MiniMax test](https://amusehall.com/videos/rd-three-step-minimax/) by u/Creative\_aidumpster · video
-- [One voice across 58 clips](https://amusehall.com/videos/rd-fifty-eight-clips/) by u/roychodraws · video
 
-[View all 17 examples](https://amusehall.com/tools/#Comfy-Org/ComfyUI)
+[View all 18 examples](https://amusehall.com/tools/#Comfy-Org/ComfyUI)
 
 [Back to AI generation](../README.md#ai-generation)

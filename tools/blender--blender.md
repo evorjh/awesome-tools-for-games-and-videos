@@ -4,11 +4,11 @@ Model props, animate characters and render complete 3D scenes.
 
 [blender/blender](https://github.com/blender/blender) · [Get started](https://docs.blender.org/manual/en/latest/getting_started/index.html) · [Open on Amusehall](https://amusehall.com/tools/#blender/blender)
 
-Art &amp; 3D · Visual editor · 24,504 stars on December 28, 2026
+Art &amp; 3D · Visual editor · 24,638 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
-**[#15 in Rising Stars](../README.md#rising-stars)** · +439 stars (+1.82%) in 7 days
+**[#18 in Rising Stars](../README.md#rising-stars)** · +410 stars (+1.69%) in 7 days
 
 ## Latest release
 
@@ -27,10 +27,10 @@ Set two keyframes on the default cube. Move the camera and render one frame to c
 ## Made with Blender
 
 - [Hyderabad in miniature](https://amusehall.com/videos/rd-hyderabad/) by u/skyrams1894 · video
-- [Rapid Tide](https://amusehall.com/games/rapid-tide/) by @CaffinatedAK · game
+- [Down the Wall](https://amusehall.com/games/down-the-wall/) by @anstapnever · game
 - [One step ahead of the dominoes](https://amusehall.com/videos/yt-falling-dominoes/) by CyberJungle · video · [Multiple prompts](https://amusehall.com/videos/yt-falling-dominoes/#prompt)
-- [MERIDIAN: Stormfront](https://amusehall.com/games/meridian-stormfront/) by @Lionieio · game
+- [What the water gives back](https://amusehall.com/games/what-the-water-gives-back/) by @kevin\_t\_ngo · game
 
-[View all 70 examples](https://amusehall.com/tools/#blender/blender)
+[View all 79 examples](https://amusehall.com/tools/#blender/blender)
 
 [Back to Art and 3D](../README.md#art-and-3d)

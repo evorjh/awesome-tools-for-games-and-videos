@@ -4,11 +4,11 @@ Work with a coding agent on scene logic, animations and editing scripts.
 
 [anthropics/claude-code](https://github.com/anthropics/claude-code) · [Get started](https://code.claude.com/docs/en/overview) · [Open on Amusehall](https://amusehall.com/tools/#anthropics/claude-code)
 
-AI coding · Coding agent · 160,776 stars on December 28, 2026
+AI coding · Coding agent · 160,983 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
-**[#46 in Rising Stars](../README.md#rising-stars)** · +848 stars (+0.53%) in 7 days
+**[#48 in Rising Stars](../README.md#rising-stars)** · +775 stars (+0.484%) in 7 days
 
 ## Latest release
 
@@ -28,11 +28,11 @@ Ask for an explanation of the animation timing. Try changing the length of one s
 
 ## Made with Claude Code
 
-- [Helike](https://amusehall.com/games/helike/) by @Ok\_Insurance\_919 · game
+- [NYC Overworld](https://amusehall.com/games/nyc-overworld/) by @volkopat2 · game
 - [A duel above the clouds](https://amusehall.com/videos/yt-duel-above-clouds/) by Jack Roberts · video
-- [BOTBURNER](https://amusehall.com/games/botburner/) by @FinnBots · game
-- [DRUM PUSH](https://amusehall.com/games/drum-push/) by @FinnBots · game
+- [PictionaryBot](https://amusehall.com/games/pictionarybot/) by @jhffmn82 · game
+- [Ski Season](https://amusehall.com/games/ski-season/) by @zoomygames · game
 
-[View all 103 examples](https://amusehall.com/tools/#anthropics/claude-code)
+[View all 110 examples](https://amusehall.com/tools/#anthropics/claude-code)
 
 [Back to AI coding](../README.md#ai-coding)

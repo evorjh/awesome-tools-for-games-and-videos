@@ -4,17 +4,17 @@ Record gameplay, tutorials and voice commentary in a single take.
 
 [obsproject/obs-studio](https://github.com/obsproject/obs-studio) · [Get started](https://obsproject.com/kb/quick-start-guide) · [Open on Amusehall](https://amusehall.com/tools/#obsproject/obs-studio)
 
-Video · Screen recording · 81,887 stars on December 28, 2026
+Video · Screen recording · 81,986 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
-**[#36 in Rising Stars](../README.md#rising-stars)** · +534 stars (+0.656%) in 7 days
+**[#38 in Rising Stars](../README.md#rising-stars)** · +476 stars (+0.584%) in 7 days
 
 ## Latest release
 
-[33.0.3](https://github.com/obsproject/obs-studio/releases/tag/33.0.3) · November 21, 2026 · [All releases](https://github.com/obsproject/obs-studio/releases)
+[33.1.0](https://github.com/obsproject/obs-studio/releases/tag/33.1.0) · December 29, 2026 · [All releases](https://github.com/obsproject/obs-studio/releases)
 
-> Fixed a crash on Windows in 33.0.2 with certain older CPUs
+> Added support for VST3 filters on audio sources \[pkv\]
 
 <!-- tool-activity:end -->
 

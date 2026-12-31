@@ -4,7 +4,7 @@ Give layered artwork a movable skeleton and animate a character for a game or sh
 
 [jaisurya-dev-art/rigby2d](https://github.com/jaisurya-dev-art/rigby2d) · [Explore the demo projects](https://github.com/jaisurya-dev-art/rigby2d/blob/v0.6.2/docs/demos.md) · [Usage terms](https://github.com/jaisurya-dev-art/rigby2d/blob/v0.6.2/README.md#license) · [Open on Amusehall](https://amusehall.com/tools/#jaisurya-dev-art/rigby2d)
 
-Games · 2D character animation · 795 stars on December 28, 2026
+Games · 2D character animation · 829 stars on December 30, 2026
 
 <!-- tool-activity:start -->
 
