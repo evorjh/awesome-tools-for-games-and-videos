@@ -4,11 +4,11 @@ Write a melody and chords, revise a phrase and generate a song or instrumental t
 
 [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) · [Desktop releases](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases) · [Open on Amusehall](https://amusehall.com/tools/#ACE-Music/ACE-Music-V1-Flash)
 
-Audio · Music model · 8,398 stars on December 30, 2026
+Audio · Music model · 8,916 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
-**[#7 in Rising Stars](../README.md#rising-stars)** · +527 stars (+6.7%) in 7 days
+**[#6 in Rising Stars](../README.md#rising-stars)** · +915 stars (+11.4%) in 7 days
 
 ## Latest release
 

@@ -4,7 +4,7 @@ Arrange footage and sound on a timeline in a browser.
 
 [OpenCut-app/editor](https://github.com/OpenCut-app/editor) · [Get started](https://opencut.app/) · [Open on Amusehall](https://amusehall.com/tools/#OpenCut-app/OpenCut)
 
-Video · Visual editor · 101,382 stars on December 30, 2026
+Video · Visual editor · 101,439 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 

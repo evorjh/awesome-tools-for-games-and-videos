@@ -4,11 +4,11 @@ Transcribe audio with a choice of speed and memory settings.
 
 [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) · [Project README](https://github.com/SYSTRAN/faster-whisper#readme) · [Open on Amusehall](https://amusehall.com/tools/#SYSTRAN/faster-whisper)
 
-Audio · Python · 27,953 stars on December 30, 2026
+Audio · Python · 27,985 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
-**[#33 in Rising Stars](../README.md#rising-stars)** · +216 stars (+0.779%) in 7 days
+**[#33 in Rising Stars](../README.md#rising-stars)** · +215 stars (+0.774%) in 7 days
 
 ## Latest release
 

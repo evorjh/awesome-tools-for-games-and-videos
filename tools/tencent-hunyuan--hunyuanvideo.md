@@ -4,7 +4,7 @@ Generate video from written scene descriptions using Tencent’s model.
 
 [Tencent-Hunyuan/HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) · [Project README](https://github.com/Tencent-Hunyuan/HunyuanVideo#readme) · [Open on Amusehall](https://amusehall.com/tools/#Tencent-Hunyuan/HunyuanVideo)
 
-AI generation · Python · 13,012 stars on December 30, 2026
+AI generation · Python · 13,011 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 

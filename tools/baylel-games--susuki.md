@@ -4,7 +4,7 @@ Stack layers of pixel art so trees, cars and characters turn as the camera moves
 
 [Baylel-Games/susuki](https://github.com/Baylel-Games/susuki) · [Build Dusk Run](https://github.com/Baylel-Games/susuki/blob/v0.3.1/docs/first-game.md) · [Usage terms](https://github.com/Baylel-Games/susuki/blob/v0.3.1/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#Baylel-Games/susuki)
 
-Games · Pixel art game engine · 342 stars on December 30, 2026
+Games · Pixel art game engine · 344 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 

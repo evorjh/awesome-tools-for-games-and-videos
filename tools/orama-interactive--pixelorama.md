@@ -4,11 +4,11 @@ Draw tiny characters, animate their movements and export a sprite sheet for a ga
 
 [Orama-Interactive/Pixelorama](https://github.com/Orama-Interactive/Pixelorama) · [Open the editor](https://www.oramainteractive.com/Pixelorama/) · [Open on Amusehall](https://amusehall.com/tools/#Orama-Interactive/Pixelorama)
 
-Art &amp; 3D · Pixel art · 11,634 stars on December 30, 2026
+Art &amp; 3D · Pixel art · 11,647 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
-**[#30 in Rising Stars](../README.md#rising-stars)** · +98 stars (+0.85%) in 7 days
+**[#32 in Rising Stars](../README.md#rising-stars)** · +92 stars (+0.796%) in 7 days
 
 ## Latest release
 

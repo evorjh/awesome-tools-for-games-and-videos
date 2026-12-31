@@ -4,11 +4,11 @@ Use a coding assistant to cut highlights from your footage, add captions and che
 
 [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) · [Install with npm](https://github.com/Orkas-AI/Orkas-VideoStudio#npm) · [Usage terms](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#Orkas-AI/Orkas-VideoStudio)
 
-Video · Command line · 880 stars on December 30, 2026
+Video · Command line · 903 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
-**[#4 in Rising Stars](../README.md#rising-stars)** · +127 stars (+16.9%) in 7 days
+**[#3 in Rising Stars](../README.md#rising-stars)** · +137 stars (+17.9%) in 7 days
 
 ## Latest release
 

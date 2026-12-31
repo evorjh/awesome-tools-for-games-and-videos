@@ -4,11 +4,11 @@ Cut, convert and combine video, sound and image sequences.
 
 [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) · [Get started](https://ffmpeg.org/ffmpeg.html) · [Open on Amusehall](https://amusehall.com/tools/#FFmpeg/FFmpeg)
 
-Video · Command line · 71,171 stars on December 30, 2026
+Video · Command line · 71,327 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
-**[#21 in Rising Stars](../README.md#rising-stars)** · +935 stars (+1.33%) in 7 days
+**[#22 in Rising Stars](../README.md#rising-stars)** · +998 stars (+1.42%) in 7 days
 
 ## Latest release
 

@@ -4,11 +4,11 @@ Turn a prompt or a reference image into moving footage.
 
 [Lightricks/LTX-Video](https://github.com/Lightricks/LTX-Video) · [Project README](https://github.com/Lightricks/LTX-Video#readme) · [Open on Amusehall](https://amusehall.com/tools/#Lightricks/LTX-Video)
 
-AI generation · Python · 11,911 stars on December 30, 2026
+AI generation · Python · 11,926 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
-**[#29 in Rising Stars](../README.md#rising-stars)** · +102 stars (+0.864%) in 7 days
+**[#29 in Rising Stars](../README.md#rising-stars)** · +103 stars (+0.871%) in 7 days
 
 ## Latest release
 

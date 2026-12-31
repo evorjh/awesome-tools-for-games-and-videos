@@ -4,7 +4,7 @@ Edit original and translated subtitles side by side, match them to the sound and
 
 [krillinai/OpenCreator](https://github.com/krillinai/OpenCreator) · [Explore the subtitle editor](https://github.com/krillinai/OpenCreator/blob/v3.3.10/README.md#subtitle-editor) · [Usage terms](https://github.com/krillinai/OpenCreator/blob/v3.3.10/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#krillinai/OpenCreator)
 
-Video · Subtitles and dubbing · 15,246 stars on December 30, 2026
+Video · Subtitles and dubbing · 15,249 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 

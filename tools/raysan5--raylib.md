@@ -4,11 +4,11 @@ Write a game loop in C and draw shapes, textures and 3D models.
 
 [raysan5/raylib](https://github.com/raysan5/raylib) · [Get started](https://www.raylib.com/examples.html) · [Open on Amusehall](https://amusehall.com/tools/#raysan5/raylib)
 
-Games · C · 36,172 stars on December 30, 2026
+Games · C · 36,191 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
-**[#59 in Rising Stars](../README.md#rising-stars)** · +89 stars (+0.247%) in 7 days
+**[#57 in Rising Stars](../README.md#rising-stars)** · +89 stars (+0.247%) in 7 days
 
 ## Latest release
 

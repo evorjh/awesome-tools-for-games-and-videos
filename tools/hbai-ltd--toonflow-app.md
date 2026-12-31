@@ -4,15 +4,15 @@ Turn a script into a 3D storyboard. Place characters, plan camera angles and gen
 
 [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) · [Watch the storyboard demo](https://github.com/HBAI-Ltd/Toonflow-app/blob/master/docs/images/gifs/trumanMapScript.gif) · [Usage terms](https://github.com/HBAI-Ltd/Toonflow-app/blob/master/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#HBAI-Ltd/Toonflow-app)
 
-AI generation · Video production · 25,888 stars on December 30, 2026
+AI generation · Video production · 26,005 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
 ## Latest release
 
-[v2.1.0](https://github.com/HBAI-Ltd/Toonflow-app/releases/tag/v2.1.0) · December 18, 2026 · [All releases](https://github.com/HBAI-Ltd/Toonflow-app/releases)
+[v2.2.0](https://github.com/HBAI-Ltd/Toonflow-app/releases/tag/v2.2.0) · December 31, 2026 · [All releases](https://github.com/HBAI-Ltd/Toonflow-app/releases)
 
-> feat: 新增 cli 协议，支持通过 dsh 命令行作为文本模型供应商
+> fix(video): 修复字幕校时跳过缩进时间行的问题
 
 <!-- tool-activity:end -->
 

@@ -4,11 +4,11 @@ Add ready-made camera controls, lighting and model loaders to React Three Fiber.
 
 [pmndrs/drei](https://github.com/pmndrs/drei) · [Get started](https://drei.docs.pmnd.rs/) · [Open on Amusehall](https://amusehall.com/tools/#pmndrs/drei)
 
-Art &amp; 3D · React · 10,396 stars on December 30, 2026
+Art &amp; 3D · React · 10,404 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
-**[#34 in Rising Stars](../README.md#rising-stars)** · +77 stars (+0.746%) in 7 days
+**[#34 in Rising Stars](../README.md#rising-stars)** · +76 stars (+0.736%) in 7 days
 
 ## Latest release
 

@@ -4,15 +4,15 @@ Stage a 3D scene, draw the camera path and export a reference video. Your camera
 
 [HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay) · [Open the example scene](https://github.com/HaD0Yun/CozyClay/blob/v4.0.1/README.md#quick-start) · [Usage terms](https://github.com/HaD0Yun/CozyClay/blob/v4.0.1/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#HaD0Yun/CozyClay)
 
-Art &amp; 3D · 3D shot planning · 1,847 stars on December 30, 2026
+Art &amp; 3D · 3D shot planning · 1,858 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
 ## Latest release
 
-[v4.0.1](https://github.com/HaD0Yun/CozyClay/releases/tag/v4.0.1) · December 30, 2026 · [All releases](https://github.com/HaD0Yun/CozyClay/releases)
+[v4.0.2](https://github.com/HaD0Yun/CozyClay/releases/tag/v4.0.2) · December 31, 2026 · [All releases](https://github.com/HaD0Yun/CozyClay/releases)
 
-> OBJ and FBX models are drawn again.
+> An agent can continue a .cclayproject from 3.x.
 
 <!-- tool-activity:end -->
 

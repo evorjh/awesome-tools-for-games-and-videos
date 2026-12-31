@@ -4,7 +4,7 @@ Turn a photo into an editable Three.js model. Give a radio a dial you can turn o
 
 [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) · [Start with one photo](https://github.com/img2threejs/img2threejs#try-it-with-one-photo) · [Usage terms](https://github.com/img2threejs/img2threejs/blob/main/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#img2threejs/img2threejs)
 
-Art &amp; 3D · Photo to 3D · 24,265 stars on December 30, 2026
+Art &amp; 3D · Photo to 3D · 24,382 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 

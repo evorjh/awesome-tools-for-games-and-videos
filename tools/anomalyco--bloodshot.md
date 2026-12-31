@@ -4,7 +4,7 @@ Write a 3D shot in code and time the camera, lighting and sound effects to the s
 
 [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) · [Try Copper Relay](https://github.com/anomalyco/bloodshot/blob/v0.1.1/skills/bloodshot/references/first-film.md) · [Usage terms](https://github.com/anomalyco/bloodshot/blob/dev/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#anomalyco/bloodshot)
 
-Video · Films in code · 7,363 stars on December 30, 2026
+Video · Films in code · 8,136 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 

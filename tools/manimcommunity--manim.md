@@ -4,11 +4,11 @@ Animate equations, geometric shapes and diagrams in Python.
 
 [ManimCommunity/manim](https://github.com/ManimCommunity/manim) · [Get started](https://docs.manim.community/en/stable/tutorials/quickstart.html) · [Open on Amusehall](https://amusehall.com/tools/#ManimCommunity/manim)
 
-Video · Python · 45,210 stars on December 30, 2026
+Video · Python · 45,252 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
-**[#27 in Rising Stars](../README.md#rising-stars)** · +453 stars (+1.01%) in 7 days
+**[#26 in Rising Stars](../README.md#rising-stars)** · +417 stars (+0.93%) in 7 days
 
 ## Latest release
 

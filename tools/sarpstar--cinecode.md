@@ -4,7 +4,7 @@ Make a 2D or 3D film with a coding assistant. Time camera moves and cuts to the 
 
 [sarpstar/cinecode](https://github.com/sarpstar/cinecode) · [Make your first film](https://github.com/sarpstar/cinecode/blob/main/README.en.md#quick-start) · [Usage terms](https://github.com/sarpstar/cinecode/blob/main/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#sarpstar/cinecode)
 
-Video · Animation in code · 3,706 stars on December 30, 2026
+Video · Animation in code · 3,744 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 

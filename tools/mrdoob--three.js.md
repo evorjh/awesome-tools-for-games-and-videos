@@ -4,11 +4,11 @@ Build 3D worlds that run in a browser, from a single room to a mountain road.
 
 [mrdoob/three.js](https://github.com/mrdoob/three.js) · [Get started](https://threejs.org/manual/pages/creating-a-scene.html) · [Open on Amusehall](https://amusehall.com/tools/#mrdoob/three.js)
 
-Games · JavaScript · 123,471 stars on December 30, 2026
+Games · JavaScript · 123,628 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
-**[#26 in Rising Stars](../README.md#rising-stars)** · +1,263 stars (+1.03%) in 7 days
+**[#28 in Rising Stars](../README.md#rising-stars)** · +1,101 stars (+0.899%) in 7 days
 
 ## Latest release
 

@@ -4,7 +4,7 @@ Build a multiplayer world from blocks and use Lua to give its creatures, terrain
 
 [luanti-org/luanti](https://github.com/luanti-org/luanti) · [Explore Development Test](https://github.com/luanti-org/luanti/blob/5.18.1/games/devtest/README.md#getting-started) · [Usage terms](https://github.com/luanti-org/luanti/blob/5.18.1/LICENSE.txt) · [Open on Amusehall](https://amusehall.com/tools/#luanti-org/luanti)
 
-Games · Voxel game engine · 14,033 stars on December 30, 2026
+Games · Voxel game engine · 14,040 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 

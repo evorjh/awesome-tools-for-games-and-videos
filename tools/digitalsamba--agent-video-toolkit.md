@@ -4,7 +4,7 @@ Direct a character’s gaze and gestures in Blender, compare several takes and t
 
 [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) · [Compare the kitchen shots](https://github.com/digitalsamba/agent-video-toolkit/tree/v0.33.0/examples/blender-studio) · [Usage terms](https://github.com/digitalsamba/agent-video-toolkit/blob/v0.33.0/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#digitalsamba/agent-video-toolkit)
 
-Video · Blender animation · 3,225 stars on December 30, 2026
+Video · Blender animation · 3,226 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 

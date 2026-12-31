@@ -4,7 +4,7 @@ Animate titles in time with a voice recording, curve text along a path or play f
 
 [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) · [Try the timing editor](https://github.com/Leonxlnx/cinetic/blob/v3.1.0/README.md#inside-the-31-update) · [Usage terms](https://github.com/Leonxlnx/cinetic/blob/main/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#Leonxlnx/cinetic)
 
-Video · Motion graphics · 16,170 stars on December 30, 2026
+Video · Motion graphics · 16,710 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 

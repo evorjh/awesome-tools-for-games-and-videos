@@ -4,15 +4,15 @@ Build a 3D shot in code and change the camera, lighting or effects without rebui
 
 [voyager-so/vork](https://github.com/voyager-so/vork) · [Explore Lamplighter](https://github.com/voyager-so/vork-examples/tree/main/examples/stylized/lamplighter) · [Usage terms](https://github.com/voyager-so/vork/blob/main/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#voyager-so/vork)
 
-Art &amp; 3D · 3D rendering · 2,924 stars on December 30, 2026
+Art &amp; 3D · 3D rendering · 2,939 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
 ## Latest release
 
-[v0.9.9](https://github.com/voyager-so/vork/releases/tag/v0.9.9) · December 29, 2026 · [All releases](https://github.com/voyager-so/vork/releases)
+[v0.9.10](https://github.com/voyager-so/vork/releases/tag/v0.9.10) · December 30, 2026 · [All releases](https://github.com/voyager-so/vork/releases)
 
-> In Serum Crown, a scene with heavy reflections, the first picture on an NVIDIA L4 with driver 620 took a median of…
+> Changing how near or far the camera sees usually keeps the scene loaded.
 
 <!-- tool-activity:end -->
 

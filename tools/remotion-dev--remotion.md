@@ -4,17 +4,17 @@ Turn React components into videos with precise frame timing.
 
 [remotion-dev/remotion](https://github.com/remotion-dev/remotion) · [Get started](https://www.remotion.dev/docs/) · [Open on Amusehall](https://amusehall.com/tools/#remotion-dev/remotion)
 
-Video · React · 82,490 stars on December 30, 2026
+Video · React · 82,711 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
-**[#17 in Rising Stars](../README.md#rising-stars)** · +1,394 stars (+1.72%) in 7 days
+**[#19 in Rising Stars](../README.md#rising-stars)** · +1,401 stars (+1.72%) in 7 days
 
 ## Latest release
 
-[v4.0.552](https://github.com/remotion-dev/remotion/releases/tag/v4.0.552) · December 28, 2026 · [All releases](https://github.com/remotion-dev/remotion/releases)
+[v4.0.553](https://github.com/remotion-dev/remotion/releases/tag/v4.0.553) · December 30, 2026 · [All releases](https://github.com/remotion-dev/remotion/releases)
 
-> remotion: Fix playback getting stuck in Safari with pauseWhenBuffering
+> remotion: Add data-remotion-styles for apps with a strict Content Security Policy
 
 <!-- tool-activity:end -->
 

@@ -4,7 +4,7 @@ Build a 3D level with animated characters, lighting and physics. Preview how fab
 
 [o3de/o3de](https://github.com/o3de/o3de) · [Build your first project](https://docs.o3de.org/docs/welcome-guide/create/creating-projects-using-project-manager/) · [Usage terms](https://github.com/o3de/o3de/blob/2610.0/LICENSE.txt) · [Open on Amusehall](https://amusehall.com/tools/#o3de/o3de)
 
-Games · 3D game engine · 10,062 stars on December 30, 2026
+Games · 3D game engine · 10,061 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 

@@ -4,7 +4,7 @@ Sculpt details into a 3D model and send it back to Blender with its materials an
 
 [islandmed/SculptForge](https://github.com/islandmed/SculptForge) · [Connect to Blender](https://github.com/islandmed/SculptForge/blob/v0.16.26/docs/guide/blender.md) · [Usage terms](https://github.com/islandmed/SculptForge/blob/main/LICENSE) · [Open on Amusehall](https://amusehall.com/tools/#islandmed/SculptForge)
 
-Art &amp; 3D · 3D sculpting · 948 stars on December 30, 2026
+Art &amp; 3D · 3D sculpting · 958 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 

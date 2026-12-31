@@ -4,11 +4,11 @@ Paint a 2D level with reusable tiles and mark doors, hazards and starting positi
 
 [mapeditor/tiled](https://github.com/mapeditor/tiled) · [Get started](https://docs.mapeditor.org/en/stable/manual/introduction/) · [Open on Amusehall](https://amusehall.com/tools/#mapeditor/tiled)
 
-Games · Level editor · 13,220 stars on December 30, 2026
+Games · Level editor · 13,227 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
-**[#62 in Rising Stars](../README.md#rising-stars)** · +24 stars (+0.182%) in 7 days
+**[#59 in Rising Stars](../README.md#rising-stars)** · +29 stars (+0.22%) in 7 days
 
 ## Latest release
 

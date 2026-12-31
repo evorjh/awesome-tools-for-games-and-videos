@@ -4,11 +4,11 @@ Record narration, transcribe dialogue and dub a video into another language on y
 
 [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) · [Desktop guide](https://voicestudio.sh/) · [Open on Amusehall](https://amusehall.com/tools/#debpalash/VoiceStudio)
 
-Audio · Desktop app · 138,162 stars on December 30, 2026
+Audio · Desktop app · 138,655 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
-**[#14 in Rising Stars](../README.md#rising-stars)** · +3,651 stars (+2.71%) in 7 days
+**[#16 in Rising Stars](../README.md#rising-stars)** · +3,571 stars (+2.64%) in 7 days
 
 ## Latest release
 

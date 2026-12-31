@@ -4,11 +4,11 @@ Create interactive 3D games that run directly in a desktop or mobile browser.
 
 [playcanvas/engine](https://github.com/playcanvas/engine) · [Engine manual](https://developer.playcanvas.com/user-manual/engine/) · [Open on Amusehall](https://amusehall.com/tools/#playcanvas/engine)
 
-Games · JavaScript · 17,656 stars on December 30, 2026
+Games · JavaScript · 17,679 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
-**[#42 in Rising Stars](../README.md#rising-stars)** · +94 stars (+0.535%) in 7 days
+**[#39 in Rising Stars](../README.md#rising-stars)** · +101 stars (+0.575%) in 7 days
 
 ## Latest release
 

@@ -4,11 +4,11 @@ Start a browser game with a local development server and build a version you can
 
 [vitejs/vite](https://github.com/vitejs/vite) · [Get started](https://vite.dev/guide/) · [Open on Amusehall](https://amusehall.com/tools/#vitejs/vite)
 
-Starters · Web development · 85,145 stars on December 30, 2026
+Starters · Web development · 85,183 stars on December 31, 2026
 
 <!-- tool-activity:start -->
 
-**[#60 in Rising Stars](../README.md#rising-stars)** · +202 stars (+0.238%) in 7 days
+**[#62 in Rising Stars](../README.md#rising-stars)** · +178 stars (+0.209%) in 7 days
 
 ## Latest release
 
